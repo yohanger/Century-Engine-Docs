@@ -1,0 +1,11 @@
+{
+  "item.label.Manual": {
+    "message": "Manual"
+  },
+  "item.label.Reference": {
+    "message": "Referencia"
+  },
+  "item.label.Designer": {
+    "message": "Designer"
+  }
+}

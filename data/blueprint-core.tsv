@@ -1,0 +1,76 @@
+flow.branch	Branch	Flow	branch	in:exec condition:boolean	true:exec false:exec	Selects a branch using the Boolean condition.	Selecciona una rama mediante la condición booleana.
+flow.sequence	Sequence	Flow	sequence	in:exec	first:exec second:exec	Provides ordered execution outputs Then 0 and Then 1.	Proporciona salidas de ejecución ordenadas Then 0 y Then 1.
+flow.switch	Switch	Flow	switch	in:exec value:string case:string	match:exec default:exec	Routes execution to Match or Default according to the case.	Dirige la ejecución a Match o Default según el caso.
+flow.foreach	For Each	Flow	foreach	in:exec items:array	body:exec completed:exec item:json index:number	Provides a loop body with an item and index and a completion output.	Proporciona cuerpo de bucle con elemento e índice y salida de finalización.
+flow.break	Break	Flow	break	in:exec		Breaks loop execution.	Interrumpe la ejecución del bucle.
+flow.delay	Delay	Flow	delay	in:exec seconds:number=1	then:exec	Suspends the flow for the specified duration.	Suspende el flujo durante la duración indicada.
+math.add	Add	Math	pure	a:number b:number	value:number	Adds the operands; supports 2–32 inputs.	Suma los operandos; admite de 2 a 32 entradas.
+math.subtract	Subtract	Math	pure	a:number b:number	value:number	Subtracts B from A.	Resta B de A.
+math.multiply	Multiply	Math	pure	a:number b:number	value:number	Multiplies the operands; supports 2–32 inputs. Additional operands default to one.	Multiplica los operandos; admite de 2 a 32 entradas. Los adicionales tienen valor inicial uno.
+math.divide	Divide	Math	pure	a:number b:number	value:number	Divides A by B; zero divisor raises an error.	Divide A entre B; un divisor cero produce error.
+math.modulo	Modulo	Math	pure	a:number b:number	value:number	Returns the JavaScript remainder; zero divisor raises an error.	Devuelve el resto de JavaScript; un divisor cero produce error.
+math.min	Minimum	Math	pure	a:number b:number	value:number	Returns the smallest operand; supports 2–32 inputs.	Devuelve el menor operando; admite de 2 a 32 entradas.
+math.max	Maximum	Math	pure	a:number b:number	value:number	Returns the largest operand; supports 2–32 inputs.	Devuelve el mayor operando; admite de 2 a 32 entradas.
+math.greater	Greater Than	Math	pure	a:number b:number	value:boolean	Tests whether A is greater than B.	Comprueba si A es mayor que B.
+math.less	Less Than	Math	pure	a:number b:number	value:boolean	Tests whether A is less than B.	Comprueba si A es menor que B.
+math.ge	Greater or Equal	Math	pure	a:number b:number	value:boolean	Tests whether A is greater than or equal to B.	Comprueba si A es mayor o igual que B.
+math.le	Less or Equal	Math	pure	a:number b:number	value:boolean	Tests whether A is less than or equal to B.	Comprueba si A es menor o igual que B.
+math.power	Power	Math	pure	a:number b:number	value:number	Computes A raised to the power B using Math.pow.	Calcula A elevado a B mediante Math.pow.
+math.negate	Negate	Math	pure	value:number	result:number	Changes the sign of the value.	Cambia el signo del valor.
+math.abs	Absolute	Math	pure	value:number	result:number	Returns the absolute value.	Devuelve el valor absoluto.
+math.round	Round	Math	pure	value:number	result:number	Rounds using Math.round.	Redondea mediante Math.round.
+math.floor	Floor	Math	pure	value:number	result:number	Rounds toward negative infinity.	Redondea hacia infinito negativo.
+math.ceil	Ceil	Math	pure	value:number	result:number	Rounds toward positive infinity.	Redondea hacia infinito positivo.
+math.truncate	Truncate	Math	pure	value:number	result:number	Removes the fractional part toward zero.	Elimina la parte fraccionaria hacia cero.
+math.sqrt	Square Root	Math	pure	value:number	result:number	Returns the square root; negative input raises an error.	Devuelve raíz cuadrada; una entrada negativa produce error.
+math.sign	Sign	Math	pure	value:number	result:number	Returns the numeric sign using Math.sign.	Devuelve el signo numérico mediante Math.sign.
+math.sin	Sin	Math	pure	value:number	result:number	Returns the sine of an angle in radians.	Devuelve el seno de un ángulo en radianes.
+math.cos	Cos	Math	pure	value:number	result:number	Returns the cosine of an angle in radians.	Devuelve el coseno de un ángulo en radianes.
+math.tan	Tan	Math	pure	value:number	result:number	Returns the tangent of an angle in radians.	Devuelve la tangente de un ángulo en radianes.
+math.atan2	Atan2	Math	pure	a:number b:number	value:number	Calls Math.atan2 with A as y and B as x; returns radians.	Invoca Math.atan2 con A como y y B como x; devuelve radianes.
+math.normalize	Normalize Range	Math	pure	value:number min:number max:number=1	result:number	Computes (value − min) / (max − min). A zero-length range raises an error; no clamp is applied.	Calcula (value − min) / (max − min). Un intervalo de longitud cero produce error; no aplica clamp.
+math.mapRange	Map Range	Math	pure	value:number inMin:number inMax:number=1 outMin:number outMax:number=1	result:number	Maps linearly between ranges without clamping; an empty input range raises an error.	Mapea linealmente entre rangos sin clamp; un rango de entrada vacío produce error.
+math.inverseLerp	Inverse Lerp	Math	pure	a:number b:number=1 value:number	result:number	Returns the normalized position of value between A and B; equal endpoints raise an error.	Devuelve la posición normalizada de value entre A y B; extremos iguales producen error.
+vec2.make	Make Vector2	Math	pure	x:number y:number	value:vec2	Constructs the two-component vector [x,y].	Construye el vector de dos componentes [x,y].
+vec2.break	Break Vector2	Math	pure	value:vec2	x:number y:number	Returns the individual vector components.	Devuelve los componentes individuales del vector.
+vec2.add	Add Vector2	Math	pure	a:vec2 b:vec2	value:vec2	Adds corresponding components.	Suma componentes correspondientes.
+vec2.subtract	Subtract Vector2	Math	pure	a:vec2 b:vec2	value:vec2	Subtracts corresponding components of B from A.	Resta los componentes correspondientes de B a A.
+vec2.scale	Scale Vector2	Math	pure	value:vec2 factor:number=1	result:vec2	Multiplies both components by the scalar factor.	Multiplica ambos componentes por el factor escalar.
+vec2.length	Vector2 Length	Math	pure	value:vec2	result:number	Returns the Euclidean magnitude using Math.hypot.	Devuelve la magnitud euclidiana mediante Math.hypot.
+vec2.normalize	Normalize Vector2	Math	pure	value:vec2	result:vec2	Returns a unit vector in the same direction; a zero-length vector raises an error.	Devuelve un vector unitario en la misma dirección; un vector de longitud cero produce error.
+math.clamp	Clamp	Math	pure	value:number min:number max:number=1	result:number	Constrains value to the inclusive bounds; min greater than max raises an error.	Restringe value a límites inclusivos; min mayor que max produce error.
+math.lerp	Lerp	Math	pure	a:number b:number=1 alpha:number=0.5	value:number	Computes A + (B − A) × alpha, without clamping alpha.	Calcula A + (B − A) × alpha sin limitar alpha.
+logic.and	AND	Logic	pure	a:boolean b:boolean	value:boolean	True when every operand is true; supports 2–32 inputs. Extra operands default to true.	Verdadero cuando todos los operandos son verdaderos; admite de 2 a 32. Los adicionales inician en true.
+logic.or	OR	Logic	pure	a:boolean b:boolean	value:boolean	True when any operand is true; supports 2–32 inputs.	Verdadero cuando algún operando es verdadero; admite de 2 a 32.
+logic.xor	XOR	Logic	pure	a:boolean b:boolean	value:boolean	Computes exclusive OR, reducing 2–32 Boolean operands in order.	Calcula OR exclusivo reduciendo de 2 a 32 operandos booleanos en orden.
+logic.not	NOT	Logic	pure	value:boolean	result:boolean	Inverts a Boolean value.	Invierte un valor booleano.
+logic.equal	Equal	Logic	pure	a:json b:json	result:boolean	Compares JSON.stringify results; object property ordering can affect the result.	Compara resultados de JSON.stringify; el orden de propiedades de objetos puede afectar el resultado.
+logic.notEqual	Not Equal	Logic	pure	a:json b:json	result:boolean	Tests inequality of JSON.stringify results, not arbitrary object identity.	Comprueba desigualdad de resultados JSON.stringify, no identidad arbitraria de objetos.
+string.append	Append	String	pure	a:string b:string	value:string	Concatenates A followed by B.	Concatena A seguido de B.
+string.format	Format Text	String	pure	format:string={0} values:array	value:string	Replaces numeric placeholders such as {0}; missing indices preserve the placeholder and nullish supplied values become empty strings.	Sustituye marcadores numéricos como {0}; índices ausentes conservan el marcador y valores nulos suministrados se vuelven cadenas vacías.
+string.contains	Contains	String	pure	text:string search:string	result:boolean	Tests case-sensitive substring presence.	Comprueba presencia de subcadena distinguiendo mayúsculas y minúsculas.
+string.split	Split	String	pure	text:string separator:string=,	value:array	Splits text using the specified separator.	Divide el texto mediante el separador indicado.
+string.replace	Replace	String	pure	text:string search:string replacement:string	value:string	Replaces all matching substrings using replaceAll.	Reemplaza todas las subcadenas coincidentes mediante replaceAll.
+string.length	Text Length	String	pure	text:string	value:number	Returns JavaScript string length in UTF-16 code units.	Devuelve longitud de cadena JavaScript en unidades de código UTF-16.
+array.get	Get Item	Collections	pure	items:array index:number	value:json	Returns a copy of the indexed item. The index must be an integer from zero through length minus one.	Devuelve copia del elemento. El índice debe ser entero de cero a longitud menos uno.
+array.set	Set Item	Collections	pure	items:array index:number value:json	result:array	Returns a copied array with the indexed item replaced. Invalid indices raise an error.	Devuelve un array copiado con el elemento sustituido. Índices inválidos producen error.
+array.add	Add Item	Collections	pure	items:array value:json	result:array	Returns a copied array with the supplied value appended.	Devuelve un array copiado con el valor añadido al final.
+array.remove	Remove Item	Collections	pure	items:array index:number	result:array	Returns a copied array without the indexed item. Invalid indices raise an error.	Devuelve un array copiado sin el elemento indicado. Índices inválidos producen error.
+array.find	Find Item	Collections	pure	items:array value:json	index:number	Finds the first matching JSON.stringify representation; returns -1 if absent.	Busca la primera representación JSON.stringify coincidente; devuelve -1 si no existe.
+array.length	Array Length	Collections	pure	items:array	value:number	Returns the number of array elements.	Devuelve el número de elementos del array.
+object.get	Get Field	Structures	pure	object:object key:string	value:json	Returns a copy of an own field or null if absent. __proto__, constructor and prototype are rejected.	Devuelve copia de campo propio o null si no existe. Se rechazan __proto__, constructor y prototype.
+object.set	Set Field	Structures	pure	object:object key:string value:json	result:object	Returns a copy with the supplied field set; rejects unsafe field names.	Devuelve una copia con el campo asignado; rechaza nombres de campos inseguros.
+object.keys	Object Keys	Structures	pure	object:object	keys:array	Returns own enumerable keys using Object.keys.	Devuelve claves propias enumerables mediante Object.keys.
+value.json	Make json	Structures	pure	value:json	value:json	Returns a serializable copy of the input.	Devuelve una copia serializable de la entrada.
+value.string	Make string	Structures	pure	value:string	value:string	Returns the supplied string literal.	Devuelve el literal de cadena indicado.
+value.number	Make number	Structures	pure	value:number	value:number	Returns the supplied numeric literal.	Devuelve el literal numérico indicado.
+value.boolean	Make boolean	Structures	pure	value:boolean	value:boolean	Returns the supplied Boolean literal.	Devuelve el literal booleano indicado.
+value.vec2	Make vec2	Structures	pure	value:vec2	value:vec2	Returns a copy of the two-component vector literal.	Devuelve copia del literal vectorial de dos componentes.
+value.color	Make color	Structures	pure	value:color	value:color	Returns the supplied color literal.	Devuelve el literal de color indicado.
+value.array	Make array	Structures	pure	value:array	value:array	Returns a serializable copy of the array literal.	Devuelve copia serializable del literal de array.
+value.object	Make object	Structures	pure	value:object	value:object	Returns a serializable copy of the object literal.	Devuelve copia serializable del literal de objeto.
+convert.string	To String	String	pure	value:json	result:string	Uses JSON.stringify for objects and String for other values.	Usa JSON.stringify para objetos y String para otros valores.
+convert.number	To Number	Math	pure	value:json	result:number	Accepts a number or nonempty numeric string and rejects non-finite results or other input types.	Acepta número o cadena numérica no vacía y rechaza resultados no finitos u otros tipos.
+convert.boolean	To Boolean	Logic	pure	value:json	result:boolean	Accepts Boolean values, numeric 1 or 0, and strings true or false. Other values raise an error.	Acepta booleanos, números 1 o 0 y cadenas true o false. Otros valores producen error.
+debug.print	Print	Debug	effect	in:exec value:json	then:exec	Passes the value to the host logging capability.	Entrega el valor a la capacidad de registro del host.
+debug.watch	Watch	Debug	pure	value:json	value:json	Passes the value to the current context watch and returns it.	Entrega el valor al watch del contexto y lo devuelve.

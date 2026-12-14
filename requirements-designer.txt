@@ -1,0 +1,4 @@
+# @author: ArielByx
+# Fecha: 13/12/2026
+# Descripcion del archivo: Dependencia del formato YAML de autoría.
+PyYAML==6.0.3

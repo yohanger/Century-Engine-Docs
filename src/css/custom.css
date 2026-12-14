@@ -1,0 +1,45 @@
+/*
+@author: ArielByx
+Fecha: 13/12/2026
+Descripcion del archivo: Estilos de lectura, contraste y navegación documental.
+*/
+:root {
+  --ifm-color-primary: #285e91;
+  --ifm-color-primary-dark: #245583;
+  --ifm-color-primary-darker: #214e79;
+  --ifm-color-primary-darkest: #1c4266;
+  --ifm-color-primary-light: #306ba2;
+  --ifm-color-primary-lighter: #3774ad;
+  --ifm-color-primary-lightest: #4484c0;
+  --ifm-font-size-base: 16px;
+  --ifm-line-height-base: 1.68;
+  --ifm-heading-font-weight: 650;
+  --ifm-code-font-size: 90%;
+  --doc-sidebar-width: 295px !important;
+}
+[data-theme='dark'] {
+  --ifm-color-primary: #99c6ef;
+  --ifm-color-primary-dark: #80b8eb;
+  --ifm-color-primary-darker: #73afe8;
+  --ifm-color-primary-darkest: #4795dd;
+  --ifm-color-primary-light: #b2d4f3;
+  --ifm-color-primary-lighter: #bfddf5;
+  --ifm-color-primary-lightest: #e5effb;
+  --ifm-background-color: #171a20;
+  --ifm-background-surface-color: #20252d;
+  --ifm-navbar-background-color: #20252d;
+}
+.markdown { max-width: 80ch; }
+.markdown h1 { letter-spacing: -.035em; line-height: 1.15; }
+.markdown h2 { margin-top: 2.2rem; letter-spacing: -.02em; line-height: 1.25; }
+.markdown p { max-width: 78ch; }
+.markdown figure { margin: 1.6rem 0; }
+.markdown figcaption { color: var(--ifm-color-emphasis-700); font-size: .875rem; }
+.markdown img[src$=".svg"] { background: #fff; border: 1px solid #d5dedb; padding: .5rem; }
+.markdown img { display: block; margin: 1rem auto; max-width: 100%; }
+.markdown table { width: 100%; font-size: .92rem; }
+.markdown th { text-align: left; }
+.navbar__logo { width: 33px; height: 33px; }
+:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
+.markdown td code { white-space: normal; overflow-wrap: anywhere; }
+.markdown td { overflow-wrap: anywhere; }

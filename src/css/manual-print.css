@@ -1,0 +1,35 @@
+/*
+@author: ArielByx
+Fecha: 13/12/2026
+Descripcion del archivo: Composición tipográfica de las ediciones impresas del manual.
+*/
+@page { size:A4; margin:21mm 21mm 20mm 21mm;
+ @top-left {content:"CENTURY ENGINE  1.0.0";font-family:Lato,sans-serif;font-size:8pt;letter-spacing:.5pt;color:#4b5558;}
+ @bottom-left {content:string(chapter);font-family:Lato,sans-serif;font-size:8pt;color:#4b5558;}
+ @bottom-right {content:counter(page);font-family:Lato,sans-serif;font-size:9pt;color:#23292b;}
+}
+@page:first { @top-left{content:none} @bottom-left{content:none} @bottom-right{content:none} }
+body{font-family:"Liberation Serif",serif;font-size:11pt;line-height:1.43;color:#22292a;}
+h1,h2,h3,h4,h5,h6{font-family:Lato,sans-serif;font-weight:700;line-height:1.18;break-after:avoid;color:#20292c;}
+main h1{font-size:25pt;letter-spacing:-.4pt;margin:0 0 15pt;padding:0 0 8pt;border-bottom:2pt solid #176b67;string-set:chapter content();}
+main h2{font-size:17pt;margin:19pt 0 7pt;}
+main h3{font-size:13.5pt;margin:15pt 0 6pt;}
+main h4{font-size:11pt;margin:12pt 0 5pt;}
+main h5,main h6{font-size:10pt;margin:9pt 0 4pt;}
+p{margin:0 0 8pt;orphans:3;widows:3;}li{margin-bottom:5pt;} ul,ol{padding-left:21pt;margin:6pt 0 12pt;}
+a{color:#176b67;text-decoration:underline;}
+code{font-family:"DejaVu Sans Mono",monospace;font-size:8.4pt;white-space:normal;overflow-wrap:anywhere;color:#263b3a;}
+pre{font-family:"DejaVu Sans Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere;font-size:8.4pt;line-height:1.4;background:#f5f6f4;padding:8pt 9pt;border-left:1.7pt solid #738781;}
+pre code{white-space:pre-wrap;}
+table{width:100%;border-collapse:collapse;margin:9pt 0 14pt;font-family:Lato,sans-serif;font-size:9pt;line-height:1.28;table-layout:fixed;}
+th{background:transparent;color:#22292a;text-align:left;font-weight:700;border-top:1pt solid #586864;border-bottom:1pt solid #586864;}
+td{border-bottom:.45pt solid #c7ceca;}td,th{padding:5pt 6pt;vertical-align:top;overflow-wrap:anywhere;}tr{break-inside:avoid;}thead{display:table-header-group;}
+img{display:block;max-width:100%;max-height:174mm;margin:0 auto;}figure{margin:12pt 0 15pt;break-inside:avoid;}figcaption{font-family:Lato,sans-serif;font-size:9pt;line-height:1.32;color:#465552;margin-top:6pt;}
+blockquote{margin:10pt 0;padding:0 12pt;border-left:2pt solid #176b67;}
+.cover{break-after:page;padding-top:18mm;}.cover-mast{display:flex;align-items:center;gap:8mm;font-family:Lato,sans-serif;font-size:13pt;letter-spacing:2pt;font-weight:700;}.cover-mast img{width:21mm;height:21mm;margin:0;}
+.cover-rule{height:2mm;width:25mm;background:#176b67;margin:26mm 0 12mm;}.series{font-family:Lato,sans-serif;font-size:12pt;color:#4b5558;}.cover h1{font-family:Lato,sans-serif;font-size:40pt;letter-spacing:-1.2pt;margin:6mm 0 4mm;font-weight:700;}.cover-sub{font-size:17pt;max-width:145mm;}
+.edition{display:flex;gap:8mm;align-items:baseline;border-top:1pt solid #87938f;margin-top:20mm;padding-top:6mm;font-family:Lato,sans-serif;}.edition b{font-size:26pt;}.edition span{font-size:12pt;color:#4b5558;}.cover-status{font-family:Lato,sans-serif;font-size:9pt;color:#4b5558;margin-top:27mm;}
+.toc{break-after:page;font-family:Lato,sans-serif;font-size:10pt;}.toc h1{font-size:26pt;margin-top:0;}.toc ol{list-style:none;padding:0;}.toc li{margin:3pt 0;}.toc a{text-decoration:none;color:#22292a;}.toc a::after{content:leader(dotted) target-counter(attr(href),page);color:#52605b;}.toc .depth1{font-weight:700;margin-top:11pt;}.toc .depth2{margin-left:16pt;}
+.major,.family{break-before:page;break-after:avoid;}.entry{break-after:avoid;}main>div.major:first-child{break-before:auto;}
+
+.feature{break-before:page;break-after:avoid;}

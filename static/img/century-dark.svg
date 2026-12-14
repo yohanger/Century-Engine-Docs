@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+
+    <mask id="trident-cutout">
+      <rect width="512" height="512" fill="white" />
+      <rect x="242" y="100" width="52" height="360" fill="black" />
+    </mask>
+  </defs>
+
+  <g fill="#ffffff">
+
+    <polygon points="256,48 206,158 242,140 242,476 270,476 270,140 306,158" />
+
+
+    <g mask="url(#trident-cutout)">
+
+      <path d="M 124 165 L 124 236 A 132 132 0 0 0 388 236 L 388 165" fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="butt" />
+
+
+      <polygon points="138,88 80,174 114,166 114,210 138,210" />
+
+
+      <polygon points="374,88 432,174 398,166 398,210 374,210" />
+
+
+      <rect x="74" y="218" width="42" height="32" transform="rotate(-4 256 236)" />
+      <rect x="74" y="218" width="42" height="32" transform="rotate(-32 256 236)" />
+      <rect x="74" y="218" width="42" height="32" transform="rotate(-60 256 236)" />
+
+
+      <rect x="396" y="218" width="42" height="32" transform="rotate(4 256 236)" />
+      <rect x="396" y="218" width="42" height="32" transform="rotate(32 256 236)" />
+      <rect x="396" y="218" width="42" height="32" transform="rotate(60 256 236)" />
+    </g>
+  </g>
+</svg>

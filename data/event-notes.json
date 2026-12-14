@@ -1,0 +1,26 @@
+{
+  "text": [
+    "The optional `widget` selector chooses the dialogue presentation resource. The speaker, text and localization fields do not change the identity of the Widget instance.",
+    "El selector opcional `widget` elige el recurso de presentación de diálogo. Hablante, texto y localización no cambian la identidad de la instancia Widget."
+  ],
+  "choices": [
+    "The optional `widget` selector chooses the choices presentation. The host rejects a second active dialogue/choices request rather than silently replacing it.",
+    "El selector opcional `widget` elige la presentación de opciones. El host rechaza otra solicitud de diálogo/opciones activa en vez de reemplazarla silenciosamente."
+  ],
+  "signal": [
+    "`targetSource` defaults to `global`. For `instance`, enter the target instance identity; for `variable`, choose the variable holding that identity. Emission announces data; it does not execute an unrelated native operation. `wait` defaults to false.",
+    "`targetSource` tiene valor inicial `global`. Para `instance`, indica identidad de instancia; para `variable`, elige la variable que la contiene. Emitir anuncia datos; no ejecuta otra operación nativa. `wait` comienza en false."
+  ],
+  "waitSignal": [
+    "`targetSource` defaults to `global`; directed targets use instance or variable. New commands default to `flow: true` and have received/timeout branches. A timeout of zero waits without a deadline; older commands without flow keep the linear mode.",
+    "`targetSource` comienza en `global`; destinos dirigidos usan instancia o variable. Los comandos nuevos comienzan con `flow: true` y ramas received/timeout. Timeout cero espera sin límite; los antiguos sin flow conservan modo lineal."
+  ],
+  "ui": [
+    "The current authoring registry defaults to `action: open`, `target: resource`, `role: phone`, `scope: execution`, `inputMode: both`, `pause: false` and `wait: false`. Configured targets select a GameManager role. Instance targets require an instance identity; node targets require a Widget node and entry ID. `args` is JSON array text for `call`; `value` is JSON text for `setProperty`/`setVariable`. `scope` distinguishes execution ownership from game-session ownership. The former matrix listed older canvas actions and a modal field; those are not current catalog entries. This table describes authoring metadata, not every legacy behavior.",
+    "El registro actual comienza con `action: open`, `target: resource`, `role: phone`, `scope: execution`, `inputMode: both`, `pause: false` y `wait: false`. Destino configured selecciona rol de GameManager; instance requiere identidad; node requiere nodo Widget e ID de entrada. `args` es texto JSON array para call; `value` es texto JSON para setProperty/setVariable. `scope` distingue propiedad de ejecución y sesión. La matriz antigua enumeraba acciones Canvas y campo modal; no son entradas del catálogo actual. Esta tabla describe metadatos editoriales, no todos los comportamientos históricos."
+  ],
+  "timeline": [
+    "`wait` defaults to true, `speed` to 1 (0.1–8), and `from` to 0 seconds. Waiting is useful when later event commands must follow playback. Do not assume natural completion if a timeline can be stopped or skipped.",
+    "`wait` comienza en true, `speed` en 1 (0.1–8) y `from` en 0 segundos. La espera permite ordenar comandos posteriores. No asumas finalización natural si el Timeline puede detenerse u omitirse."
+  ]
+}

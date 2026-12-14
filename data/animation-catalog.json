@@ -1,0 +1,114 @@
+[
+  [
+    "animation",
+    "Animation",
+    "—",
+    "—",
+    "Animation source",
+    "Fuente de animación"
+  ],
+  [
+    "blend2",
+    "Blend2",
+    "Entrada; Mezcla",
+    "blend_amount: 0 [0,1]",
+    "Two inputs",
+    "Dos entradas"
+  ],
+  [
+    "blend3",
+    "Blend3",
+    "Negativa; Centro; Positiva",
+    "blend_amount: 0 [-1,1]",
+    "Three inputs",
+    "Tres entradas"
+  ],
+  [
+    "blendSpace1D",
+    "BlendSpace1D",
+    "Dynamic",
+    "blend_position: 0 [-10000,10000]",
+    "One-dimensional sample space",
+    "Espacio de muestras unidimensional"
+  ],
+  [
+    "blendSpace2D",
+    "BlendSpace2D",
+    "Dynamic",
+    "blend_position: [0,0] [-10000,10000]",
+    "Two-dimensional sample space",
+    "Espacio de muestras bidimensional"
+  ],
+  [
+    "timeSeek",
+    "TimeSeek",
+    "Entrada",
+    "seek_request: -1 [-1,100000]",
+    "Time request",
+    "Solicitud de tiempo"
+  ],
+  [
+    "transition",
+    "Transition",
+    "Dynamic",
+    "—",
+    "Transition graph",
+    "Grafo de transición"
+  ],
+  [
+    "stateMachine",
+    "StateMachine",
+    "Dynamic",
+    "—",
+    "State machine",
+    "Máquina de estados"
+  ],
+  [
+    "add2",
+    "Add2",
+    "Base; Aditiva",
+    "add_amount: 0 [0,1]",
+    "Additive blend",
+    "Mezcla aditiva"
+  ],
+  [
+    "add3",
+    "Add3",
+    "Negativa; Base; Positiva",
+    "add_amount: 0 [-1,1]",
+    "Signed additive blend",
+    "Mezcla aditiva con signo"
+  ],
+  [
+    "sub2",
+    "Sub2",
+    "Base; Sustractiva",
+    "sub_amount: 0 [0,1]",
+    "Subtractive blend",
+    "Mezcla sustractiva"
+  ],
+  [
+    "timeScale",
+    "TimeScale",
+    "Entrada",
+    "scale: 1 [-16,16]",
+    "Time scale",
+    "Escala temporal"
+  ],
+  [
+    "oneShot",
+    "OneShot",
+    "Base; Shot",
+    "—",
+    "One-shot input",
+    "Entrada de disparo único"
+  ],
+  [
+    "output",
+    "Output",
+    "Entrada",
+    "—",
+    "Final animation",
+    "Animación final"
+  ]
+]

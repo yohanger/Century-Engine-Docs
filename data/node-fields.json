@@ -1,0 +1,1423 @@
+{
+  "node": [
+    [
+      "id",
+      "\"\"",
+      "Identity / Identidad"
+    ],
+    [
+      "name",
+      "\"\"",
+      "Authored name / Nombre autorado"
+    ],
+    [
+      "parentId",
+      "null",
+      "Parent identity / Identidad padre"
+    ],
+    [
+      "active",
+      "true",
+      "Activation / Activación"
+    ],
+    [
+      "visible",
+      "true",
+      "Visibility / Visibilidad"
+    ],
+    [
+      "open",
+      "true",
+      "Editor expansion / Expansión editorial"
+    ],
+    [
+      "locked",
+      "false",
+      "Editor lock / Bloqueo editorial"
+    ],
+    [
+      "groups",
+      "[]",
+      "Group membership / Grupos"
+    ],
+    [
+      "layers",
+      "[0]",
+      "Layer IDs / IDs de capa"
+    ],
+    [
+      "scriptIds",
+      "[]",
+      "Attached script IDs / IDs de scripts"
+    ],
+    [
+      "props",
+      "{}",
+      "Type-specific data / Datos específicos"
+    ],
+    [
+      "tag",
+      "\"Untagged\"",
+      "Legacy tag / Etiqueta histórica"
+    ]
+  ],
+  "node3d": [
+    [
+      "position",
+      "[0,0,0]",
+      "Local spatial coordinates / Coordenadas locales"
+    ],
+    [
+      "rotation",
+      "[0,0,0]",
+      "Degrees / Grados"
+    ],
+    [
+      "scale",
+      "[1,1,1]",
+      "Scale factors / Factores de escala"
+    ]
+  ],
+  "sceneInstance": [
+    [
+      "props.sceneId",
+      "\"\"",
+      "Source scene identity / Identidad de escena fuente"
+    ]
+  ],
+  "camera": [
+    [
+      "props.fov",
+      "70",
+      "Degrees; descriptor range 10–140 / Grados; rango del descriptor 10–140"
+    ],
+    [
+      "props.main",
+      "false",
+      "Main camera declaration / Declaración de cámara principal"
+    ]
+  ],
+  "area3d": [
+    [
+      "props.monitoring",
+      "true",
+      "Detect other bodies/areas / Detectar otros cuerpos/áreas"
+    ],
+    [
+      "props.monitorable",
+      "true",
+      "Can be monitored by other areas / Monitorizable por otras áreas"
+    ]
+  ],
+  "collisionshape3d": [
+    [
+      "props.disabled",
+      "false",
+      "Shape disabled / Forma desactivada"
+    ],
+    [
+      "props.affectNavigation",
+      "true",
+      "Navigation participation / Participación en Navigation"
+    ],
+    [
+      "props.shape",
+      "{\"type\":\"BoxShape3D\",\"size\":[1,1,1]}",
+      "Box variant creation; other variants use different Shape3D records / Creación de variante caja; otras usan registros Shape3D distintos"
+    ]
+  ],
+  "terrain": [
+    [
+      "props.affectNavigation",
+      "true",
+      "Navigation participation / Participación en Navigation"
+    ]
+  ],
+  "skyMap": [
+    [
+      "props.skyPhases",
+      "[]",
+      "Sky phases / Fases del cielo"
+    ],
+    [
+      "props.syncCelestial",
+      "false",
+      "Celestial sync / Sincronización celeste"
+    ]
+  ],
+  "skyLight": [
+    [
+      "props.source",
+      "\"SpecifiedCubemap\"",
+      "Ambient source / Fuente ambiental"
+    ],
+    [
+      "props.skyMapId",
+      "\"\"",
+      "SkyMap reference / Referencia SkyMap"
+    ],
+    [
+      "props.assetId",
+      "\"\"",
+      "Asset reference / Referencia asset"
+    ],
+    [
+      "props.intensity",
+      "1",
+      "Intensity / Intensidad"
+    ],
+    [
+      "props.lowerHemisphereBlack",
+      "true",
+      "Lower hemisphere / Hemisferio inferior"
+    ],
+    [
+      "props.captureDistance",
+      "10",
+      "Capture distance / Distancia de captura"
+    ]
+  ],
+  "sphereReflectionCapture": [
+    [
+      "props.priority",
+      "0",
+      "Priority / Prioridad"
+    ],
+    [
+      "props.blend",
+      "1",
+      "Blend / Mezcla"
+    ]
+  ],
+  "boxReflectionCapture": [
+    [
+      "props.priority",
+      "0",
+      "Priority / Prioridad"
+    ],
+    [
+      "props.blend",
+      "1",
+      "Blend / Mezcla"
+    ]
+  ],
+  "lightmassImportanceVolume": [
+    [
+      "props.weight",
+      "4",
+      "Bake priority weight / Peso de prioridad de horneado"
+    ]
+  ],
+  "widget": [
+    [
+      "props.cameraMode",
+      "\"active\"",
+      "Camera target / Cámara objetivo"
+    ],
+    [
+      "props.cameraId",
+      "\"\"",
+      "Camera ID / ID de cámara"
+    ],
+    [
+      "props.space",
+      "\"screen\"",
+      "Presentation space / Espacio de presentación"
+    ],
+    [
+      "props.visible",
+      "true",
+      "Visibility / Visibilidad"
+    ],
+    [
+      "props.opacity",
+      "1",
+      "Opacity / Opacidad"
+    ],
+    [
+      "props.entries",
+      "[]",
+      "Resource entries / Entradas de recursos"
+    ]
+  ],
+  "vfx": [
+    [
+      "props.vfxId",
+      "\"\"",
+      "Effect resource / Recurso de efecto"
+    ],
+    [
+      "props.enabled",
+      "true",
+      "Activation / Activación"
+    ],
+    [
+      "props.seed",
+      "1",
+      "Seed / Semilla"
+    ]
+  ],
+  "postvolume": [
+    [
+      "props.shape",
+      "\"box\"",
+      "Volume shape / Forma del volumen"
+    ],
+    [
+      "props.profile",
+      "\"\"",
+      "Profile reference / Referencia de perfil"
+    ],
+    [
+      "props.enabled",
+      "true",
+      "Activation / Activación"
+    ],
+    [
+      "props.unbound",
+      "false",
+      "Unbounded influence / Influencia sin límites"
+    ],
+    [
+      "props.priority",
+      "0",
+      "Priority / Prioridad"
+    ],
+    [
+      "props.weight",
+      "1",
+      "Weight / Peso"
+    ],
+    [
+      "props.blendMode",
+      "\"spatial\"",
+      "Blend mode / Modo de mezcla"
+    ],
+    [
+      "props.blendDistance",
+      "2",
+      "Blend distance / Distancia de mezcla"
+    ],
+    [
+      "props.blendTime",
+      "0",
+      "Blend time / Tiempo de mezcla"
+    ]
+  ],
+  "subtract": [
+    [
+      "props.steps",
+      "8",
+      "Step count / Peldaños"
+    ],
+    [
+      "props.turn",
+      "0",
+      "Turn / Giro"
+    ],
+    [
+      "props.receiverId",
+      "\"\"",
+      "Receiver reference / Referencia receptora"
+    ],
+    [
+      "props.composeWithMeshSubtract",
+      "false",
+      "Composition / Composición"
+    ]
+  ],
+  "meshSubtract": [
+    [
+      "props.sourceId",
+      "\"\"",
+      "Source mesh / Malla fuente"
+    ],
+    [
+      "props.autoInset",
+      "0.1",
+      "Automatic inset / Inset automático"
+    ]
+  ],
+  "staticbody3d": [
+    [
+      "props.friction",
+      "0.5",
+      "Contact friction / Fricción de contacto"
+    ],
+    [
+      "props.restitution",
+      "0",
+      "Restitution / Restitución"
+    ],
+    [
+      "props.affectNavigation",
+      "true",
+      "Navigation participation / Participación en navegación"
+    ]
+  ],
+  "rigidbody3d": [
+    [
+      "props.mass",
+      "1",
+      "Mass / Masa"
+    ],
+    [
+      "props.gravityScale",
+      "1",
+      "Gravity multiplier / Multiplicador de gravedad"
+    ],
+    [
+      "props.linearDamping",
+      "0.05",
+      "Linear damping / Amortiguación lineal"
+    ],
+    [
+      "props.angularDamping",
+      "0.05",
+      "Angular damping / Amortiguación angular"
+    ],
+    [
+      "props.friction",
+      "0.5",
+      "Contact friction / Fricción"
+    ],
+    [
+      "props.restitution",
+      "0",
+      "Restitution / Restitución"
+    ],
+    [
+      "props.canSleep",
+      "true",
+      "Sleeping allowed / Reposo permitido"
+    ]
+  ],
+  "characterbody3d": [
+    [
+      "props.velocity",
+      "[0,0,0]",
+      "Velocity / Velocidad"
+    ],
+    [
+      "props.maxSlopeAngle",
+      "50",
+      "Maximum slope in degrees / Pendiente máxima en grados"
+    ],
+    [
+      "props.stepHeight",
+      "0.35",
+      "Step height (m) / Altura de escalón (m)"
+    ],
+    [
+      "props.floorSnap",
+      "0.5",
+      "Floor snap / Ajuste al suelo"
+    ],
+    [
+      "props.gravity",
+      "9.81",
+      "Gravity / Gravedad"
+    ],
+    [
+      "props.mass",
+      "80",
+      "Mass / Masa"
+    ]
+  ],
+  "animationtree": [
+    [
+      "props.meshFilter",
+      "\"cube\"",
+      "Initial geometry / Geometría inicial"
+    ],
+    [
+      "props.blendTreeIds",
+      "[]",
+      "Associated graphs / Grafos asociados"
+    ],
+    [
+      "props.blendTreeId",
+      "null",
+      "Main graph / Grafo principal"
+    ],
+    [
+      "props.modelPath",
+      "\"..\"",
+      "Model path / Ruta del modelo"
+    ],
+    [
+      "props.playing",
+      "true",
+      "Playback / Reproducción"
+    ],
+    [
+      "props.parameters",
+      "{}",
+      "Parameter values / Valores de parámetros"
+    ]
+  ],
+  "audio": [
+    [
+      "props.clip",
+      "\"\"",
+      "Audio asset / Recurso de audio"
+    ],
+    [
+      "props.group",
+      "\"ambient\"",
+      "3D creation group; UI uses ui / Grupo inicial 3D; UI usa ui"
+    ],
+    [
+      "props.mode",
+      "\"3d\"",
+      "3D creation mode; UI uses ui / Modo inicial 3D; UI usa ui"
+    ],
+    [
+      "props.volume",
+      "1",
+      "Gain / Ganancia"
+    ],
+    [
+      "props.pitch",
+      "1",
+      "Playback pitch / Tono"
+    ],
+    [
+      "props.loop",
+      "false",
+      "Loop / Bucle"
+    ],
+    [
+      "props.playOnStart",
+      "true",
+      "Autoplay / Reproducción inicial"
+    ],
+    [
+      "props.mute",
+      "false",
+      "Mute / Silencio"
+    ],
+    [
+      "props.delay",
+      "0",
+      "Delay / Retardo"
+    ],
+    [
+      "props.minDistance",
+      "1",
+      "Near distance / Distancia mínima"
+    ],
+    [
+      "props.maxDistance",
+      "30",
+      "Far distance / Distancia máxima"
+    ],
+    [
+      "props.rolloff",
+      "\"logarithmic\"",
+      "Attenuation / Atenuación"
+    ],
+    [
+      "props.spread",
+      "360",
+      "Authored spread / Dispersión autorada"
+    ],
+    [
+      "props.coneInner",
+      "360",
+      "Inner cone / Cono interior"
+    ],
+    [
+      "props.coneOuter",
+      "360",
+      "Outer cone / Cono exterior"
+    ],
+    [
+      "props.coneOuterGain",
+      "0",
+      "Outside cone gain / Ganancia exterior"
+    ],
+    [
+      "props.hrtf",
+      "false",
+      "HRTF / HRTF"
+    ],
+    [
+      "props.occlusion",
+      "false",
+      "Occlusion / Oclusión"
+    ]
+  ],
+  "cameraShake": [
+    [
+      "props.camera",
+      "\"\"",
+      "Camera reference / Referencia de cámara"
+    ],
+    [
+      "props.enabled",
+      "true",
+      "Activation / Activación"
+    ],
+    [
+      "props.autoPlay",
+      "true",
+      "Autoplay / Reproducción inicial"
+    ],
+    [
+      "props.loop",
+      "true",
+      "Loop / Bucle"
+    ],
+    [
+      "props.pattern",
+      "\"sine\"",
+      "Pattern / Patrón"
+    ],
+    [
+      "props.clip",
+      "\"\"",
+      "Clip reference / Referencia de clip"
+    ],
+    [
+      "props.position",
+      "[0,0.012,0]",
+      "Position amplitude / Amplitud de posición"
+    ],
+    [
+      "props.rotation",
+      "[0,0,0.12]",
+      "Rotation amplitude / Amplitud de rotación"
+    ],
+    [
+      "props.frequency",
+      "0.65",
+      "Frequency / Frecuencia"
+    ],
+    [
+      "props.duration",
+      "0",
+      "Duration / Duración"
+    ],
+    [
+      "props.blendIn",
+      "0.4",
+      "Entry blend / Mezcla de entrada"
+    ],
+    [
+      "props.blendOut",
+      "0.25",
+      "Exit blend / Mezcla de salida"
+    ],
+    [
+      "props.positionFrequency",
+      "[1,1,1]",
+      "Position frequency / Frecuencia de posición"
+    ],
+    [
+      "props.rotationFrequency",
+      "[1,1,1]",
+      "Rotation frequency / Frecuencia de rotación"
+    ],
+    [
+      "props.positionPhase",
+      "[0,0,0]",
+      "Position phase / Fase de posición"
+    ],
+    [
+      "props.rotationPhase",
+      "[0,0,0]",
+      "Rotation phase / Fase de rotación"
+    ]
+  ],
+  "canvas": [
+    [
+      "props.layer",
+      "10",
+      "Layer / Capa"
+    ],
+    [
+      "props.visible",
+      "true",
+      "Visibility / Visibilidad"
+    ],
+    [
+      "props.refW",
+      "1920",
+      "Reference width / Ancho de referencia"
+    ],
+    [
+      "props.refH",
+      "1080",
+      "Reference height / Alto de referencia"
+    ],
+    [
+      "props.alpha",
+      "1",
+      "Opacity / Opacidad"
+    ]
+  ],
+  "critters": [
+    [
+      "props.species",
+      "\"firefly\"",
+      "Species / Especie"
+    ],
+    [
+      "props.count",
+      "40",
+      "Population / Población"
+    ],
+    [
+      "props.radius",
+      "8",
+      "Habitat radius / Radio de hábitat"
+    ],
+    [
+      "props.minHeight",
+      "0.5",
+      "Minimum height / Altura mínima"
+    ],
+    [
+      "props.maxHeight",
+      "2.6",
+      "Maximum height / Altura máxima"
+    ],
+    [
+      "props.speed",
+      "0.55",
+      "Speed / Velocidad"
+    ],
+    [
+      "props.blink",
+      "3.2",
+      "Blink period / Período de destello"
+    ],
+    [
+      "props.sync",
+      "0.45",
+      "Synchronization / Sincronización"
+    ],
+    [
+      "props.brightness",
+      "1",
+      "Brightness / Brillo"
+    ],
+    [
+      "props.size",
+      "1",
+      "Size / Tamaño"
+    ],
+    [
+      "props.color",
+      "\"#c9ff4f\"",
+      "Color / Color"
+    ]
+  ],
+  "decal": [
+    [
+      "props.targetId",
+      "\"\"",
+      "Target mesh / Malla destino"
+    ],
+    [
+      "props.image",
+      "\"\"",
+      "Image asset / Recurso de imagen"
+    ],
+    [
+      "props.size",
+      "[1,1,0.5]",
+      "Projection dimensions / Dimensiones de proyección"
+    ],
+    [
+      "props.opacity",
+      "1",
+      "Opacity / Opacidad"
+    ]
+  ],
+  "gameplayObject": [
+    [
+      "props.recordKind",
+      "\"items\"",
+      "Database kind / Categoría de Database"
+    ],
+    [
+      "props.recordId",
+      "1",
+      "Record ID / ID de registro"
+    ],
+    [
+      "props.mode",
+      "\"inventory\"",
+      "Interaction mode / Modo de interacción"
+    ],
+    [
+      "props.slot",
+      "\"right\"",
+      "Slot / Ranura"
+    ],
+    [
+      "props.reach",
+      "2.2",
+      "Interaction reach / Alcance"
+    ],
+    [
+      "props.showIndicator",
+      "true",
+      "Indicator / Indicador"
+    ]
+  ],
+  "event": [
+    [
+      "props.reach",
+      "1.2",
+      "Interaction reach / Alcance"
+    ],
+    [
+      "props.cameraId",
+      "\"\"",
+      "Optional camera / Cámara opcional"
+    ],
+    [
+      "props.participantId",
+      "\"\"",
+      "Participant / Participante"
+    ],
+    [
+      "props.pages",
+      "newPage(1)",
+      "Page array; creation populates one page, not an empty array / Array de páginas; la creación lo inicializa con una página"
+    ]
+  ],
+  "model": [
+    [
+      "props.collider",
+      "\"box\"",
+      "Legacy collider setting / Configuración de colisionador anterior"
+    ]
+  ],
+  "mesh": [
+    [
+      "props.meshFilter",
+      "\"cube\"",
+      "Default filter if variant is unknown / Filtro por defecto si variante desconocida"
+    ],
+    [
+      "props.collider",
+      "\"trimesh\"",
+      "Legacy collider setting / Configuración de colisionador anterior"
+    ],
+    [
+      "color",
+      "\"#9aa4b5\"",
+      "Creation color / Color inicial"
+    ]
+  ],
+  "nature": [
+    [
+      "props.windSway",
+      "1",
+      "Wind sway / Oscilación por viento"
+    ]
+  ],
+  "navigation": [
+    [
+      "props.runtimeGeneration",
+      "\"modifiers\"",
+      "Runtime generation / Generación en runtime"
+    ],
+    [
+      "props.asset",
+      "\"\"",
+      "Baked asset / Recurso horneado"
+    ],
+    [
+      "scale",
+      "[20,6,20]",
+      "Initial bounds / Límites iniciales"
+    ]
+  ],
+  "spawn": [
+    [
+      "props.tag",
+      "\"player\"",
+      "Spawn tag / Etiqueta de aparición"
+    ]
+  ],
+  "trigger": [
+    [
+      "props.tag",
+      "\"zona\"",
+      "Tag / Etiqueta"
+    ],
+    [
+      "props.onEnter",
+      "\"\"",
+      "Entry event / Evento de entrada"
+    ],
+    [
+      "props.onExit",
+      "\"\"",
+      "Exit event / Evento de salida"
+    ],
+    [
+      "props.look",
+      "false",
+      "Look detection / Detección de mirada"
+    ],
+    [
+      "props.lookDistance",
+      "3",
+      "Look distance / Distancia de mirada"
+    ],
+    [
+      "props.onLook",
+      "\"\"",
+      "Look event / Evento de mirada"
+    ],
+    [
+      "props.onLookEnd",
+      "\"\"",
+      "Look end event / Fin de mirada"
+    ],
+    [
+      "scale",
+      "[4,3,4]",
+      "Initial volume / Volumen inicial"
+    ]
+  ],
+  "sprite2d": [
+    [
+      "props.image",
+      "\"\"",
+      "Image asset / Recurso de imagen"
+    ],
+    [
+      "props.filter",
+      "\"smooth\"",
+      "Texture filter / Filtro de textura"
+    ],
+    [
+      "props.flipX",
+      "false",
+      "Horizontal flip / Inversión horizontal"
+    ],
+    [
+      "props.flipY",
+      "false",
+      "Vertical flip / Inversión vertical"
+    ],
+    [
+      "props.paintW",
+      "64",
+      "Paint width / Ancho de pintura"
+    ],
+    [
+      "props.paintH",
+      "64",
+      "Paint height / Alto de pintura"
+    ],
+    [
+      "props.layer",
+      "10",
+      "Layer / Capa"
+    ]
+  ],
+  "sprite3d": [
+    [
+      "props.image",
+      "\"\"",
+      "Image asset / Recurso de imagen"
+    ],
+    [
+      "props.filter",
+      "\"smooth\"",
+      "Texture filter / Filtro de textura"
+    ],
+    [
+      "props.flipX",
+      "false",
+      "Horizontal flip / Inversión horizontal"
+    ],
+    [
+      "props.flipY",
+      "false",
+      "Vertical flip / Inversión vertical"
+    ],
+    [
+      "props.paintW",
+      "64",
+      "Paint width / Ancho de pintura"
+    ],
+    [
+      "props.paintH",
+      "64",
+      "Paint height / Alto de pintura"
+    ],
+    [
+      "props.pixelSize",
+      "0.01",
+      "World units per pixel / Unidades por píxel"
+    ],
+    [
+      "props.billboard",
+      "\"none\"",
+      "Billboard mode / Modo billboard"
+    ],
+    [
+      "props.doubleSided",
+      "true",
+      "Two sides / Doble cara"
+    ],
+    [
+      "props.unshaded",
+      "true",
+      "Unshaded / Sin iluminación"
+    ],
+    [
+      "props.alphaCut",
+      "0.05",
+      "Alpha threshold / Umbral alfa"
+    ],
+    [
+      "props.pivotX",
+      "0.5",
+      "Horizontal pivot / Pivote horizontal"
+    ],
+    [
+      "props.pivotY",
+      "1",
+      "Vertical pivot / Pivote vertical"
+    ]
+  ],
+  "text": [
+    [
+      "props.text",
+      "\"TEXTO\"",
+      "Text content / Contenido"
+    ],
+    [
+      "props.font",
+      "\"sansBold\"",
+      "Font / Fuente"
+    ],
+    [
+      "props.size",
+      "1",
+      "Size / Tamaño"
+    ],
+    [
+      "props.depth",
+      "0.3",
+      "Extrusion depth / Profundidad de extrusión"
+    ],
+    [
+      "props.bevel",
+      "0.02",
+      "Bevel / Bisel"
+    ],
+    [
+      "props.align",
+      "\"center\"",
+      "Alignment / Alineación"
+    ],
+    [
+      "props.lineHeight",
+      "1.25",
+      "Line height / Interlineado"
+    ],
+    [
+      "props.neon",
+      "false",
+      "Neon / Neón"
+    ],
+    [
+      "props.neonColor",
+      "\"#ff3df0\"",
+      "Neon color / Color neón"
+    ],
+    [
+      "props.neonEnergy",
+      "3",
+      "Emission / Emisión"
+    ],
+    [
+      "props.neonLight",
+      "\"strip\"",
+      "Light shape / Forma de luz"
+    ],
+    [
+      "props.neonLightEnergy",
+      "1.5",
+      "Light energy / Energía de luz"
+    ],
+    [
+      "props.neonRange",
+      "8",
+      "Light range / Alcance"
+    ],
+    [
+      "props.neonAngle",
+      "50",
+      "Light angle / Ángulo"
+    ]
+  ],
+  "water": [
+    [
+      "props.shape",
+      "\"ocean\"",
+      "Shape / Forma"
+    ],
+    [
+      "props.size",
+      "4000",
+      "Ocean side / Lado del océano"
+    ],
+    [
+      "props.width",
+      "40",
+      "Rectangle width / Ancho rectangular"
+    ],
+    [
+      "props.length",
+      "40",
+      "Rectangle length / Largo rectangular"
+    ],
+    [
+      "props.radius",
+      "20",
+      "Circle radius / Radio circular"
+    ],
+    [
+      "props.riverWidth",
+      "8",
+      "River width / Ancho de río"
+    ],
+    [
+      "props.points",
+      "[[-20,0,0],[0,0,0],[20,0,0]]",
+      "River control points / Puntos de control del río"
+    ],
+    [
+      "props.closed",
+      "false",
+      "Closed path / Trayecto cerrado"
+    ],
+    [
+      "props.smooth",
+      "true",
+      "Smooth path / Trayecto suavizado"
+    ],
+    [
+      "props.res",
+      "1.5",
+      "Cell size / Tamaño de celda"
+    ],
+    [
+      "props.flowSpeed",
+      "0",
+      "Flow speed m/s / Velocidad de corriente m/s"
+    ],
+    [
+      "props.flowDir",
+      "0",
+      "Flow direction in degrees / Dirección de corriente en grados"
+    ]
+  ],
+  "fluidcontainer3d": [
+    [
+      "props.liquidContainer.enabled",
+      "true",
+      "Activation / Activación"
+    ],
+    [
+      "props.liquidContainer.simulation",
+      "\"particles\"",
+      "Simulation / Simulación"
+    ],
+    [
+      "props.liquidContainer.quality",
+      "\"balanced\"",
+      "Quality / Calidad"
+    ],
+    [
+      "props.liquidContainer.liquidId",
+      "\"water\"",
+      "Liquid identity / Identidad de líquido"
+    ],
+    [
+      "props.liquidContainer.pourRate",
+      "0.5",
+      "Pour rate / Caudal"
+    ],
+    [
+      "props.liquidContainer.closed",
+      "false",
+      "Closed / Cerrado"
+    ],
+    [
+      "props.liquidContainer.showVessel",
+      "true",
+      "Vessel visibility / Visibilidad del recipiente"
+    ],
+    [
+      "props.liquidContainer.vessel",
+      "\"cup\"",
+      "Cup variant / Variante taza"
+    ],
+    [
+      "props.liquidContainer.shape",
+      "\"cylinder\"",
+      "Cup interior / Interior de taza"
+    ],
+    [
+      "props.liquidContainer.size",
+      "[0.08,0.1,0.08]",
+      "Cup dimensions / Dimensiones de taza"
+    ],
+    [
+      "props.liquidContainer.initialM3",
+      "0.00025",
+      "Cup initial volume m³ / Volumen inicial taza m³"
+    ]
+  ],
+  "road": [
+    [
+      "props.points",
+      "[[-12,0,0],[0,0,0],[12,0,0]]",
+      "Control points / Puntos de control"
+    ],
+    [
+      "props.pw",
+      "[1,1,1]",
+      "Width per point / Ancho por punto"
+    ],
+    [
+      "props.closed",
+      "false",
+      "Closed / Cerrado"
+    ],
+    [
+      "props.smooth",
+      "true",
+      "Smooth / Suave"
+    ],
+    [
+      "props.width",
+      "7",
+      "Width / Ancho"
+    ],
+    [
+      "props.lanes",
+      "2",
+      "Lanes / Carriles"
+    ],
+    [
+      "props.thickness",
+      "0.3",
+      "Thickness / Grosor"
+    ],
+    [
+      "props.conform",
+      "true",
+      "Terrain conform / Adaptación al terreno"
+    ],
+    [
+      "props.crossSlope",
+      "true",
+      "Cross slope / Pendiente transversal"
+    ],
+    [
+      "props.smoothing",
+      "3",
+      "Smoothing / Suavizado"
+    ],
+    [
+      "props.lift",
+      "0.05",
+      "Lift / Elevación"
+    ],
+    [
+      "props.step",
+      "1",
+      "Step / Paso"
+    ],
+    [
+      "props.sidewalks",
+      "false",
+      "Sidewalks / Aceras"
+    ],
+    [
+      "props.sideWidth",
+      "1.6",
+      "Sidewalk width / Ancho de acera"
+    ],
+    [
+      "props.curbHeight",
+      "0.15",
+      "Curb height / Altura del bordillo"
+    ],
+    [
+      "props.sideLeft",
+      "true",
+      "Left side / Lado izquierdo"
+    ],
+    [
+      "props.sideRight",
+      "true",
+      "Right side / Lado derecho"
+    ],
+    [
+      "props.centerStyle",
+      "\"double\"",
+      "Center marking / Marca central"
+    ],
+    [
+      "props.laneStyle",
+      "\"dashed\"",
+      "Lane marking / Marca de carril"
+    ],
+    [
+      "props.edgeLines",
+      "true",
+      "Edge lines / Líneas de borde"
+    ],
+    [
+      "props.edgeInset",
+      "0.25",
+      "Edge inset / Margen de borde"
+    ],
+    [
+      "props.markWidth",
+      "0.15",
+      "Mark width / Ancho de marca"
+    ],
+    [
+      "props.markGap",
+      "0.12",
+      "Mark gap / Separación"
+    ],
+    [
+      "props.dashLen",
+      "3",
+      "Dash length / Longitud de trazo"
+    ],
+    [
+      "props.dashGap",
+      "5",
+      "Dash gap / Separación de trazo"
+    ],
+    [
+      "props.markMode",
+      "\"paint\"",
+      "Marking mode / Modo de marca"
+    ],
+    [
+      "props.markHeight",
+      "0.08",
+      "Mark height / Altura de marca"
+    ]
+  ],
+  "light": [
+    [
+      "light.type",
+      "\"omni\"",
+      "Default variant / Variante inicial"
+    ],
+    [
+      "light.energy",
+      "1.5",
+      "Energy for default omni / Energía de omni inicial"
+    ],
+    [
+      "light.range",
+      "12",
+      "Range / Alcance"
+    ],
+    [
+      "light.decay",
+      "2",
+      "Decay / Atenuación"
+    ],
+    [
+      "light.spotAngle",
+      "45",
+      "Spot angle / Ángulo de foco"
+    ],
+    [
+      "light.areaWidth",
+      "2",
+      "Area width / Ancho de área"
+    ],
+    [
+      "light.areaHeight",
+      "1",
+      "Area height / Alto de área"
+    ],
+    [
+      "light.shadow",
+      "false",
+      "Shadow for default omni / Sombra de omni inicial"
+    ],
+    [
+      "light.style",
+      "\"steady\"",
+      "Style / Estilo"
+    ],
+    [
+      "light.speed",
+      "1",
+      "Speed / Velocidad"
+    ],
+    [
+      "light.amount",
+      "0.5",
+      "Amount / Intensidad de variación"
+    ],
+    [
+      "light.phase",
+      "0",
+      "Phase / Fase"
+    ],
+    [
+      "light.flareOn",
+      "false",
+      "Flare enabled / Flare activo"
+    ],
+    [
+      "light.flareSize",
+      "72",
+      "Flare size / Tamaño de flare"
+    ],
+    [
+      "light.flareIntensity",
+      "1",
+      "Flare intensity / Intensidad de flare"
+    ]
+  ],
+  "group": [
+    [
+      "collision",
+      "false",
+      "Compatibility group / Grupo de compatibilidad"
+    ]
+  ],
+  "primitive": [
+    [
+      "mat.shader",
+      "\"builtin:blockout\"",
+      "Legacy default shader / Shader anterior por defecto"
+    ],
+    [
+      "mat.mapping",
+      "\"object\"",
+      "Mapping / Mapeado"
+    ],
+    [
+      "mat.params",
+      "{}",
+      "Parameters / Parámetros"
+    ]
+  ]
+}

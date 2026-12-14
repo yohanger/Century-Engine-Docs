@@ -1,0 +1,46 @@
+collisionshape3d	box	Rectangular collision volume.	Volumen rectangular de colisión.
+collisionshape3d	sphere	Spherical collision volume.	Volumen esférico de colisión.
+collisionshape3d	capsule	Rounded capsule, useful for characters.	Cápsula redondeada, útil para personajes.
+collisionshape3d	mesh	Triangle mesh from a static source; static bodies only.	Malla triangular de fuente estática; solo cuerpos estáticos.
+primitive	box	Rectangular solid.	Sólido rectangular.
+primitive	ramp	Inclined wedge.	Cuña inclinada.
+primitive	stairs	Configurable stairway.	Escalera configurable.
+primitive	cylinder	Circular cylinder.	Cilindro circular.
+primitive	cone	Conical solid.	Sólido cónico.
+primitive	sphere	Spherical geometry.	Geometría esférica.
+primitive	plane	Flat surface.	Superficie plana.
+light	omni	Radial point emitter with range.	Emisor puntual radial con alcance.
+light	spot	Directed cone with angle and range.	Cono dirigido con ángulo y alcance.
+light	directional	Parallel rays; no finite influence radius.	Rayos paralelos; sin radio finito.
+light	area	Rectangular emitter with width and height.	Emisor rectangular con ancho y alto.
+light	candle	Warm point light with candle effect.	Luz puntual cálida con efecto de vela.
+light	torch	Point light with fire effect.	Luz puntual con efecto de fuego.
+light	phosphor	Point light with phosphorescent effect.	Luz puntual con efecto fosforescente.
+light	neon	Point light with neon effect.	Luz puntual con efecto de neón.
+light	strobe	Spotlight with alarm or strobe effect.	Foco con efecto de alarma o estrobo.
+light	lamp	Warm point-light preset.	Preset de luz puntual cálida.
+light	moon	Directional moonlight preset.	Preset de luz lunar direccional.
+text	text	3D text.	Texto 3D.
+road	road	Editable road path.	Recorrido de carretera editable.
+water	ocean	Large ocean surface.	Superficie oceánica extensa.
+water	rect	Rectangular lake or pool.	Lago o piscina rectangular.
+water	circle	Circular pond with radius.	Estanque circular con radio.
+water	river	River defined by a path and width.	Río definido por recorrido y ancho.
+fluidcontainer3d	cup	Small cylindrical cup.	Taza cilíndrica pequeña.
+fluidcontainer3d	bottle	Tall cylindrical bottle.	Botella cilíndrica alta.
+fluidcontainer3d	tank	Rectangular liquid tank.	Depósito rectangular.
+nature	grass	Short grass clump.	Mata de hierba corta.
+nature	tallgrass	Tall grass clump.	Mata de hierba alta.
+nature	flowers	Flower clump.	Mata de flores.
+nature	bush	Low bush.	Arbusto bajo.
+nature	pine	Conifer tree.	Árbol conífero.
+nature	tree	Broad tree.	Árbol frondoso.
+nature	rock	Decorative rock.	Roca decorativa.
+audio	audio3d	Spatial sound with attenuation.	Sonido espacial con atenuación.
+audio	audioui	Non-spatial UI sound.	Sonido UI no espacial.
+canvas	ui	Custom interface.	Interfaz propia.
+widget	widget	Reusable Widget resources with independent instances.	Recursos Widget reutilizables con instancias independientes.
+sprite2d	sprite2d	Screen-space image.	Imagen en pantalla.
+sprite2d	paint	Editable 2D pixel canvas.	Lienzo de píxeles 2D editable.
+sprite3d	sprite3d	World-space image.	Imagen en el mundo.
+sprite3d	paint	Editable 3D pixel canvas.	Lienzo de píxeles 3D editable.

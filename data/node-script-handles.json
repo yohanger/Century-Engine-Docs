@@ -1,0 +1,535 @@
+{
+  "animationtree": {
+    "name": "AnimationTreeHandle",
+    "bases": "NodeHandle, MeshControls, AnimationTreeControls",
+    "script": "AnimationTreeNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "area3d": {
+    "name": "Area3DHandle",
+    "bases": "NodeHandle",
+    "script": "Area3DNodeScriptHandle",
+    "members": [
+      "monitoring: boolean",
+      "monitorable: boolean",
+      "overlaps(): { type: 'body' | 'area'; id: string }[]"
+    ],
+    "extra_script_members": []
+  },
+  "audio": {
+    "name": "AudioNodeHandle",
+    "bases": "NodeHandle",
+    "script": "AudioNodeScriptHandle",
+    "members": [
+      "readonly playing: boolean",
+      "volume: number",
+      "pitch: number",
+      "play(): Promise<void>",
+      "stop(fade?: number): void",
+      "pause(): void",
+      "resume(): void"
+    ],
+    "extra_script_members": []
+  },
+  "boxReflectionCapture": {
+    "name": "BoxReflectionCaptureHandle",
+    "bases": "NodeHandle",
+    "script": "BoxReflectionCaptureNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "camera": {
+    "name": "CameraHandle",
+    "bases": "NodeHandle",
+    "script": "CameraNodeScriptHandle",
+    "members": [
+      "fov: number",
+      "acquire(options?: CameraTransitionOptions): CameraLease | null"
+    ],
+    "extra_script_members": []
+  },
+  "cameraShake": {
+    "name": "CameraShakeHandle",
+    "bases": "NodeHandle",
+    "script": "CameraShakeNodeScriptHandle",
+    "members": [
+      "enabled: boolean",
+      "autoPlay: boolean",
+      "loop: boolean",
+      "pattern: \"sine\" | \"noise\" | \"clip\"",
+      "shakePosition: Vec3",
+      "shakeRotation: Vec3",
+      "frequency: number",
+      "positionFrequency: Vec3",
+      "rotationFrequency: Vec3",
+      "positionPhase: Vec3",
+      "rotationPhase: Vec3",
+      "duration: number",
+      "blendIn: number",
+      "blendOut: number",
+      "playShake(options?: { intensity?: number }): boolean",
+      "stopShake(): boolean",
+      "setShakeIntensity(intensity: number): boolean",
+      "isShakePlaying(): boolean"
+    ],
+    "extra_script_members": []
+  },
+  "canvas": {
+    "name": "CanvasNodeHandle",
+    "bases": "NodeHandle",
+    "script": "CanvasNodeScriptHandle",
+    "members": [
+      "layer: number",
+      "canvasVisible: boolean",
+      "refW: number",
+      "refH: number",
+      "alpha: number"
+    ],
+    "extra_script_members": []
+  },
+  "characterbody3d": {
+    "name": "CharacterBody3DHandle",
+    "bases": "NodeHandle",
+    "script": "CharacterBody3DNodeScriptHandle",
+    "members": [
+      "gravity: number",
+      "maxSlopeAngle: number",
+      "mass: number",
+      "stepHeight: number",
+      "floorSnap: number",
+      "velocity: Vec3",
+      "configureMotion(patch: { gravity?: number | null; maxSlopeAngle?: number | null; stepHeight?: number | null; fallGravity?: number | null; terminalSpeed?: number | null }): void",
+      "resizeCapsule(radius: number, height: number): boolean",
+      "readonly ground: 'stable' | 'steep' | 'air'",
+      "readonly onFloor: boolean",
+      "readonly onWall: boolean",
+      "readonly onCeiling: boolean"
+    ],
+    "extra_script_members": []
+  },
+  "collisionshape3d": {
+    "name": "CollisionShape3DHandle",
+    "bases": "NodeHandle",
+    "script": "CollisionShape3DNodeScriptHandle",
+    "members": [
+      "size: Vec3",
+      "radius: number",
+      "height: number",
+      "disabled: boolean"
+    ],
+    "extra_script_members": []
+  },
+  "critters": {
+    "name": "CrittersHandle",
+    "bases": "NodeHandle",
+    "script": "CrittersNodeScriptHandle",
+    "members": [
+      "count: number",
+      "radius: number",
+      "minHeight: number",
+      "maxHeight: number",
+      "speed: number",
+      "blink: number",
+      "sync: number",
+      "brightness: number",
+      "size: number",
+      "color: string"
+    ],
+    "extra_script_members": []
+  },
+  "decal": {
+    "name": "DecalHandle",
+    "bases": "NodeHandle",
+    "script": "DecalNodeScriptHandle",
+    "members": [
+      "image: ResourceRef<'textures'>",
+      "size: Vec3",
+      "opacity: number"
+    ],
+    "extra_script_members": []
+  },
+  "event": {
+    "name": "EventNodeHandle",
+    "bases": "NodeHandle",
+    "script": "EventNodeScriptHandle",
+    "members": [
+      "getAnimationTree(selector?: string): AnimationTreeControls | undefined"
+    ],
+    "extra_script_members": []
+  },
+  "fluidcontainer3d": {
+    "name": "FluidContainer3DHandle",
+    "bases": "NodeHandle",
+    "script": "FluidContainer3DNodeScriptHandle",
+    "members": [
+      "liquidShape: \"cylinder\" | \"box\"",
+      "liquidSize: Vec3"
+    ],
+    "extra_script_members": []
+  },
+  "gameplayObject": {
+    "name": "GameplayObjectHandle",
+    "bases": "NodeHandle",
+    "script": "GameplayObjectNodeScriptHandle",
+    "members": [
+      "reach: number",
+      "showIndicator: boolean"
+    ],
+    "extra_script_members": []
+  },
+  "group": {
+    "name": "GroupHandle",
+    "bases": "NodeHandle",
+    "script": "GroupNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "light": {
+    "name": "LightNodeHandle",
+    "bases": "NodeHandle",
+    "script": "LightNodeScriptHandle",
+    "members": [
+      "temperature: number",
+      "flareOn: boolean",
+      "flareSize: number",
+      "shadowDistance: number",
+      "style: \"steady\" | \"candle\" | \"torch\" | \"pulse\" | \"neon\" | \"strobe\"",
+      "range: number",
+      "spotAngle: number",
+      "penumbra: number",
+      "areaWidth: number",
+      "areaHeight: number",
+      "speed: number",
+      "amount: number",
+      "flareIntensity: number",
+      "shadowBias: number",
+      "shadowNormalBias: number",
+      "readonly light: LightHandle"
+    ],
+    "extra_script_members": [
+      "readonly light: LightHandle"
+    ]
+  },
+  "lightmassImportanceVolume": {
+    "name": "LightmassImportanceVolumeHandle",
+    "bases": "NodeHandle",
+    "script": "LightmassImportanceVolumeNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "mesh": {
+    "name": "MeshHandle",
+    "bases": "NodeHandle, MeshControls",
+    "script": "MeshNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "meshSubtract": {
+    "name": "MeshSubtractHandle",
+    "bases": "NodeHandle",
+    "script": "MeshSubtractNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "model": {
+    "name": "ModelHandle",
+    "bases": "NodeHandle",
+    "script": "ModelNodeScriptHandle",
+    "members": [
+      "readonly materialSlots: string[]",
+      "getMaterial(slot: string): string",
+      "setMaterial(slot: string, material: ResourceRef<'materials'>): void",
+      "castShadow: boolean"
+    ],
+    "extra_script_members": []
+  },
+  "nature": {
+    "name": "NatureHandle",
+    "bases": "NodeHandle",
+    "script": "NatureNodeScriptHandle",
+    "members": [
+      "color: string",
+      "castShadow: boolean",
+      "windSway: number"
+    ],
+    "extra_script_members": []
+  },
+  "navigation": {
+    "name": "NavigationHandle",
+    "bases": "NodeHandle",
+    "script": "NavigationNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "node": {
+    "name": "PlainNodeHandle",
+    "bases": "NodeHandle",
+    "script": "PlainNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "node3d": {
+    "name": "Node3DHandle",
+    "bases": "NodeHandle",
+    "script": "Node3DNodeScriptHandle",
+    "members": [
+      "pourRate: number",
+      "liquidShape: \"cylinder\" | \"box\"",
+      "liquidSize: Vec3"
+    ],
+    "extra_script_members": []
+  },
+  "postvolume": {
+    "name": "PostvolumeHandle",
+    "bases": "NodeHandle",
+    "script": "PostvolumeNodeScriptHandle",
+    "members": [
+      "enabled: boolean",
+      "unbound: boolean",
+      "shape: 'box' | 'sphere'",
+      "profile: ResourceRef<'profiles'>",
+      "priority: number",
+      "weight: number",
+      "blendMode: 'instant' | 'spatial'",
+      "blendDistance: number",
+      "blendTime: number",
+      "behavior: 'steady' | 'pulse' | 'breathing' | 'flicker' | 'intermittent' | 'disturbance' | 'custom'",
+      "behaviorMin: number",
+      "behaviorMax: number",
+      "behaviorSpeed: number",
+      "behaviorVariation: number",
+      "behaviorSmoothness: number",
+      "behaviorPhase: number",
+      "behaviorSeed: number"
+    ],
+    "extra_script_members": []
+  },
+  "primitive": {
+    "name": "PrimitiveHandle",
+    "bases": "NodeHandle",
+    "script": "PrimitiveNodeScriptHandle",
+    "members": [
+      "material: ResourceRef<'materials'>",
+      "setMaterial(material: ResourceRef<'materials'>): void",
+      "color: string",
+      "roughness: number",
+      "metallic: number",
+      "opacity: number"
+    ],
+    "extra_script_members": []
+  },
+  "rigidbody3d": {
+    "name": "RigidBody3DHandle",
+    "bases": "NodeHandle",
+    "script": "RigidBody3DNodeScriptHandle",
+    "members": [
+      "friction: number",
+      "restitution: number",
+      "gravityScale: number",
+      "linearDamping: number",
+      "angularDamping: number",
+      "canSleep: boolean",
+      "readonly mass: number",
+      "velocity: Vec3",
+      "push(impulse: Vec3, at?: Vec3): void",
+      "applyForce(force: Vec3, at?: Vec3): void"
+    ],
+    "extra_script_members": []
+  },
+  "road": {
+    "name": "RoadHandle",
+    "bases": "NodeHandle",
+    "script": "RoadNodeScriptHandle",
+    "members": [
+      "readonly materialSlots: string[]",
+      "getMaterial(slot: 'asphalt' | 'center' | 'lanes' | 'side'): string",
+      "setMaterial(slot: 'asphalt' | 'center' | 'lanes' | 'side', material: ResourceRef<'materials'>): void",
+      "asphaltColor: string",
+      "asphaltRoughness: number",
+      "centerColor: string",
+      "centerRoughness: number",
+      "centerEmissive: number",
+      "lanesColor: string",
+      "lanesRoughness: number",
+      "lanesEmissive: number",
+      "sideColor: string",
+      "sideRoughness: number"
+    ],
+    "extra_script_members": []
+  },
+  "sceneInstance": {
+    "name": "SceneInstanceHandle",
+    "bases": "NodeHandle",
+    "script": "SceneInstanceNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "skyLight": {
+    "name": "SkyLightHandle",
+    "bases": "NodeHandle",
+    "script": "SkyLightNodeScriptHandle",
+    "members": [
+      "intensity: number"
+    ],
+    "extra_script_members": []
+  },
+  "skyMap": {
+    "name": "SkyMapHandle",
+    "bases": "NodeHandle",
+    "script": "SkyMapNodeScriptHandle",
+    "members": [
+      "material: ResourceRef<'environmentMaterials'>",
+      "setMaterial(material: ResourceRef<'environmentMaterials'>): void",
+      "readonly projection: string"
+    ],
+    "extra_script_members": []
+  },
+  "spawn": {
+    "name": "SpawnHandle",
+    "bases": "NodeHandle",
+    "script": "SpawnNodeScriptHandle",
+    "members": [
+      "spawnTag: string"
+    ],
+    "extra_script_members": []
+  },
+  "sphereReflectionCapture": {
+    "name": "SphereReflectionCaptureHandle",
+    "bases": "NodeHandle",
+    "script": "SphereReflectionCaptureNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "sprite2d": {
+    "name": "Sprite2DHandle",
+    "bases": "NodeHandle",
+    "script": "Sprite2DNodeScriptHandle",
+    "members": [
+      "image: ResourceRef<'textures'>",
+      "spriteRegionId: string",
+      "filter: 'smooth' | 'pixel'",
+      "flipX: boolean",
+      "flipY: boolean",
+      "layer: number"
+    ],
+    "extra_script_members": []
+  },
+  "sprite3d": {
+    "name": "Sprite3DHandle",
+    "bases": "NodeHandle",
+    "script": "Sprite3DNodeScriptHandle",
+    "members": [
+      "image: ResourceRef<'textures'>",
+      "spriteRegionId: string",
+      "filter: 'smooth' | 'pixel'",
+      "flipX: boolean",
+      "flipY: boolean",
+      "pixelSize: number",
+      "billboard: 'none' | 'y' | 'full'",
+      "doubleSided: boolean",
+      "unshaded: boolean",
+      "alphaCut: number",
+      "pivotX: number",
+      "pivotY: number",
+      "color: string"
+    ],
+    "extra_script_members": []
+  },
+  "staticbody3d": {
+    "name": "StaticBody3DHandle",
+    "bases": "NodeHandle",
+    "script": "StaticBody3DNodeScriptHandle",
+    "members": [
+      "friction: number",
+      "restitution: number"
+    ],
+    "extra_script_members": []
+  },
+  "subtract": {
+    "name": "SubtractHandle",
+    "bases": "NodeHandle",
+    "script": "SubtractNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "terrain": {
+    "name": "TerrainHandle",
+    "bases": "NodeHandle",
+    "script": "TerrainNodeScriptHandle",
+    "members": [],
+    "extra_script_members": []
+  },
+  "text": {
+    "name": "TextHandle",
+    "bases": "NodeHandle",
+    "script": "TextNodeScriptHandle",
+    "members": [
+      "text: string",
+      "font: 'sans' | 'sansBold' | 'serif' | 'serifBold'",
+      "size: number",
+      "depth: number",
+      "bevel: number",
+      "align: 'left' | 'center' | 'right'",
+      "lineHeight: number",
+      "neon: boolean",
+      "neonColor: string",
+      "neonEnergy: number",
+      "neonLight: 'none' | 'omni' | 'strip' | 'spot'",
+      "neonLightEnergy: number",
+      "neonRange: number",
+      "neonAngle: number",
+      "color: string"
+    ],
+    "extra_script_members": []
+  },
+  "trigger": {
+    "name": "TriggerHandle",
+    "bases": "NodeHandle",
+    "script": "TriggerNodeScriptHandle",
+    "members": [
+      "triggerTag: string",
+      "look: boolean",
+      "lookDistance: number"
+    ],
+    "extra_script_members": []
+  },
+  "vfx": {
+    "name": "VfxHandle",
+    "bases": "NodeHandle",
+    "script": "VfxNodeScriptHandle",
+    "members": [
+      "enabled: boolean"
+    ],
+    "extra_script_members": []
+  },
+  "water": {
+    "name": "WaterHandle",
+    "bases": "NodeHandle",
+    "script": "WaterNodeScriptHandle",
+    "members": [
+      "color: string",
+      "deepColor: string",
+      "opacity: number",
+      "roughness: number",
+      "foam: number",
+      "clarity: number",
+      "shoreFoam: number",
+      "shoreWidth: number",
+      "faceted: boolean",
+      "waveHeight: number",
+      "waveLength: number",
+      "waveSpeed: number",
+      "wind: number",
+      "windDir: number",
+      "ripples: number",
+      "rippleScale: number",
+      "texture: ResourceRef<'textures'>",
+      "textureMode: 'color' | 'normal'",
+      "textureScale: number",
+      "textureSpeed: number",
+      "textureStrength: number"
+    ],
+    "extra_script_members": []
+  }
+}
