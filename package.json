@@ -28,5 +28,11 @@
   },
   "devDependencies": {
     "@sveltia/cms": "5.7.5"
+  },
+  "overrides": {
+    "@docusaurus/plugin-content-docs": "3.9.2",
+    "@docusaurus/theme-common": "3.9.2",
+    "@docusaurus/module-type-aliases": "3.9.2",
+    "webpackbar": "7.0.0"
   }
 }
