@@ -26,7 +26,7 @@ export default {
       {type: 'doc', docId: 'reference/index', label: 'Reference', position: 'left'},
       {type: 'docsVersionDropdown', position: 'right', dropdownActiveClassDisabled: true},
       {type: 'localeDropdown', position: 'right'},
-      {href: '/Century-Engine-Docs/designer/', label: 'Designer', position: 'right'},
+      {href: 'pathname:///designer/', label: 'Designer', position: 'right'},
       {href: 'https://github.com/yohanger/Century-Engine-Docs', label: 'GitHub', position: 'right'},
     ]},
     footer: {style: 'dark', copyright: 'Century Engine · Documentation 1.0.0'},
