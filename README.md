@@ -1,6 +1,6 @@
 # Century Engine Documentation — 1.0.0
 
-**Internal review source / Fuente de revisión interna. Do not publish.**
+**Preview source / Fuente de revisión. Not an approved official release / No es una edición oficial aprobada.**
 
 The portal source is separate from the engine. The English Markdown is in `docs/`, the equivalent Spanish source in `i18n/es/docusaurus-plugin-content-docs/current/`. The source is tied to the engine revision approved for version 1.0.0. No engine checkout or private credentials are required to read the generated documentation.
 
@@ -10,13 +10,13 @@ The portal source is separate from the engine. The English Markdown is in `docs/
 
 - `npm run generate`: regenerate the technical references and original tutorial projects with Python 3.
 - `npm run verify`: verify navigation, language parity, declaration fingerprints, example archives and graph identities with Node.js and Python 3.
-- `npm ci`: install the exact dependencies once the lockfile has been generated and audited. The current lockfile is missing because the npm registry could not be resolved in the preparation environment.
-- `npm run start`, `npm run build`, `npm run serve`: Docusaurus commands; actual portal build and browser validation are still unverified.
+- `npm ci`: install the exact dependencies from the committed lockfile. Dependency security review is still pending.
+- `npm run start`, `npm run build`, `npm run serve`: Docusaurus commands. The bilingual production build passed on revision `520fca7e166f97400cc119c1ff200418522c63b3`; browser and Designer authentication are still unverified.
 - `npm run pdf`: render both languages with Pandoc and Python WeasyPrint from the same Markdown. The output is a review edition, not the final manual.
 
 ## Versioning and release
 
-The configured current docs edition is 1.0.0. Use the Docusaurus versioning workflow only after a release has been approved, preserving both language versions. The workflow validates a clean build; the deployment job is manual and also checks the publication record. Do not enable publication flags to bypass validation. The documentation repository and Pages destination have not been created or configured by this work.
+The configured current docs edition is 1.0.0. Use the Docusaurus versioning workflow only after a release has been approved, preserving both language versions. The workflow validates a clean build on pushes and pull requests. To deploy, open Actions → Documentation validation and publication → Run workflow, select `main` and `preview` (default) or `official`. Preview is publicly visible with a permanent bilingual review banner; it is not an approved release. Official deployment still requires all publication checks and bilingual editorial supplements. Both modes use the same Pages destination and replace the previous deployment. Do not enable publication flags to bypass validation.
 
 The documentation license and redistribution permissions remain to be ratified. Do not infer a license from the existence of this repository source.
 

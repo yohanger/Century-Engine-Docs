@@ -4,11 +4,22 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      edition:
+        description: 'Preview for review or approved official documentation'
+        required: true
+        type: choice
+        default: preview
+        options:
+          - preview
+          - official
 permissions:
   contents: read
 jobs:
   validate:
     runs-on: ubuntu-latest
+    env:
+      CENTURY_DOCS_EDITION: ${{ github.event_name == 'workflow_dispatch' && inputs.edition == 'official' && 'official' || 'preview' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,8 +31,24 @@ jobs:
       - run: python -m pip install -r requirements-designer.txt
       - run: npm ci
       - run: npm run build
+      - name: Verify edition and Designer output
+        shell: bash
+        run: |
+          set -euo pipefail
+          for page in build/index.html build/es/index.html; do
+            test -s "$page"
+            if [ "$CENTURY_DOCS_EDITION" = preview ]; then
+              grep -Fq 'PREVIEW 1.0.0' "$page"
+            elif grep -Fq 'PREVIEW 1.0.0' "$page"; then
+              echo "Official build contains preview banner: $page" >&2
+              exit 1
+            fi
+          done
+          test -s build/designer/index.html
+          test -s build/designer/config.yml
+          test -s build/designer/vendor/sveltia-cms.js
       - run: node scripts/check-publication.mjs
-        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.edition == 'official'
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
         with:
