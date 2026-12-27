@@ -40,6 +40,14 @@ sidebar_position: 1
 - [GraphicsSettings](graphics-settings.md)
 - [Animatable](animatable.md)
 - [Script context globals](globals.md)
+- [WeatherApi](weather.md)
+- [MessagesApi](messages.md)
+- [PhoneApi](phone.md)
+- [PcApi](pc.md)
+- [TruitchApi](truitch.md)
+- [DatabaseBattle](database-battle.md)
+- [AIApi](ai.md)
+- [NetworkApi](network.md)
 
 [Node-specific types](../nodes/index.md)
 

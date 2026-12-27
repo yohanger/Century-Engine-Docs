@@ -16,9 +16,11 @@ Son valores comunes del modelo. Aplicabilidad, sobrescrituras específicas, norm
 | `width` | `80` |
 | `height` | `24` |
 | `background` | `"transparent"` |
+| `hoverBackground` | `""` |
 | `color` | `"#ffffff"` |
 | `border` | `""` |
 | `borderRadius` | `0` |
+| `corners` | `"all"` |
 | `fontSize` | `16` |
 | `fontFamily` | `""` |
 | `fontAsset` | `""` |

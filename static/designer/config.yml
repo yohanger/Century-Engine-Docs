@@ -505,6 +505,35 @@ collections:
       sanitize_preview: true
       required: true
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: editor--blender-mcp
+    label: Create models, textures and shaders with Claude
+    file: docs/editor/blender-mcp.md
+    format: yaml-frontmatter
+    fields:
+    - name: title
+      label: Title
+      widget: string
+    - name: sidebar_position
+      label: Sidebar position
+      widget: number
+      value_type: int
+      min: 1
+    - name: body
+      label: Content
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: true
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: editor--shortcuts
     label: Editor shortcuts
     file: docs/editor/shortcuts.md
@@ -948,6 +977,64 @@ collections:
   - name: systems--streaming
     label: Scene streaming
     file: docs/systems/streaming.md
+    format: yaml-frontmatter
+    fields:
+    - name: title
+      label: Title
+      widget: string
+    - name: sidebar_position
+      label: Sidebar position
+      widget: number
+      value_type: int
+      min: 1
+    - name: body
+      label: Content
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: true
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: systems--weather
+    label: Weather and sky
+    file: docs/systems/weather.md
+    format: yaml-frontmatter
+    fields:
+    - name: title
+      label: Title
+      widget: string
+    - name: sidebar_position
+      label: Sidebar position
+      widget: number
+      value_type: int
+      min: 1
+    - name: body
+      label: Content
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: true
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: systems--devices
+    label: In-game phone and PC
+    file: docs/systems/devices.md
     format: yaml-frontmatter
     fields:
     - name: title
@@ -1674,6 +1761,35 @@ collections:
       sanitize_preview: true
       required: true
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: editor--blender-mcp
+    label: Crear modelos, texturas y shaders con Claude
+    file: i18n/es/docusaurus-plugin-content-docs/current/editor/blender-mcp.md
+    format: yaml-frontmatter
+    fields:
+    - name: title
+      label: Título
+      widget: string
+    - name: sidebar_position
+      label: Orden en el menú
+      widget: number
+      value_type: int
+      min: 1
+    - name: body
+      label: Contenido
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: true
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: editor--shortcuts
     label: Atajos del editor
     file: i18n/es/docusaurus-plugin-content-docs/current/editor/shortcuts.md
@@ -2143,6 +2259,64 @@ collections:
       sanitize_preview: true
       required: true
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: systems--weather
+    label: Clima y cielo
+    file: i18n/es/docusaurus-plugin-content-docs/current/systems/weather.md
+    format: yaml-frontmatter
+    fields:
+    - name: title
+      label: Título
+      widget: string
+    - name: sidebar_position
+      label: Orden en el menú
+      widget: number
+      value_type: int
+      min: 1
+    - name: body
+      label: Contenido
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: true
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: systems--devices
+    label: Móvil y PC del juego
+    file: i18n/es/docusaurus-plugin-content-docs/current/systems/devices.md
+    format: yaml-frontmatter
+    fields:
+    - name: title
+      label: Título
+      widget: string
+    - name: sidebar_position
+      label: Orden en el menú
+      widget: number
+      value_type: int
+      min: 1
+    - name: body
+      label: Contenido
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: true
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
 - name: es-tutorials
   label: ES · Tutoriales
   description: Fuentes editoriales. Las referencias generadas se actualizan desde sus datos.
@@ -2387,6 +2561,27 @@ collections:
   description: Add images, examples or explanations. The technical declaration stays unchanged.
   publish: false
   files:
+  - name: reference--api--ai
+    label: AIApi
+    file: data/editorial-notes/en/reference/api/ai.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--api--animatable
     label: Animatable
     file: data/editorial-notes/en/reference/api/animatable.md
@@ -2537,6 +2732,27 @@ collections:
   - name: reference--api--camera
     label: CameraApi
     file: data/editorial-notes/en/reference/api/camera.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--api--database-battle
+    label: DatabaseBattle
+    file: data/editorial-notes/en/reference/api/database-battle.md
     format: raw
     fields:
     - name: body
@@ -2828,9 +3044,51 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--api--messages
+    label: MessagesApi
+    file: data/editorial-notes/en/reference/api/messages.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--api--navigation
     label: NavApi
     file: data/editorial-notes/en/reference/api/navigation.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--api--network
+    label: NetworkApi
+    file: data/editorial-notes/en/reference/api/network.md
     format: raw
     fields:
     - name: body
@@ -2891,9 +3149,51 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--api--pc
+    label: PcApi
+    file: data/editorial-notes/en/reference/api/pc.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--api--perception-types
     label: Raycast and sensor types
     file: data/editorial-notes/en/reference/api/perception-types.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--api--phone
+    label: PhoneApi
+    file: data/editorial-notes/en/reference/api/phone.md
     format: raw
     fields:
     - name: body
@@ -3059,6 +3359,27 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--api--truitch
+    label: TruitchApi
+    file: data/editorial-notes/en/reference/api/truitch.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--api--ui
     label: UiApi
     file: data/editorial-notes/en/reference/api/ui.md
@@ -3083,6 +3404,27 @@ collections:
   - name: reference--api--variables
     label: VariablesApi
     file: data/editorial-notes/en/reference/api/variables.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--api--weather
+    label: WeatherApi
+    file: data/editorial-notes/en/reference/api/weather.md
     format: raw
     fields:
     - name: body
@@ -3148,6 +3490,48 @@ collections:
   description: Add images, examples or explanations. The technical declaration stays unchanged.
   publish: false
   files:
+  - name: reference--blueprint--achievement-isUnlocked
+    label: Is Achievement Unlocked
+    file: data/editorial-notes/en/reference/blueprint/achievement-isUnlocked.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--achievement-unlock
+    label: Unlock Achievement
+    file: data/editorial-notes/en/reference/blueprint/achievement-unlock.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--blueprint--animation-target-isPlaying
     label: Is Playing Animation
     file: data/editorial-notes/en/reference/blueprint/animation-target-isPlaying.md
@@ -4744,9 +5128,513 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--messages-close
+    label: Close Chat
+    file: data/editorial-notes/en/reference/blueprint/messages-close.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--messages-notify
+    label: Show Phone Notification
+    file: data/editorial-notes/en/reference/blueprint/messages-notify.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--messages-open
+    label: Open Chat
+    file: data/editorial-notes/en/reference/blueprint/messages-open.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--messages-send
+    label: Send Chat Message
+    file: data/editorial-notes/en/reference/blueprint/messages-send.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--messages-typing
+    label: Set Chat Typing
+    file: data/editorial-notes/en/reference/blueprint/messages-typing.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--messages-unread
+    label: Get Unread Messages
+    file: data/editorial-notes/en/reference/blueprint/messages-unread.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-authorityOf
+    label: Get Node Authority
+    file: data/editorial-notes/en/reference/blueprint/network-authorityOf.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-controllerOf
+    label: Get Node Controller
+    file: data/editorial-notes/en/reference/blueprint/network-controllerOf.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-despawn
+    label: Despawn Network Instance
+    file: data/editorial-notes/en/reference/blueprint/network-despawn.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-host
+    label: Host Network Session
+    file: data/editorial-notes/en/reference/blueprint/network-host.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-hostPeerId
+    label: Get Host Peer ID
+    file: data/editorial-notes/en/reference/blueprint/network-hostPeerId.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-isHost
+    label: Is Network Host
+    file: data/editorial-notes/en/reference/blueprint/network-isHost.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-join
+    label: Join Network Session
+    file: data/editorial-notes/en/reference/blueprint/network-join.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-leave
+    label: Leave Network Session
+    file: data/editorial-notes/en/reference/blueprint/network-leave.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-localPeerId
+    label: Get Local Peer ID
+    file: data/editorial-notes/en/reference/blueprint/network-localPeerId.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-peers
+    label: Get Network Peers
+    file: data/editorial-notes/en/reference/blueprint/network-peers.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-profiles
+    label: Get Network Profiles
+    file: data/editorial-notes/en/reference/blueprint/network-profiles.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-rpcTo
+    label: Call Remote Procedure
+    file: data/editorial-notes/en/reference/blueprint/network-rpcTo.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-setController
+    label: Set Node Controller
+    file: data/editorial-notes/en/reference/blueprint/network-setController.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-spawn
+    label: Spawn Network Prefab
+    file: data/editorial-notes/en/reference/blueprint/network-spawn.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-state
+    label: Get Network State
+    file: data/editorial-notes/en/reference/blueprint/network-state.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--network-visibility
+    label: Set Peer Visibility
+    file: data/editorial-notes/en/reference/blueprint/network-visibility.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--object-flag
+    label: Get Boolean Field
+    file: data/editorial-notes/en/reference/blueprint/object-flag.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--blueprint--object-get
     label: Get Field
     file: data/editorial-notes/en/reference/blueprint/object-get.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--object-items
+    label: Get Array Field
+    file: data/editorial-notes/en/reference/blueprint/object-items.md
     format: raw
     fields:
     - name: body
@@ -4786,9 +5674,51 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--object-numberField
+    label: Get Number Field
+    file: data/editorial-notes/en/reference/blueprint/object-numberField.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--blueprint--object-set
     label: Set Field
     file: data/editorial-notes/en/reference/blueprint/object-set.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--object-textField
+    label: Get Text Field
+    file: data/editorial-notes/en/reference/blueprint/object-textField.md
     format: raw
     fields:
     - name: body
@@ -4852,6 +5782,363 @@ collections:
   - name: reference--blueprint--party-items
     label: Get Inventory
     file: data/editorial-notes/en/reference/blueprint/party-items.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-addFile
+    label: Add PC File
+    file: data/editorial-notes/en/reference/blueprint/pc-addFile.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-app
+    label: Install PC Program
+    file: data/editorial-notes/en/reference/blueprint/pc-app.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-badge
+    label: Set PC Program Badge
+    file: data/editorial-notes/en/reference/blueprint/pc-badge.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-close
+    label: Leave PC
+    file: data/editorial-notes/en/reference/blueprint/pc-close.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-closeApp
+    label: Close PC Program
+    file: data/editorial-notes/en/reference/blueprint/pc-closeApp.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-fileExists
+    label: PC File Exists
+    file: data/editorial-notes/en/reference/blueprint/pc-fileExists.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-isOpen
+    label: Is PC in Use
+    file: data/editorial-notes/en/reference/blueprint/pc-isOpen.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-open
+    label: Open PC Program
+    file: data/editorial-notes/en/reference/blueprint/pc-open.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-openFile
+    label: Open PC File
+    file: data/editorial-notes/en/reference/blueprint/pc-openFile.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-removeFile
+    label: Move PC File to Bin
+    file: data/editorial-notes/en/reference/blueprint/pc-removeFile.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--pc-use
+    label: Use PC
+    file: data/editorial-notes/en/reference/blueprint/pc-use.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--phone-app
+    label: Install Phone App
+    file: data/editorial-notes/en/reference/blueprint/phone-app.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--phone-badge
+    label: Set App Badge
+    file: data/editorial-notes/en/reference/blueprint/phone-badge.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--phone-close
+    label: Close Phone
+    file: data/editorial-notes/en/reference/blueprint/phone-close.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--phone-home
+    label: Go to Phone Home
+    file: data/editorial-notes/en/reference/blueprint/phone-home.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--phone-isOpen
+    label: Is Phone Open
+    file: data/editorial-notes/en/reference/blueprint/phone-isOpen.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--phone-open
+    label: Open Phone
+    file: data/editorial-notes/en/reference/blueprint/phone-open.md
     format: raw
     fields:
     - name: body
@@ -4999,6 +6286,27 @@ collections:
   - name: reference--blueprint--property-audioGroup--string
     label: Get / Set audioGroup
     file: data/editorial-notes/en/reference/blueprint/property-audioGroup--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--property-autoplay--boolean
+    label: Get / Set autoplay
+    file: data/editorial-notes/en/reference/blueprint/property-autoplay--boolean.md
     format: raw
     fields:
     - name: body
@@ -5188,6 +6496,27 @@ collections:
   - name: reference--blueprint--property-color--string
     label: Get / Set color
     file: data/editorial-notes/en/reference/blueprint/property-color--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--property-corners--string
+    label: Get / Set corners
+    file: data/editorial-notes/en/reference/blueprint/property-corners--string.md
     format: raw
     fields:
     - name: body
@@ -5689,6 +7018,27 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--property-hoverBackground--string
+    label: Get / Set hoverBackground
+    file: data/editorial-notes/en/reference/blueprint/property-hoverBackground--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--blueprint--property-items--array
     label: Get / Set items
     file: data/editorial-notes/en/reference/blueprint/property-items--array.md
@@ -6172,6 +7522,90 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--property-selectedSlotBackground--string
+    label: Get / Set selectedSlotBackground
+    file: data/editorial-notes/en/reference/blueprint/property-selectedSlotBackground--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--property-shape--string
+    label: Get / Set shape
+    file: data/editorial-notes/en/reference/blueprint/property-shape--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--property-slotBackground--string
+    label: Get / Set slotBackground
+    file: data/editorial-notes/en/reference/blueprint/property-slotBackground--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--property-slotBorder--string
+    label: Get / Set slotBorder
+    file: data/editorial-notes/en/reference/blueprint/property-slotBorder--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--blueprint--property-slots--number
     label: Get / Set slots
     file: data/editorial-notes/en/reference/blueprint/property-slots--number.md
@@ -6214,9 +7648,51 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--property-startAngle--number
+    label: Get / Set startAngle
+    file: data/editorial-notes/en/reference/blueprint/property-startAngle--number.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--blueprint--property-step--number
     label: Get / Set step
     file: data/editorial-notes/en/reference/blueprint/property-step--number.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--property-sweepAngle--number
+    label: Get / Set sweepAngle
+    file: data/editorial-notes/en/reference/blueprint/property-sweepAngle--number.md
     format: raw
     fields:
     - name: body
@@ -6343,6 +7819,27 @@ collections:
   - name: reference--blueprint--property-textVerticalAlign--string
     label: Get / Set textVerticalAlign
     file: data/editorial-notes/en/reference/blueprint/property-textVerticalAlign--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--property-thickness--number
+    label: Get / Set thickness
+    file: data/editorial-notes/en/reference/blueprint/property-thickness--number.md
     format: raw
     fields:
     - name: body
@@ -6634,6 +8131,69 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--steam-available
+    label: Steam Available
+    file: data/editorial-notes/en/reference/blueprint/steam-available.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--steam-isAchievementUnlocked
+    label: Is Steam Achievement Unlocked
+    file: data/editorial-notes/en/reference/blueprint/steam-isAchievementUnlocked.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--steam-unlockAchievement
+    label: Unlock Steam Achievement
+    file: data/editorial-notes/en/reference/blueprint/steam-unlockAchievement.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--blueprint--string-append
     label: Append
     file: data/editorial-notes/en/reference/blueprint/string-append.md
@@ -6742,6 +8302,363 @@ collections:
   - name: reference--blueprint--string-split
     label: Split
     file: data/editorial-notes/en/reference/blueprint/string-split.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--string-values
+    label: Text with Arguments
+    file: data/editorial-notes/en/reference/blueprint/string-values.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--text-releasePause
+    label: Release Text Pause
+    file: data/editorial-notes/en/reference/blueprint/text-releasePause.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--text-revealAll
+    label: Reveal Full Text
+    file: data/editorial-notes/en/reference/blueprint/text-revealAll.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--text-revealStatus
+    label: Read Text Cursor
+    file: data/editorial-notes/en/reference/blueprint/text-revealStatus.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--text-revealStep
+    label: Step Text Reveal
+    file: data/editorial-notes/en/reference/blueprint/text-revealStep.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--text-revealView
+    label: Get Revealed Text and Portrait
+    file: data/editorial-notes/en/reference/blueprint/text-revealView.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-chat
+    label: Send Truitch Chat
+    file: data/editorial-notes/en/reference/blueprint/truitch-chat.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-clear
+    label: Clear Truitch Chat
+    file: data/editorial-notes/en/reference/blueprint/truitch-clear.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-close
+    label: Close Truitch
+    file: data/editorial-notes/en/reference/blueprint/truitch-close.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-end
+    label: End Truitch Stream
+    file: data/editorial-notes/en/reference/blueprint/truitch-end.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-event
+    label: Show Truitch Event
+    file: data/editorial-notes/en/reference/blueprint/truitch-event.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-live
+    label: Start Truitch Stream
+    file: data/editorial-notes/en/reference/blueprint/truitch-live.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-open
+    label: Open Truitch
+    file: data/editorial-notes/en/reference/blueprint/truitch-open.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-pause
+    label: Pause Truitch Video
+    file: data/editorial-notes/en/reference/blueprint/truitch-pause.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-play
+    label: Play Truitch Video
+    file: data/editorial-notes/en/reference/blueprint/truitch-play.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-state
+    label: Get Truitch State
+    file: data/editorial-notes/en/reference/blueprint/truitch-state.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--truitch-viewers
+    label: Set Truitch Viewers
+    file: data/editorial-notes/en/reference/blueprint/truitch-viewers.md
     format: raw
     fields:
     - name: body
@@ -7096,9 +9013,93 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--widget-complete
+    label: Complete Widget Request
+    file: data/editorial-notes/en/reference/blueprint/widget-complete.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--widget-intent
+    label: Emit Widget Intent
+    file: data/editorial-notes/en/reference/blueprint/widget-intent.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--widget-itemId
+    label: Get List Item ID
+    file: data/editorial-notes/en/reference/blueprint/widget-itemId.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--blueprint--widget-moveInventory
     label: Move Inventory Slot
     file: data/editorial-notes/en/reference/blueprint/widget-moveInventory.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--widget-numberedItem
+    label: Numbered List Item
+    file: data/editorial-notes/en/reference/blueprint/widget-numberedItem.md
     format: raw
     fields:
     - name: body
@@ -7141,6 +9142,27 @@ collections:
   - name: reference--blueprint--widget-row
     label: Get Visible Row
     file: data/editorial-notes/en/reference/blueprint/widget-row.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--blueprint--widget-selection
+    label: Move List Selection
+    file: data/editorial-notes/en/reference/blueprint/widget-selection.md
     format: raw
     fields:
     - name: body
@@ -7503,6 +9525,27 @@ collections:
   - name: reference--events--crossFadeAnimationState
     label: Cross Fade State
     file: data/editorial-notes/en/reference/events/crossFadeAnimationState.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--events--databaseBattle
+    label: Database battle
+    file: data/editorial-notes/en/reference/events/databaseBattle.md
     format: raw
     fields:
     - name: body
@@ -9206,6 +11249,27 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--nodes--cloud
+    label: Cloud
+    file: data/editorial-notes/en/reference/nodes/cloud.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--nodes--collisionshape3d
     label: CollisionShape3D
     file: data/editorial-notes/en/reference/nodes/collisionshape3d.md
@@ -9416,6 +11480,27 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--nodes--marker
+    label: Marker
+    file: data/editorial-notes/en/reference/nodes/marker.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--nodes--mesh
     label: Mesh3D
     file: data/editorial-notes/en/reference/nodes/mesh.md
@@ -9521,6 +11606,48 @@ collections:
       sanitize_preview: true
       required: false
       hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--nodes--networkSpawner
+    label: Network Spawner
+    file: data/editorial-notes/en/reference/nodes/networkSpawner.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--nodes--networkSynchronizer
+    label: Network Synchronizer
+    file: data/editorial-notes/en/reference/nodes/networkSynchronizer.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
   - name: reference--nodes--node
     label: Node
     file: data/editorial-notes/en/reference/nodes/node.md
@@ -9545,6 +11672,27 @@ collections:
   - name: reference--nodes--node3d
     label: Node3D
     file: data/editorial-notes/en/reference/nodes/node3d.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--nodes--npc
+    label: NPC
+    file: data/editorial-notes/en/reference/nodes/npc.md
     format: raw
     fields:
     - name: body
@@ -9692,6 +11840,27 @@ collections:
   - name: reference--nodes--skyMap
     label: SkyMap
     file: data/editorial-notes/en/reference/nodes/skyMap.md
+    format: raw
+    fields:
+    - name: body
+      label: Notes and examples
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Insert images with alt text and use a normal paragraph for the caption. Use Markdown mode for technical syntax.
+  - name: reference--nodes--smartObject
+    label: Smart Object
+    file: data/editorial-notes/en/reference/nodes/smartObject.md
     format: raw
     fields:
     - name: body
@@ -10691,6 +12860,27 @@ collections:
   description: Añade imágenes, ejemplos o explicaciones. La definición técnica se conserva.
   publish: false
   files:
+  - name: reference--api--ai
+    label: AIApi
+    file: data/editorial-notes/es/reference/api/ai.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--api--animatable
     label: Animatable
     file: data/editorial-notes/es/reference/api/animatable.md
@@ -10841,6 +13031,27 @@ collections:
   - name: reference--api--camera
     label: CameraApi
     file: data/editorial-notes/es/reference/api/camera.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--api--database-battle
+    label: DatabaseBattle
+    file: data/editorial-notes/es/reference/api/database-battle.md
     format: raw
     fields:
     - name: body
@@ -11132,9 +13343,51 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--api--messages
+    label: MessagesApi
+    file: data/editorial-notes/es/reference/api/messages.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--api--navigation
     label: NavApi
     file: data/editorial-notes/es/reference/api/navigation.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--api--network
+    label: NetworkApi
+    file: data/editorial-notes/es/reference/api/network.md
     format: raw
     fields:
     - name: body
@@ -11195,9 +13448,51 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--api--pc
+    label: PcApi
+    file: data/editorial-notes/es/reference/api/pc.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--api--perception-types
     label: Tipos de raycast y sensores
     file: data/editorial-notes/es/reference/api/perception-types.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--api--phone
+    label: PhoneApi
+    file: data/editorial-notes/es/reference/api/phone.md
     format: raw
     fields:
     - name: body
@@ -11363,6 +13658,27 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--api--truitch
+    label: TruitchApi
+    file: data/editorial-notes/es/reference/api/truitch.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--api--ui
     label: UiApi
     file: data/editorial-notes/es/reference/api/ui.md
@@ -11387,6 +13703,27 @@ collections:
   - name: reference--api--variables
     label: VariablesApi
     file: data/editorial-notes/es/reference/api/variables.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--api--weather
+    label: WeatherApi
+    file: data/editorial-notes/es/reference/api/weather.md
     format: raw
     fields:
     - name: body
@@ -11452,6 +13789,48 @@ collections:
   description: Añade imágenes, ejemplos o explicaciones. La definición técnica se conserva.
   publish: false
   files:
+  - name: reference--blueprint--achievement-isUnlocked
+    label: Is Achievement Unlocked
+    file: data/editorial-notes/es/reference/blueprint/achievement-isUnlocked.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--achievement-unlock
+    label: Unlock Achievement
+    file: data/editorial-notes/es/reference/blueprint/achievement-unlock.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--blueprint--animation-target-isPlaying
     label: Is Playing Animation
     file: data/editorial-notes/es/reference/blueprint/animation-target-isPlaying.md
@@ -13048,9 +15427,513 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--messages-close
+    label: Close Chat
+    file: data/editorial-notes/es/reference/blueprint/messages-close.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--messages-notify
+    label: Show Phone Notification
+    file: data/editorial-notes/es/reference/blueprint/messages-notify.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--messages-open
+    label: Open Chat
+    file: data/editorial-notes/es/reference/blueprint/messages-open.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--messages-send
+    label: Send Chat Message
+    file: data/editorial-notes/es/reference/blueprint/messages-send.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--messages-typing
+    label: Set Chat Typing
+    file: data/editorial-notes/es/reference/blueprint/messages-typing.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--messages-unread
+    label: Get Unread Messages
+    file: data/editorial-notes/es/reference/blueprint/messages-unread.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-authorityOf
+    label: Get Node Authority
+    file: data/editorial-notes/es/reference/blueprint/network-authorityOf.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-controllerOf
+    label: Get Node Controller
+    file: data/editorial-notes/es/reference/blueprint/network-controllerOf.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-despawn
+    label: Despawn Network Instance
+    file: data/editorial-notes/es/reference/blueprint/network-despawn.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-host
+    label: Host Network Session
+    file: data/editorial-notes/es/reference/blueprint/network-host.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-hostPeerId
+    label: Get Host Peer ID
+    file: data/editorial-notes/es/reference/blueprint/network-hostPeerId.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-isHost
+    label: Is Network Host
+    file: data/editorial-notes/es/reference/blueprint/network-isHost.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-join
+    label: Join Network Session
+    file: data/editorial-notes/es/reference/blueprint/network-join.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-leave
+    label: Leave Network Session
+    file: data/editorial-notes/es/reference/blueprint/network-leave.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-localPeerId
+    label: Get Local Peer ID
+    file: data/editorial-notes/es/reference/blueprint/network-localPeerId.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-peers
+    label: Get Network Peers
+    file: data/editorial-notes/es/reference/blueprint/network-peers.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-profiles
+    label: Get Network Profiles
+    file: data/editorial-notes/es/reference/blueprint/network-profiles.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-rpcTo
+    label: Call Remote Procedure
+    file: data/editorial-notes/es/reference/blueprint/network-rpcTo.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-setController
+    label: Set Node Controller
+    file: data/editorial-notes/es/reference/blueprint/network-setController.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-spawn
+    label: Spawn Network Prefab
+    file: data/editorial-notes/es/reference/blueprint/network-spawn.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-state
+    label: Get Network State
+    file: data/editorial-notes/es/reference/blueprint/network-state.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--network-visibility
+    label: Set Peer Visibility
+    file: data/editorial-notes/es/reference/blueprint/network-visibility.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--object-flag
+    label: Get Boolean Field
+    file: data/editorial-notes/es/reference/blueprint/object-flag.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--blueprint--object-get
     label: Get Field
     file: data/editorial-notes/es/reference/blueprint/object-get.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--object-items
+    label: Get Array Field
+    file: data/editorial-notes/es/reference/blueprint/object-items.md
     format: raw
     fields:
     - name: body
@@ -13090,9 +15973,51 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--object-numberField
+    label: Get Number Field
+    file: data/editorial-notes/es/reference/blueprint/object-numberField.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--blueprint--object-set
     label: Set Field
     file: data/editorial-notes/es/reference/blueprint/object-set.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--object-textField
+    label: Get Text Field
+    file: data/editorial-notes/es/reference/blueprint/object-textField.md
     format: raw
     fields:
     - name: body
@@ -13156,6 +16081,363 @@ collections:
   - name: reference--blueprint--party-items
     label: Get Inventory
     file: data/editorial-notes/es/reference/blueprint/party-items.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-addFile
+    label: Add PC File
+    file: data/editorial-notes/es/reference/blueprint/pc-addFile.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-app
+    label: Install PC Program
+    file: data/editorial-notes/es/reference/blueprint/pc-app.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-badge
+    label: Set PC Program Badge
+    file: data/editorial-notes/es/reference/blueprint/pc-badge.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-close
+    label: Leave PC
+    file: data/editorial-notes/es/reference/blueprint/pc-close.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-closeApp
+    label: Close PC Program
+    file: data/editorial-notes/es/reference/blueprint/pc-closeApp.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-fileExists
+    label: PC File Exists
+    file: data/editorial-notes/es/reference/blueprint/pc-fileExists.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-isOpen
+    label: Is PC in Use
+    file: data/editorial-notes/es/reference/blueprint/pc-isOpen.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-open
+    label: Open PC Program
+    file: data/editorial-notes/es/reference/blueprint/pc-open.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-openFile
+    label: Open PC File
+    file: data/editorial-notes/es/reference/blueprint/pc-openFile.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-removeFile
+    label: Move PC File to Bin
+    file: data/editorial-notes/es/reference/blueprint/pc-removeFile.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--pc-use
+    label: Use PC
+    file: data/editorial-notes/es/reference/blueprint/pc-use.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--phone-app
+    label: Install Phone App
+    file: data/editorial-notes/es/reference/blueprint/phone-app.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--phone-badge
+    label: Set App Badge
+    file: data/editorial-notes/es/reference/blueprint/phone-badge.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--phone-close
+    label: Close Phone
+    file: data/editorial-notes/es/reference/blueprint/phone-close.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--phone-home
+    label: Go to Phone Home
+    file: data/editorial-notes/es/reference/blueprint/phone-home.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--phone-isOpen
+    label: Is Phone Open
+    file: data/editorial-notes/es/reference/blueprint/phone-isOpen.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--phone-open
+    label: Open Phone
+    file: data/editorial-notes/es/reference/blueprint/phone-open.md
     format: raw
     fields:
     - name: body
@@ -13303,6 +16585,27 @@ collections:
   - name: reference--blueprint--property-audioGroup--string
     label: Get / Set audioGroup
     file: data/editorial-notes/es/reference/blueprint/property-audioGroup--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--property-autoplay--boolean
+    label: Get / Set autoplay
+    file: data/editorial-notes/es/reference/blueprint/property-autoplay--boolean.md
     format: raw
     fields:
     - name: body
@@ -13492,6 +16795,27 @@ collections:
   - name: reference--blueprint--property-color--string
     label: Get / Set color
     file: data/editorial-notes/es/reference/blueprint/property-color--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--property-corners--string
+    label: Get / Set corners
+    file: data/editorial-notes/es/reference/blueprint/property-corners--string.md
     format: raw
     fields:
     - name: body
@@ -13993,6 +17317,27 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--property-hoverBackground--string
+    label: Get / Set hoverBackground
+    file: data/editorial-notes/es/reference/blueprint/property-hoverBackground--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--blueprint--property-items--array
     label: Get / Set items
     file: data/editorial-notes/es/reference/blueprint/property-items--array.md
@@ -14476,6 +17821,90 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--property-selectedSlotBackground--string
+    label: Get / Set selectedSlotBackground
+    file: data/editorial-notes/es/reference/blueprint/property-selectedSlotBackground--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--property-shape--string
+    label: Get / Set shape
+    file: data/editorial-notes/es/reference/blueprint/property-shape--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--property-slotBackground--string
+    label: Get / Set slotBackground
+    file: data/editorial-notes/es/reference/blueprint/property-slotBackground--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--property-slotBorder--string
+    label: Get / Set slotBorder
+    file: data/editorial-notes/es/reference/blueprint/property-slotBorder--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--blueprint--property-slots--number
     label: Get / Set slots
     file: data/editorial-notes/es/reference/blueprint/property-slots--number.md
@@ -14518,9 +17947,51 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--property-startAngle--number
+    label: Get / Set startAngle
+    file: data/editorial-notes/es/reference/blueprint/property-startAngle--number.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--blueprint--property-step--number
     label: Get / Set step
     file: data/editorial-notes/es/reference/blueprint/property-step--number.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--property-sweepAngle--number
+    label: Get / Set sweepAngle
+    file: data/editorial-notes/es/reference/blueprint/property-sweepAngle--number.md
     format: raw
     fields:
     - name: body
@@ -14647,6 +18118,27 @@ collections:
   - name: reference--blueprint--property-textVerticalAlign--string
     label: Get / Set textVerticalAlign
     file: data/editorial-notes/es/reference/blueprint/property-textVerticalAlign--string.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--property-thickness--number
+    label: Get / Set thickness
+    file: data/editorial-notes/es/reference/blueprint/property-thickness--number.md
     format: raw
     fields:
     - name: body
@@ -14938,6 +18430,69 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--steam-available
+    label: Steam Available
+    file: data/editorial-notes/es/reference/blueprint/steam-available.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--steam-isAchievementUnlocked
+    label: Is Steam Achievement Unlocked
+    file: data/editorial-notes/es/reference/blueprint/steam-isAchievementUnlocked.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--steam-unlockAchievement
+    label: Unlock Steam Achievement
+    file: data/editorial-notes/es/reference/blueprint/steam-unlockAchievement.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--blueprint--string-append
     label: Append
     file: data/editorial-notes/es/reference/blueprint/string-append.md
@@ -15046,6 +18601,363 @@ collections:
   - name: reference--blueprint--string-split
     label: Split
     file: data/editorial-notes/es/reference/blueprint/string-split.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--string-values
+    label: Text with Arguments
+    file: data/editorial-notes/es/reference/blueprint/string-values.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--text-releasePause
+    label: Release Text Pause
+    file: data/editorial-notes/es/reference/blueprint/text-releasePause.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--text-revealAll
+    label: Reveal Full Text
+    file: data/editorial-notes/es/reference/blueprint/text-revealAll.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--text-revealStatus
+    label: Read Text Cursor
+    file: data/editorial-notes/es/reference/blueprint/text-revealStatus.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--text-revealStep
+    label: Step Text Reveal
+    file: data/editorial-notes/es/reference/blueprint/text-revealStep.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--text-revealView
+    label: Get Revealed Text and Portrait
+    file: data/editorial-notes/es/reference/blueprint/text-revealView.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-chat
+    label: Send Truitch Chat
+    file: data/editorial-notes/es/reference/blueprint/truitch-chat.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-clear
+    label: Clear Truitch Chat
+    file: data/editorial-notes/es/reference/blueprint/truitch-clear.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-close
+    label: Close Truitch
+    file: data/editorial-notes/es/reference/blueprint/truitch-close.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-end
+    label: End Truitch Stream
+    file: data/editorial-notes/es/reference/blueprint/truitch-end.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-event
+    label: Show Truitch Event
+    file: data/editorial-notes/es/reference/blueprint/truitch-event.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-live
+    label: Start Truitch Stream
+    file: data/editorial-notes/es/reference/blueprint/truitch-live.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-open
+    label: Open Truitch
+    file: data/editorial-notes/es/reference/blueprint/truitch-open.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-pause
+    label: Pause Truitch Video
+    file: data/editorial-notes/es/reference/blueprint/truitch-pause.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-play
+    label: Play Truitch Video
+    file: data/editorial-notes/es/reference/blueprint/truitch-play.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-state
+    label: Get Truitch State
+    file: data/editorial-notes/es/reference/blueprint/truitch-state.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--truitch-viewers
+    label: Set Truitch Viewers
+    file: data/editorial-notes/es/reference/blueprint/truitch-viewers.md
     format: raw
     fields:
     - name: body
@@ -15400,9 +19312,93 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--widget-complete
+    label: Complete Widget Request
+    file: data/editorial-notes/es/reference/blueprint/widget-complete.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--widget-intent
+    label: Emit Widget Intent
+    file: data/editorial-notes/es/reference/blueprint/widget-intent.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--widget-itemId
+    label: Get List Item ID
+    file: data/editorial-notes/es/reference/blueprint/widget-itemId.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--blueprint--widget-moveInventory
     label: Move Inventory Slot
     file: data/editorial-notes/es/reference/blueprint/widget-moveInventory.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--widget-numberedItem
+    label: Numbered List Item
+    file: data/editorial-notes/es/reference/blueprint/widget-numberedItem.md
     format: raw
     fields:
     - name: body
@@ -15445,6 +19441,27 @@ collections:
   - name: reference--blueprint--widget-row
     label: Get Visible Row
     file: data/editorial-notes/es/reference/blueprint/widget-row.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--blueprint--widget-selection
+    label: Move List Selection
+    file: data/editorial-notes/es/reference/blueprint/widget-selection.md
     format: raw
     fields:
     - name: body
@@ -15807,6 +19824,27 @@ collections:
   - name: reference--events--crossFadeAnimationState
     label: Cross Fade State
     file: data/editorial-notes/es/reference/events/crossFadeAnimationState.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--events--databaseBattle
+    label: Combate de Database
+    file: data/editorial-notes/es/reference/events/databaseBattle.md
     format: raw
     fields:
     - name: body
@@ -17510,6 +21548,27 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--nodes--cloud
+    label: Cloud
+    file: data/editorial-notes/es/reference/nodes/cloud.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--nodes--collisionshape3d
     label: CollisionShape3D
     file: data/editorial-notes/es/reference/nodes/collisionshape3d.md
@@ -17720,6 +21779,27 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--nodes--marker
+    label: Marker
+    file: data/editorial-notes/es/reference/nodes/marker.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--nodes--mesh
     label: Mesh3D
     file: data/editorial-notes/es/reference/nodes/mesh.md
@@ -17825,6 +21905,48 @@ collections:
       sanitize_preview: true
       required: false
       hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--nodes--networkSpawner
+    label: Network Spawner
+    file: data/editorial-notes/es/reference/nodes/networkSpawner.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--nodes--networkSynchronizer
+    label: Network Synchronizer
+    file: data/editorial-notes/es/reference/nodes/networkSynchronizer.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
   - name: reference--nodes--node
     label: Node
     file: data/editorial-notes/es/reference/nodes/node.md
@@ -17849,6 +21971,27 @@ collections:
   - name: reference--nodes--node3d
     label: Node3D
     file: data/editorial-notes/es/reference/nodes/node3d.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--nodes--npc
+    label: NPC
+    file: data/editorial-notes/es/reference/nodes/npc.md
     format: raw
     fields:
     - name: body
@@ -17996,6 +22139,27 @@ collections:
   - name: reference--nodes--skyMap
     label: SkyMap
     file: data/editorial-notes/es/reference/nodes/skyMap.md
+    format: raw
+    fields:
+    - name: body
+      label: Notas y ejemplos
+      widget: markdown
+      modes:
+      - rich_text
+      - raw
+      editor_components:
+      - code-block
+      - image
+      - table
+      - hr
+      captioned_images: false
+      linked_images: false
+      sanitize_preview: true
+      required: false
+      hint: Inserta imágenes con texto alternativo y un pie en un párrafo normal. Usa Markdown para sintaxis técnica.
+  - name: reference--nodes--smartObject
+    label: Smart Object
+    file: data/editorial-notes/es/reference/nodes/smartObject.md
     format: raw
     fields:
     - name: body

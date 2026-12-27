@@ -3,7 +3,7 @@ title: "Water"
 sidebar_position: 34
 ---
 
-Represents water surfaces in ocean, lake, pond or river forms. Set the shape and water parameters; a surface is not a bounded FluidContainer3D vessel.
+Represents water surfaces: dripping plane, ocean, lake, pond, river or puddle. Set the shape and water parameters; a surface is not a bounded FluidContainer3D vessel.
 
 | Field | Value |
 | --- | --- |
@@ -19,6 +19,8 @@ Represents water surfaces in ocean, lake, pond or river forms. Set the shape and
 | `rect` | Rectangular lake or pool. |
 | `circle` | Circular pond with radius. |
 | `river` | River defined by a path and width. |
+| `drip` | Still plane with falling drops; no swimming. This is the default when adding Water. |
+| `puddle` | Visual sheet with an irregular outline: it reflects and ripples, but nothing floats or swims in it. |
 
 ## Selected declared fields
 
@@ -75,6 +77,14 @@ interface WaterHandle extends NodeHandle {
   textureScale: number
   textureSpeed: number
   textureStrength: number
+  reflection: number
+  layerTexture: ResourceRef<'textures'> | 'builtin:leaves' | 'builtin:algae'
+  layerScale: number
+  layerAmount: number
+  layerDepth: number
+  layerSpeed: number
+  drips: number
+  dripColor: string
 }
 interface WaterNodeScriptHandle extends NodeScriptHandle, WaterHandle {
   readonly type: 'water'

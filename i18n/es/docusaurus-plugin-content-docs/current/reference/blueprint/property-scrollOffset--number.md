@@ -1,6 +1,6 @@
 ---
 title: "Get / Set scrollOffset"
-sidebar_position: 143
+sidebar_position: 215
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

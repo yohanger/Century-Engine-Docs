@@ -13,6 +13,7 @@ Choose a node by responsibility, not by the shape of its editor icon. Compatibil
 | [Node3D](node3d.md) | `node` | Groups objects under a shared local transform. A container does not create a mesh or a physics body by itself. |
 | [Scene instance](sceneInstance.md) | `node3d` | Links another scene as a subtree. Edit linked content at its source; cyclic scene links are invalid. |
 | [Spatial group](group.md) | `node3d` | Legacy spatial grouping preserved for existing scenes. Use Node3D for new spatial hierarchies, or editorial groups for organization. |
+| [Marker](marker.md) | `node3d` | Scene anchor with a logical key, used for NPC points, routes and cameras. It has no geometry or collision in the game. |
 
 ## Physics
 
@@ -63,6 +64,8 @@ Choose a node by responsibility, not by the shape of its editor icon. Compatibil
 | [Event](event.md) | `node3d` | Defines a gameplay entity with pages, graphics, conditions and commands. Set page conditions and execution triggers; the graphic alone does not execute an event. |
 | [Gameplay Object](gameplayObject.md) | `node3d` | Represents an interactable object associated with configured data records. Select the corresponding record and interaction configuration; this is not a generic rendering or physics node. |
 | [Critter cluster](critters.md) | `node3d` | Distributes small visual animals with configurable movement and distribution. It does not replace a general CharacterBody3D controller. |
+| [NPC](npc.md) | `node3d` | Links a Database record with a scene body, its points and its battler. It is an agent controller, not the visible character: assign the body it drives. |
+| [Smart Object](smartObject.md) | `node3d` | World object that advertises interaction slots to agents. The runtime grants the reservations. |
 
 ## Animation
 
@@ -74,10 +77,11 @@ Choose a node by responsibility, not by the shape of its editor icon. Compatibil
 
 | Node | Base identifier | Purpose |
 | --- | --- | --- |
-| [Water](water.md) | `node3d` | Represents water surfaces in ocean, lake, pond or river forms. Set the shape and water parameters; a surface is not a bounded FluidContainer3D vessel. |
+| [Water](water.md) | `node3d` | Represents water surfaces: dripping plane, ocean, lake, pond, river or puddle. Set the shape and water parameters; a surface is not a bounded FluidContainer3D vessel. |
 | [Fluid container](fluidcontainer3d.md) | `node3d` | Represents a vessel and its liquid content. Set vessel dimensions and fill volume; intended for bounded liquid rather than oceans or terrain water. |
 | [Terrain](terrain.md) | `node` | Creates and edits relief through terrain tools. The node provides hierarchy identity; its renderer is owned by the terrain authority. Respect terrain resolution and piece boundaries. |
 | [Nature](nature.md) | `node3d` | Places individual procedural vegetation or rocks. Choose a built-in variant and configure wind or shadows as supported. Distinct from foliage painted on terrain. |
+| [Cloud](cloud.md) | `node3d` | Draws one volumetric cloud sky moved by the shared scene wind, with lightning only during storms. It is drawn over SkyMap and does not replace it; the position of the node has no effect. |
 
 ## Audio
 
@@ -92,3 +96,10 @@ Choose a node by responsibility, not by the shape of its editor icon. Compatibil
 | [Canvas (Sprite2D)](canvas.md) | `node3d` | Presents an interface with a reference resolution and presentation order. Configure UI content and presentation; it is neither a physical mesh nor a gameplay trigger. |
 | [Widget](widget.md) | `node3d` | Presents one or more reusable Widget resources in screen or world space. Add an entry with a .widget resource and configure camera, presentation space and input. |
 | [Sprite2D](sprite2d.md) | `node3d` | Displays a screen-space image or editable pixel canvas. Supply a texture or canvas content; use Sprite3D for an image in the world. |
+
+## Network
+
+| Node | Base identifier | Purpose |
+| --- | --- | --- |
+| [Network Spawner](networkSpawner.md) | `node3d` | Declares which prefabs can be replicated and the instance limit of the target container. |
+| [Network Synchronizer](networkSynchronizer.md) | `node3d` | Declares the replicated fields of its root object through a ReplicationConfig resource. |

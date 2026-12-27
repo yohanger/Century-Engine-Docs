@@ -11,3 +11,5 @@ sidebar_position: 1
 - [Working with the Event Editor](events.md)
 
 - [Editor shortcuts](shortcuts.md)
+
+- [Create models, textures and shaders with Claude](blender-mcp.md)

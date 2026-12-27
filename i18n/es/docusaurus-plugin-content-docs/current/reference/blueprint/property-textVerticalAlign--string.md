@@ -1,6 +1,6 @@
 ---
 title: "Get / Set textVerticalAlign"
-sidebar_position: 150
+sidebar_position: 222
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

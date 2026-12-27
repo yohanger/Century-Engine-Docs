@@ -23,7 +23,7 @@ Consulta [Mesh3D](../reference/nodes/mesh.md), [Light](../reference/nodes/light.
 
 ## Elegir una configuración de renderizado
 
-Al crear un proyecto, selecciona Forward+, Mobile o Compatibility. Estos nombres seleccionan configuraciones del renderizador WebGL; no son tres backends gráficos independientes. Forward+ usa el perfil alto y efectos avanzados. Mobile usa el perfil medio con oclusión ambiental desactivada. Compatibility parte de la configuración clásica, con la mayoría de efectos desactivados. Reducir la calidad gráfica no elimina el procesamiento de colisiones o Events.
+Al crear un proyecto, selecciona Forward+, Mobile, Compatibility o Retro. Estos nombres seleccionan configuraciones del renderizador WebGL; no son backends gráficos independientes. Forward+ usa el perfil alto y efectos avanzados. Mobile usa el perfil medio con oclusión ambiental desactivada. Compatibility parte de la configuración clásica, con la mayoría de efectos desactivados. Retro utiliza sombreado Century PBR, iluminación Century Radiance, LOD y lotes estáticos; un proyecto Retro no ofrece los demás métodos en sus ajustes. Reducir la calidad gráfica no elimina el procesamiento de colisiones o Events.
 
 Comienza con Compatibility si construyes una escena narrativa pequeña en un equipo limitado. Coloca una luz direccional para orientar el escenario y añade una luz omni o spot solo donde la narrativa necesite iluminación local. Selecciona la luz e inspecciona energía, color y alcance cuando corresponda. Emplea objetos estáticos para geometría fija y objetos movibles para el movimiento de gameplay. No uses una captura de reflexión ni un volumen Lightmass Importance como fuente de luz: tienen otras responsabilidades.
 

@@ -89,6 +89,7 @@ See [Century Events](../../systems/events.md) for the execution model.
 | [Rename actor](nameActor.md) | `nameActor` |
 | [Call common event](commonEvent.md) | `commonEvent` |
 | [Quests and documents](journal.md) | `journal` |
+| [Database battle](databaseBattle.md) | `databaseBattle` |
 
 ## Movement
 

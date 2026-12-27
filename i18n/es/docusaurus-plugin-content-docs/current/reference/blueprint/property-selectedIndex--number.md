@@ -1,6 +1,6 @@
 ---
 title: "Get / Set selectedIndex"
-sidebar_position: 190
+sidebar_position: 270
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

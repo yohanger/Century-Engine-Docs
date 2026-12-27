@@ -33,7 +33,7 @@ Los atajos siguientes corresponden al registro de comandos del editor de escena.
 | Mover | `W` |
 | Rotar | `E` |
 | Escalar | `R` |
-| Manipulador universal | `Y` |
+| Manipulador universal | `T` |
 | Herramienta Road | `U` |
 | Pincel de terreno | `B` |
 | Ejecutar / detener | `F5` |

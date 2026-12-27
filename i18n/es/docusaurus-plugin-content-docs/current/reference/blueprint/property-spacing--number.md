@@ -1,6 +1,6 @@
 ---
 title: "Get / Set spacing"
-sidebar_position: 125
+sidebar_position: 197
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

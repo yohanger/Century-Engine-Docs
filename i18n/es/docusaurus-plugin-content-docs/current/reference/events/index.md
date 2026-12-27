@@ -89,6 +89,7 @@ Consulta [Century Events](../../systems/events.md) para el modelo de ejecución.
 | [Cambiar nombre / apodo](nameActor.md) | `nameActor` |
 | [Llamar evento común](commonEvent.md) | `commonEvent` |
 | [Misiones y documentos](journal.md) | `journal` |
+| [Combate de Database](databaseBattle.md) | `databaseBattle` |
 
 ## Movimiento
 

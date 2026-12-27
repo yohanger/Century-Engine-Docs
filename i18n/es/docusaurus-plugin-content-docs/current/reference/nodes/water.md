@@ -3,7 +3,7 @@ title: "Water"
 sidebar_position: 34
 ---
 
-Representa superficies de agua en formas de océano, lago, estanque o río. Configura forma y parámetros; una superficie no es un recipiente FluidContainer3D.
+Representa superficies de agua: gotero, océano, lago, estanque, río o charco. Configura forma y parámetros; una superficie no es un recipiente FluidContainer3D.
 
 | Campo | Valor |
 | --- | --- |
@@ -19,6 +19,8 @@ Representa superficies de agua en formas de océano, lago, estanque o río. Conf
 | `rect` | Lago o piscina rectangular. |
 | `circle` | Estanque circular con radio. |
 | `river` | Río definido por recorrido y ancho. |
+| `drip` | Plano de agua quieta con gotas que caen; no se nada. Es la variante inicial al añadir Water. |
+| `puddle` | Lámina visual de contorno irregular: refleja y hace ondas, pero nada flota ni se nada en ella. |
 
 ## Campos declarados seleccionados
 
@@ -75,6 +77,14 @@ interface WaterHandle extends NodeHandle {
   textureScale: number
   textureSpeed: number
   textureStrength: number
+  reflection: number
+  layerTexture: ResourceRef<'textures'> | 'builtin:leaves' | 'builtin:algae'
+  layerScale: number
+  layerAmount: number
+  layerDepth: number
+  layerSpeed: number
+  drips: number
+  dripColor: string
 }
 interface WaterNodeScriptHandle extends NodeScriptHandle, WaterHandle {
   readonly type: 'water'

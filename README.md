@@ -2,7 +2,7 @@
 
 **Preview source / Fuente de revisión. Not an approved official release / No es una edición oficial aprobada.**
 
-The portal source is separate from the engine. The English Markdown is in `docs/`, the equivalent Spanish source in `i18n/es/docusaurus-plugin-content-docs/current/`. The source is tied to the engine revision approved for version 1.0.0. No engine checkout or private credentials are required to read the generated documentation.
+The portal source is separate from the engine. The English Markdown is in `docs/`, the equivalent Spanish source in `i18n/es/docusaurus-plugin-content-docs/current/`. The reference data was refreshed on 27/12/2026 from engine revision `ad90fdd` (branch `1.0.0`). No engine checkout or private credentials are required to read the generated documentation.
 
 `data/` contains source-derived metadata snapshots, not a copy of the engine source. `scripts/generate-reference.py` renders those snapshots to Markdown; it does not extract or validate the entire productive registry. Editorial chapters are kept outside its generated reference directories. Do not edit generated reference pages independently of the snapshots and generator.
 
@@ -11,7 +11,7 @@ The portal source is separate from the engine. The English Markdown is in `docs/
 - `npm run generate`: regenerate the technical references and original tutorial projects with Python 3.
 - `npm run verify`: verify navigation, language parity, declaration fingerprints, example archives and graph identities with Node.js and Python 3.
 - `npm ci`: install the exact dependencies from the committed lockfile. Dependency security review is still pending.
-- `npm run start`, `npm run build`, `npm run serve`: Docusaurus commands. The bilingual production build passed on revision `520fca7e166f97400cc119c1ff200418522c63b3`; browser and Designer authentication are still unverified.
+- `npm run start`, `npm run build`, `npm run serve`: Docusaurus commands. The bilingual production build passed on revision `520fca7e166f97400cc119c1ff200418522c63b3`, before this refresh; browser and Designer authentication are still unverified.
 - `npm run pdf`: render both languages with Pandoc and Python WeasyPrint from the same Markdown. The output is a review edition, not the final manual.
 
 ## Versioning and release
@@ -23,7 +23,7 @@ The documentation license and redistribution permissions remain to be ratified. 
 
 ## Coverage of this local edition
 
-433 topics in each language, 158 matched LF type declarations, 43 node entries, 85 Event entries, 31 Widget entries, 193 Blueprint reference pages, 57 Shader Graph descriptors and 14 animation graph kinds. Two original .lfproj files accompany the narrative tutorial. Archive integrity, internal references, syntax and negative tests passed; engine import, play, save/load and export remain untested here. The publication record remains closed until all acceptance evidence exists.
+531 pages in each language, 190 matched LF type declarations, 49 node entries, 86 Event entries, 31 Widget entries, 273 Blueprint reference pages (indexes included), 57 Shader Graph descriptors and 14 animation graph kinds. Two original .lfproj files accompany the narrative tutorial. Archive integrity, internal references, syntax and negative tests passed; engine import, play, save/load and export remain untested here. The publication record remains closed until all acceptance evidence exists.
 
 ## Visual authoring / Designer
 

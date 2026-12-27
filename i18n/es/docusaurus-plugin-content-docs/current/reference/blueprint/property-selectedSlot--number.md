@@ -1,6 +1,6 @@
 ---
 title: "Get / Set selectedSlot"
-sidebar_position: 186
+sidebar_position: 263
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

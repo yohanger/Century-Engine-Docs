@@ -1,6 +1,6 @@
 ---
 title: "Get / Set value"
-sidebar_position: 165
+sidebar_position: 237
 ---
 
 These operations are generated as a pair by the Widget consumer. The target is a live control reference, not a control name or a serialized identifier.

@@ -83,6 +83,7 @@ See [Blueprint fundamentals](../../systems/blueprint.md) before authoring a grap
 | [Replace](string-replace.md) | `string.replace` | `pure` |
 | [Text Length](string-length.md) | `string.length` | `pure` |
 | [To String](convert-string.md) | `convert.string` | `pure` |
+| [Text with Arguments](string-values.md) | `string.values` | `pure` |
 
 ## Collections
 
@@ -110,6 +111,10 @@ See [Blueprint fundamentals](../../systems/blueprint.md) before authoring a grap
 | [Make color](value-color.md) | `value.color` | `pure` |
 | [Make array](value-array.md) | `value.array` | `pure` |
 | [Make object](value-object.md) | `value.object` | `pure` |
+| [Get Text Field](object-textField.md) | `object.textField` | `pure` |
+| [Get Number Field](object-numberField.md) | `object.numberField` | `pure` |
+| [Get Boolean Field](object-flag.md) | `object.flag` | `pure` |
+| [Get Array Field](object-items.md) | `object.items` | `pure` |
 
 ## Debug
 
@@ -137,6 +142,11 @@ See [Blueprint fundamentals](../../systems/blueprint.md) before authoring a grap
 | --- | --- | --- |
 | [Move Inventory Slot](widget-moveInventory.md) | `widget.moveInventory` | `effect` |
 | [Set Widget Visible](widget-visible.md) | `widget.visible` | `effect` |
+| [Complete Widget Request](widget-complete.md) | `widget.complete` | `effect` |
+| [Emit Widget Intent](widget-intent.md) | `widget.intent` | `effect` |
+| [Move List Selection](widget-selection.md) | `widget.selection` | `pure` |
+| [Get List Item ID](widget-itemId.md) | `widget.itemId` | `pure` |
+| [Numbered List Item](widget-numberedItem.md) | `widget.numberedItem` | `pure` |
 
 ## Multimedia
 
@@ -182,6 +192,106 @@ See [Blueprint fundamentals](../../systems/blueprint.md) before authoring a grap
 | [Get Database Record](database-record.md) | `database.record` | `pure` |
 | [Call Common Event](game-common.md) | `game.common` | `latent` |
 
+## Text
+
+| Operation | ID | Kind |
+| --- | --- | --- |
+| [Step Text Reveal](text-revealStep.md) | `text.revealStep` | `pure` |
+| [Read Text Cursor](text-revealStatus.md) | `text.revealStatus` | `pure` |
+| [Release Text Pause](text-releasePause.md) | `text.releasePause` | `pure` |
+| [Reveal Full Text](text-revealAll.md) | `text.revealAll` | `pure` |
+| [Get Revealed Text and Portrait](text-revealView.md) | `text.revealView` | `pure` |
+
+## Network
+
+| Operation | ID | Kind |
+| --- | --- | --- |
+| [Host Network Session](network-host.md) | `network.host` | `latent` |
+| [Join Network Session](network-join.md) | `network.join` | `latent` |
+| [Leave Network Session](network-leave.md) | `network.leave` | `latent` |
+| [Get Network State](network-state.md) | `network.state` | `pure` |
+| [Is Network Host](network-isHost.md) | `network.isHost` | `pure` |
+| [Get Local Peer ID](network-localPeerId.md) | `network.localPeerId` | `pure` |
+| [Get Host Peer ID](network-hostPeerId.md) | `network.hostPeerId` | `pure` |
+| [Get Network Peers](network-peers.md) | `network.peers` | `pure` |
+| [Get Network Profiles](network-profiles.md) | `network.profiles` | `pure` |
+| [Get Node Authority](network-authorityOf.md) | `network.authorityOf` | `pure` |
+| [Get Node Controller](network-controllerOf.md) | `network.controllerOf` | `pure` |
+| [Set Node Controller](network-setController.md) | `network.setController` | `latent` |
+| [Set Peer Visibility](network-visibility.md) | `network.visibility` | `latent` |
+| [Call Remote Procedure](network-rpcTo.md) | `network.rpcTo` | `latent` |
+| [Spawn Network Prefab](network-spawn.md) | `network.spawn` | `latent` |
+| [Despawn Network Instance](network-despawn.md) | `network.despawn` | `latent` |
+
+## Steam
+
+| Operation | ID | Kind |
+| --- | --- | --- |
+| [Steam Available](steam-available.md) | `steam.available` | `pure` |
+| [Unlock Steam Achievement](steam-unlockAchievement.md) | `steam.unlockAchievement` | `latent` |
+| [Is Steam Achievement Unlocked](steam-isAchievementUnlocked.md) | `steam.isAchievementUnlocked` | `latent` |
+
+## Achievements
+
+| Operation | ID | Kind |
+| --- | --- | --- |
+| [Unlock Achievement](achievement-unlock.md) | `achievement.unlock` | `latent` |
+| [Is Achievement Unlocked](achievement-isUnlocked.md) | `achievement.isUnlocked` | `pure` |
+
+## Messages
+
+| Operation | ID | Kind |
+| --- | --- | --- |
+| [Send Chat Message](messages-send.md) | `messages.send` | `effect` |
+| [Show Phone Notification](messages-notify.md) | `messages.notify` | `effect` |
+| [Open Chat](messages-open.md) | `messages.open` | `effect` |
+| [Close Chat](messages-close.md) | `messages.close` | `effect` |
+| [Set Chat Typing](messages-typing.md) | `messages.typing` | `effect` |
+| [Get Unread Messages](messages-unread.md) | `messages.unread` | `pure` |
+
+## Phone
+
+| Operation | ID | Kind |
+| --- | --- | --- |
+| [Install Phone App](phone-app.md) | `phone.app` | `effect` |
+| [Open Phone](phone-open.md) | `phone.open` | `effect` |
+| [Go to Phone Home](phone-home.md) | `phone.home` | `effect` |
+| [Close Phone](phone-close.md) | `phone.close` | `effect` |
+| [Set App Badge](phone-badge.md) | `phone.badge` | `effect` |
+| [Is Phone Open](phone-isOpen.md) | `phone.isOpen` | `pure` |
+
+## PC
+
+| Operation | ID | Kind |
+| --- | --- | --- |
+| [Install PC Program](pc-app.md) | `pc.app` | `effect` |
+| [Use PC](pc-use.md) | `pc.use` | `effect` |
+| [Leave PC](pc-close.md) | `pc.close` | `effect` |
+| [Open PC Program](pc-open.md) | `pc.open` | `effect` |
+| [Close PC Program](pc-closeApp.md) | `pc.closeApp` | `effect` |
+| [Set PC Program Badge](pc-badge.md) | `pc.badge` | `effect` |
+| [Is PC in Use](pc-isOpen.md) | `pc.isOpen` | `pure` |
+| [Add PC File](pc-addFile.md) | `pc.addFile` | `effect` |
+| [Move PC File to Bin](pc-removeFile.md) | `pc.removeFile` | `effect` |
+| [Open PC File](pc-openFile.md) | `pc.openFile` | `effect` |
+| [PC File Exists](pc-fileExists.md) | `pc.fileExists` | `pure` |
+
+## Truitch
+
+| Operation | ID | Kind |
+| --- | --- | --- |
+| [Start Truitch Stream](truitch-live.md) | `truitch.live` | `effect` |
+| [Send Truitch Chat](truitch-chat.md) | `truitch.chat` | `effect` |
+| [Show Truitch Event](truitch-event.md) | `truitch.event` | `effect` |
+| [Set Truitch Viewers](truitch-viewers.md) | `truitch.viewers` | `effect` |
+| [Open Truitch](truitch-open.md) | `truitch.open` | `effect` |
+| [Play Truitch Video](truitch-play.md) | `truitch.play` | `effect` |
+| [Pause Truitch Video](truitch-pause.md) | `truitch.pause` | `effect` |
+| [End Truitch Stream](truitch-end.md) | `truitch.end` | `effect` |
+| [Clear Truitch Chat](truitch-clear.md) | `truitch.clear` | `effect` |
+| [Close Truitch](truitch-close.md) | `truitch.close` | `effect` |
+| [Get Truitch State](truitch-state.md) | `truitch.state` | `pure` |
+
 ## Property families
 
 | Property | Value type |
@@ -195,9 +305,11 @@ See [Blueprint fundamentals](../../systems/blueprint.md) before authoring a grap
 | [width](property-width--number.md) | `number` |
 | [height](property-height--number.md) | `number` |
 | [background](property-background--string.md) | `string` |
+| [hoverBackground](property-hoverBackground--string.md) | `string` |
 | [color](property-color--string.md) | `string` |
 | [border](property-border--string.md) | `string` |
 | [borderRadius](property-borderRadius--number.md) | `number` |
+| [corners](property-corners--string.md) | `string` |
 | [clip](property-clip--boolean.md) | `boolean` |
 | [spacing](property-spacing--number.md) | `number` |
 | [boxShadow](property-boxShadow--string.md) | `string` |
@@ -251,8 +363,13 @@ See [Blueprint fundamentals](../../systems/blueprint.md) before authoring a grap
 | [audioGroup](property-audioGroup--string.md) | `string` |
 | [assetId](property-assetId--asset--video.md) | `asset:video` |
 | [preload](property-preload--boolean.md) | `boolean` |
+| [autoplay](property-autoplay--boolean.md) | `boolean` |
 | [waveColor](property-waveColor--string.md) | `string` |
 | [waveColumns](property-waveColumns--number.md) | `number` |
+| [shape](property-shape--string.md) | `string` |
+| [thickness](property-thickness--number.md) | `number` |
+| [startAngle](property-startAngle--number.md) | `number` |
+| [sweepAngle](property-sweepAngle--number.md) | `number` |
 | [placeholder](property-placeholder--string.md) | `string` |
 | [options](property-options--array.md) | `array` |
 | [value](property-value--string.md) | `string` |
@@ -261,6 +378,9 @@ See [Blueprint fundamentals](../../systems/blueprint.md) before authoring a grap
 | [cellMin](property-cellMin--number.md) | `number` |
 | [gap](property-gap--number.md) | `number` |
 | [selectedSlot](property-selectedSlot--number.md) | `number` |
+| [slotBackground](property-slotBackground--string.md) | `string` |
+| [slotBorder](property-slotBorder--string.md) | `string` |
+| [selectedSlotBackground](property-selectedSlotBackground--string.md) | `string` |
 | [rowHeight](property-rowHeight--number.md) | `number` |
 | [layoutMode](property-layoutMode--string.md) | `string` |
 | [selectable](property-selectable--boolean.md) | `boolean` |

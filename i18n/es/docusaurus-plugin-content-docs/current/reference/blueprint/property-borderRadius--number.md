@@ -1,6 +1,6 @@
 ---
 title: "Get / Set borderRadius"
-sidebar_position: 123
+sidebar_position: 194
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

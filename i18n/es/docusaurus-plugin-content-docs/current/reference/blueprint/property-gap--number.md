@@ -1,6 +1,6 @@
 ---
 title: "Get / Set gap"
-sidebar_position: 185
+sidebar_position: 262
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

@@ -44,3 +44,5 @@ sprite2d	sprite2d	Screen-space image.	Imagen en pantalla.
 sprite2d	paint	Editable 2D pixel canvas.	Lienzo de píxeles 2D editable.
 sprite3d	sprite3d	World-space image.	Imagen en el mundo.
 sprite3d	paint	Editable 3D pixel canvas.	Lienzo de píxeles 3D editable.
+water	drip	Still plane with falling drops; no swimming. This is the default when adding Water.	Plano de agua quieta con gotas que caen; no se nada. Es la variante inicial al añadir Water.
+water	puddle	Visual sheet with an irregular outline: it reflects and ripples, but nothing floats or swims in it.	Lámina visual de contorno irregular: refleja y hace ondas, pero nada flota ni se nada en ella.

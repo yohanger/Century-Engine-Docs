@@ -10,9 +10,11 @@ Un límite de FPS no garantiza rendimiento. Un fotograma debe completarse en uno
 | `frameRateLimit` | Límite de presentación entero 0–1000; 0 sin límite, inicial 60. |
 | `physicsRate` | Frecuencia física fija, redondeada y acotada a 20–240 Hz; inicial 60. |
 | `resScale` | Escala interna fija de render 0.25 a 1. |
+| `renderLines` | Solo en Retro y al jugar: limita la escena a 720, 600, 480 o 360 líneas; 0 usa la resolución nativa. |
+| `lightWater` | Agua con iluminación difusa y menos capas, para GPU modestas. Inicial: desactivado. |
 | `targetFps` | Objetivo del controlador de rendimiento, no FPS medidos. |
 
-Forward+, Mobile y Compatibility son preajustes de configuración WebGL, no APIs separadas ni promesas de plataformas verificadas. Mobile omite oclusión ambiental; Compatibility utiliza apariencia clásica sin AO, bloom ni profundidad de campo por defecto. TAA y resolución dinámica fueron retirados; sus campos normalizados permanecen false.
+Forward+, Mobile, Compatibility y Retro son preajustes de configuración WebGL, no APIs separadas ni promesas de plataformas verificadas. Mobile omite oclusión ambiental; Compatibility utiliza apariencia clásica sin AO, bloom ni profundidad de campo por defecto. TAA y resolución dinámica fueron retirados; sus campos normalizados permanecen false.
 
 ### Investigar un cuello de botella a la vez
 

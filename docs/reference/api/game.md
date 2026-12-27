@@ -3,7 +3,7 @@ title: "Game facade"
 sidebar_position: 2
 ---
 
-The declarations are the editor scripting type authority. Ref resolves project names or numeric IDs; ResourceRef uses textual names/IDs. Vec3 is a triple of numbers. The facade delegates world operations to the host, so return types declared here do not guarantee availability in every context. Lifecycle overloads of on include start, scene, update, fixedUpdate and lateUpdate. The current runtime facade inspection does not expose every historical declared member identically: in particular water is declared but was not found in the inspected _buildApi return. Do not rely on that member without further reconciliation.
+The declarations are the editor scripting type authority. Ref resolves project names or numeric IDs; ResourceRef uses textual names/IDs. Vec3 is a triple of numbers. The facade delegates world operations to the host, so return types declared here do not guarantee availability in every context. Lifecycle overloads of on include start, scene, update, fixedUpdate and lateUpdate.
 
 ## Declared signatures
 
@@ -18,6 +18,7 @@ emit(name: string, data?: any, options?: { target?: string }): Promise<void>
 onWidgetSignal(instanceId: string, name: string, fn: (data?: any) => void | Promise<void>): () => void
 waitFor(name: string, timeout?: number, options?: { target?: string }): Promise<any>
 readonly save: SaveApi
+readonly network: NetworkApi
 selfSwitch(ch: 'A' | 'B' | 'C' | 'D', ev?: NodeLike): boolean
 setSelfSwitch(ch: 'A' | 'B' | 'C' | 'D', value?: boolean, ev?: NodeLike): void
 state: Record<string, any>
@@ -33,8 +34,13 @@ wait(seconds?: number): Promise<void>
 fade(direction?: 'out' | 'in', seconds?: number, color?: string): Promise<void>
 caption(text: string, seconds?: number, position?: 'bottom' | 'center' | 'top', opts?: DialogAnim): Promise<void>
 showLevelName(text?: string, opts?: { position?: 'bottom-right' | 'bottom-left' | 'top-right' | 'top-left' | 'center'; delay?: number; fadeIn?: number; hold?: number; fadeOut?: number }): void
+readonly messages: MessagesApi
+readonly phone: PhoneApi
+readonly pc: PcApi
+readonly truitch: TruitchApi
 letterbox(percent?: number): void
 readonly party: Party
+readonly battle: DatabaseBattle
 readonly db: Record<string, any>
 common(x: Ref<'commonEvents'>, options?: {signal?: AbortSignal}): Promise<void>
 teleport(target: NodeLike, position: Vec3, options?: { yaw?: number }): boolean
@@ -43,6 +49,7 @@ control(mode?: 'free' | 'locked' | 'frozen' | 'face' | boolean, target?: string 
 readonly interaction: { open(options: InteractionOptions): Interaction }
 raycast(origin: Vec3, direction: Vec3, maxDistance?: number, opts?: RayOptions): Hit | null
 sensor(opts: SensorOptions): Sensor
+readonly ai: AIApi
 node(name: NodeLike): NodeHandle | undefined
 readonly prefabs: RuntimePrefabsApi
 readonly scenes: RuntimeScenesApi
@@ -53,6 +60,7 @@ readonly graphics: GraphicsApi
 readonly animation: AnimationApi
 readonly camera: CameraApi
 readonly cameraShake: CameraShakeApi
+readonly weather: WeatherApi
 lights(tag?: string): LightHandle[]
 findByTag(tag: string): NodeHandle[]
 get_nodes_in_group(name: string): NodeHandle[]
@@ -84,7 +92,7 @@ on(name: 'float', fn: (e: { node: string; state: 'air' | 'floating' | 'sunk' | '
 on(name: 'swim', fn: (e: { on: boolean }) => void | Promise<void>): () => void
 on(name: 'underwater', fn: (e: { on: boolean }) => void | Promise<void>): () => void
 on(name: 'drown', fn: (e: { breath: 0 }) => void | Promise<void>): () => void
-on(name: 'footstep', fn: (e: { surface: string; running: boolean; landing: boolean; layer: string; action: 'walk' | 'run' | 'land' | 'jump' }) => void | Promise<void>): () => void
+on(name: 'footstep', fn: (e: { surface: string; running: boolean; landing: boolean;  layer: string; action: 'walk' | 'run' | 'land' | 'jump' }) => void | Promise<void>): () => void
 on(name: 'drop', fn: (e: { node: string; slot: string; thrown: boolean; force?: number; landed?: boolean; bounces?: number }) => void | Promise<void>): () => void
 on(name: 'save' | 'load', fn: (e: SaveInfo) => void | Promise<void>): () => void
 on(name: 'language', fn: (e: { lang: string }) => void | Promise<void>): () => void

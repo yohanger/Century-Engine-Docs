@@ -1,6 +1,6 @@
 ---
 title: "Get / Set width"
-sidebar_position: 118
+sidebar_position: 188
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

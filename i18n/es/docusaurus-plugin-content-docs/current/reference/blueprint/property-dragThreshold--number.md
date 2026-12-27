@@ -1,6 +1,6 @@
 ---
 title: "Get / Set dragThreshold"
-sidebar_position: 134
+sidebar_position: 206
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

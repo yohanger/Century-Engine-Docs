@@ -1,6 +1,6 @@
 ---
 title: "Get / Set step"
-sidebar_position: 166
+sidebar_position: 238
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

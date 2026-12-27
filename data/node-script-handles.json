@@ -100,9 +100,12 @@
       "floorSnap: number",
       "velocity: Vec3",
       "configureMotion(patch: { gravity?: number | null; maxSlopeAngle?: number | null; stepHeight?: number | null; fallGravity?: number | null; terminalSpeed?: number | null }): void",
+      "resizeShape(resource: { type: 'BoxShape3D'; size: Vec3 } | { type: 'SphereShape3D'; radius: number } | { type: 'CapsuleShape3D'; radius: number; height: number }): boolean",
       "resizeCapsule(radius: number, height: number): boolean",
       "readonly ground: 'stable' | 'steep' | 'air'",
       "readonly onFloor: boolean",
+      "readonly swimming: boolean",
+      "readonly waterDepth: number",
       "readonly onWall: boolean",
       "readonly onCeiling: boolean"
     ],
@@ -528,7 +531,31 @@
       "textureMode: 'color' | 'normal'",
       "textureScale: number",
       "textureSpeed: number",
-      "textureStrength: number"
+      "textureStrength: number",
+      "reflection: number",
+      "layerTexture: ResourceRef<'textures'> | 'builtin:leaves' | 'builtin:algae'",
+      "layerScale: number",
+      "layerAmount: number",
+      "layerDepth: number",
+      "layerSpeed: number",
+      "drips: number",
+      "dripColor: string"
+    ],
+    "extra_script_members": []
+  },
+  "cloud": {
+    "name": "CloudHandle",
+    "bases": "NodeHandle",
+    "script": "CloudNodeScriptHandle",
+    "members": [
+      "coverage: number",
+      "density: number",
+      "scale: number",
+      "altitude: number",
+      "speed: number",
+      "highClouds: number",
+      "color: string",
+      "shadowColor: string"
     ],
     "extra_script_members": []
   }

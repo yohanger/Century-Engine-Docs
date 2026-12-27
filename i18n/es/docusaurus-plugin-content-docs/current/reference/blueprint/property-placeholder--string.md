@@ -1,6 +1,6 @@
 ---
 title: "Get / Set placeholder"
-sidebar_position: 179
+sidebar_position: 256
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

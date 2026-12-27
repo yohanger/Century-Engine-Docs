@@ -1,6 +1,6 @@
 ---
 title: "Get / Set canvasInsetLeft"
-sidebar_position: 129
+sidebar_position: 201
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

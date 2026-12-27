@@ -1,6 +1,6 @@
 ---
 title: "Get / Set boxShadow"
-sidebar_position: 126
+sidebar_position: 198
 ---
 
 These operations are generated as a pair by the Widget consumer. The target is a live control reference, not a control name or a serialized identifier.

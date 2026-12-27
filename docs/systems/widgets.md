@@ -28,3 +28,9 @@ Camera modes select an active, specific or global presentation. A resource can e
 For a menu that should remain centered, place a container inside the root CanvasPanel and choose anchors and alignment for the desired placement. Use VerticalBox to organize buttons, instead of independently positioning every button. Check the final layout at several resolutions. This is a design example, not a validated project.
 
 Use [Blueprint](blueprint.md) to connect a control event to behavior without conflating the resource definition with an instance.
+
+## Corners and pointer
+
+`corners` selects which sides use `borderRadius`: `all`, `top`, `bottom`, `left` or `right`. With `clip` enabled, the content is also clipped to that shape. `hoverBackground` sets the background while the pointer is over the control.
+
+Presentation roles include `gameOver` and `phoneNotification`. See [In-game phone and PC](devices.md).

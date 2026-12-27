@@ -30,13 +30,15 @@ Node scripts recognize `_enter_tree`, `_ready`, `_process`, `_physics_process` a
 
 Dialogue and choices use presentation resources; simultaneous requests may be rejected. A choice list must be nonempty. The `game` facade delegates world operations to the current host.
 
+Other parts of the facade: [`game.weather`](../reference/api/weather.md), [`game.messages`](../reference/api/messages.md), [`game.phone`](../reference/api/phone.md), [`game.pc`](../reference/api/pc.md), [`game.truitch`](../reference/api/truitch.md), [`game.battle`](../reference/api/database-battle.md), [`game.ai`](../reference/api/ai.md) and [`game.network`](../reference/api/network.md).
+
 ## Handle capabilities
 
 Common methods include `get_class()`, `is_class(type)`, `get_node(path)`, `call(name, ...args)`, `connect(name, receiver, method)` and `disconnect(name, receiver, method)`. Additional properties depend on registered node types. CharacterBody3D exposes controlled velocity and contact information; RigidBody3D exposes velocity, mass, `push(impulse, at)` and `applyForce(force, at)`; Area3D exposes `overlaps()`.
 
 ## Runtime integration
 
-For engine integrators, `engine/runtime/index.js` exposes SceneGraph, PlayMode, play state, save and package operations, UiRoot and openGame. This entry point is distinct from the gameplay scripting facade. Do not treat internal implementation methods as user-facing script contracts.
+For engine integrators, `engine/runtime/index.js` exposes SceneGraph, GameRuntime, play state, save and package operations, UiRoot and openGame. This entry point is distinct from the gameplay scripting facade. Do not treat internal implementation methods as user-facing script contracts.
 
 This chapter covers selected signatures inspected in the source. Nested APIs, per-node script properties, return contracts and runtime examples still require full review.
 

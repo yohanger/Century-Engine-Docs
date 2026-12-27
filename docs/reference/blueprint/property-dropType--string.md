@@ -1,6 +1,6 @@
 ---
 title: "Get / Set dropType"
-sidebar_position: 139
+sidebar_position: 211
 ---
 
 These operations are generated as a pair by the Widget consumer. The target is a live control reference, not a control name or a serialized identifier.

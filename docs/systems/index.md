@@ -26,3 +26,7 @@ Each system has its own responsibility. A typical narrative interaction may invo
 - [Performance diagnosis](optimization.md)
 
 - [Scene streaming](streaming.md)
+
+- [Weather and sky](weather.md)
+
+- [In-game phone and PC](devices.md)

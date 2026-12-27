@@ -16,6 +16,8 @@ readonly controlMode: 'free' | 'locked' | 'frozen' | 'face'
 axis(negative: string, positive: string): number
 vector(negX: string, posX: string, negY: string, posY: string): { x: number; y: number }
 readonly pointerDelta: { x: number; y: number }
+readonly mouseDelta: { x: number; y: number }
+readonly touchDelta: { x: number; y: number }
 readonly pointerLocked: boolean
 setPointerLock(enabled?: boolean): void
 readonly actions: string[]

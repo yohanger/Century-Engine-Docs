@@ -3,7 +3,7 @@ title: "Borrar este evento"
 sidebar_position: 84
 ---
 
-Solicita borrar el evento que se ejecuta actualmente.
+Solicita borrar el evento que se ejecuta actualmente, u otro si se elige en `node`.
 
 Código: `erase`.
 
@@ -11,7 +11,11 @@ Categoría: Mundo.
 
 ## Parámetros de autoría
 
-Este comando no declara parámetros.
+| Parámetro | Selector | Opciones declaradas |
+| --- | --- | --- |
+| `node` | `node` | — |
+
+La tabla combina la matriz original con incorporaciones del registro actual inspeccionadas. No todos los parámetros son visibles simultáneamente. No se infieren valores iniciales no inspeccionados.
 
 ## Compilación
 

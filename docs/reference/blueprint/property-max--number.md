@@ -1,6 +1,6 @@
 ---
 title: "Get / Set max"
-sidebar_position: 164
+sidebar_position: 236
 ---
 
 These operations are generated as a pair by the Widget consumer. The target is a live control reference, not a control name or a serialized identifier.
