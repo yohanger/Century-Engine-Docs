@@ -41,6 +41,7 @@ readonly heldSlot: string | null
 readonly light: LightHandle | undefined
 readonly type: string
 rotation: Vec3
+worldRotation: Vec3
 readonly scale: Vec3
 readonly worldPosition: Vec3
 readonly worldForward: Vec3
@@ -50,6 +51,11 @@ distanceTo(other: NodeLike): number
 expose(name: string, fn: (...args: any[]) => unknown): void
 define_signal(name: string): void
 emit_signal(name: string, ...args: any[]): void
+exposeRpc(name: string, descriptor: { permission?: 'authority' | 'controlled' | 'admitted'; delivery?: 'reliable' | 'unreliable' }, handler: (args: any[], context: { from: string; to: string | null; nodeRef: string }) => void): void
+readonly every: {
+  bindMethod(key: string, receiver: object, methodName: string): void
+  defineDerived<T>(key: string, initialValue: T, compute: (delta: number, context: { signal: AbortSignal; node: NodeScriptHandle }) => T): () => T
+}
 ```
 
 The signatures are from the pinned scripting declaration, not a complete runtime verification of all nested types.

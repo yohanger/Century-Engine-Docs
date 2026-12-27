@@ -1,6 +1,6 @@
 ---
 title: "Get / Set selectedIndex"
-sidebar_position: 190
+sidebar_position: 270
 ---
 
 These operations are generated as a pair by the Widget consumer. The target is a live control reference, not a control name or a serialized identifier.

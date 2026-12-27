@@ -1,6 +1,6 @@
 ---
 title: "Get / Set max"
-sidebar_position: 164
+sidebar_position: 236
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

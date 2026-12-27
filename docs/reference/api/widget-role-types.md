@@ -8,6 +8,7 @@ The role identifies configured presentation, not a control or live instance. Man
 Declarations for scripting tooling in 1.0.0. They do not by themselves certify dynamic behavior or availability in every context.
 
 ```ts
-type WidgetPresentationRole = 'hud' | 'crosshair' | 'dialogue' | 'choices' | 'interactionPrompt' | 'heldActions' | 'inventory' | 'phone' | 'pauseMenu' | 'screenFade' | 'subtitles' | 'cinematicBars' | 'levelName' | 'skipIndicator'
-type ManualWidgetRole = 'inventory' | 'phone' | 'pauseMenu'
+type WidgetPresentationRole = 'hud' | 'crosshair' | 'dialogue' | 'choices' | 'interactionPrompt' | 'heldActions' | 'inventory' | 'phone' | 'pauseMenu' | 'gameOver' | 'screenFade' | 'subtitles' | 'cinematicBars' | 'levelName' | 'skipIndicator' | 'phoneNotification'
+
+type ManualWidgetRole = 'inventory' | 'phone' | 'pauseMenu' | 'gameOver'
 ```

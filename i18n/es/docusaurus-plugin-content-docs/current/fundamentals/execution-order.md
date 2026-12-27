@@ -50,7 +50,7 @@ Al cambiar únicamente la pertenencia jerárquica de un objeto conservado, no se
 
 ## Orden por fotograma
 
-El callback del viewport invoca `PlayMode.frame(dt)` mientras no haya una finalización en curso o un fallo de fotograma registrado. `dt` representa el intervalo que recibe esa llamada. Si Play no está activo, retorna sin simular. Durante la transición de escena, restauración física o inicialización previa a la disponibilidad de señales, el procesamiento ordinario se omite.
+El callback del viewport invoca `GameRuntime.frame(dt)` mientras no haya una finalización en curso o un fallo de fotograma registrado. `dt` representa el intervalo que recibe esa llamada. Si Play no está activo, retorna sin simular. Durante la transición de escena, restauración física o inicialización previa a la disponibilidad de señales, el procesamiento ordinario se omite.
 
 ![Orden de actualización del fotograma](/img/frame-es.svg)
 

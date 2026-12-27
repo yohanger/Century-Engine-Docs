@@ -32,3 +32,73 @@ asset.literal:texture	Asset Texture	References	pure	asset:asset:texture	value:as
 asset.literal:audio	Asset Audio	References	pure	asset:asset:audio	value:asset:audio	Produces the selected audio asset identifier.	Produce el identificador de audio seleccionado.
 asset.literal:video	Asset Video	References	pure	asset:asset:video	value:asset:video	Produces the selected video asset identifier.	Produce el identificador de vídeo seleccionado.
 asset.literal:font	Asset Font	References	pure	asset:asset:font	value:asset:font	Produces the selected font asset identifier.	Produce el identificador de fuente seleccionado.
+text.revealStep	Step Text Reveal	Text	pure	message:object cursor:object delta:number speed:number=48	cursor:object	Advances a text reveal cursor by the elapsed time and speed.	Avanza el cursor de aparición del texto según el tiempo y la velocidad.
+text.revealStatus	Read Text Cursor	Text	pure	message:object cursor:object	complete:boolean waiting:boolean elapsed:number	Reads whether the reveal is complete, waiting for the player, and its elapsed time.	Lee si la aparición terminó, si espera al jugador y el tiempo transcurrido.
+text.releasePause	Release Text Pause	Text	pure	cursor:object	cursor:object	Continues a text reveal that is waiting at a pause.	Continúa un texto detenido en una pausa.
+text.revealAll	Reveal Full Text	Text	pure	message:object	cursor:object	Returns a cursor with the whole text already revealed.	Devuelve un cursor con todo el texto ya visible.
+text.revealView	Get Revealed Text and Portrait	Text	pure	message:object cursor:object	view:object	Returns the visible part of the text and its portrait for the current cursor.	Devuelve la parte visible del texto y su retrato para el cursor actual.
+network.host	Host Network Session	Network	latent	in:exec endpoint:string	then:exec success:boolean error:string value:json	Hosts a network session. Check success and error.	Aloja una sesión de red. Comprueba success y error.
+network.join	Join Network Session	Network	latent	in:exec endpoint:string	then:exec success:boolean error:string value:json	Joins a network session at the given endpoint. Check success and error.	Se une a una sesión de red en el endpoint indicado. Comprueba success y error.
+network.leave	Leave Network Session	Network	latent	in:exec	then:exec success:boolean error:string value:json	Leaves the current network session.	Abandona la sesión de red actual.
+network.state	Get Network State	Network	pure		value:string	Reads the state of the network session.	Lee el estado de la sesión de red.
+network.isHost	Is Network Host	Network	pure		value:boolean	Checks whether this peer is the host.	Comprueba si este participante es el anfitrión.
+network.localPeerId	Get Local Peer ID	Network	pure		value:json	Reads the local peer identifier, or null.	Lee el identificador del participante local, o null.
+network.hostPeerId	Get Host Peer ID	Network	pure		value:json	Reads the host peer identifier, or null.	Lee el identificador del anfitrión, o null.
+network.peers	Get Network Peers	Network	pure		value:array	Lists the connected peers.	Enumera los participantes conectados.
+network.profiles	Get Network Profiles	Network	pure		value:array	Lists the available network profiles.	Enumera los perfiles de red disponibles.
+network.authorityOf	Get Node Authority	Network	pure	node:string	value:json	Reads which peer has authority over a node.	Lee qué participante tiene autoridad sobre un nodo.
+network.controllerOf	Get Node Controller	Network	pure	node:string	value:json	Reads which peer controls a node.	Lee qué participante controla un nodo.
+network.setController	Set Node Controller	Network	latent	in:exec node:string peer:string	then:exec success:boolean error:string value:json	Assigns the peer that controls a node.	Asigna el participante que controla un nodo.
+network.visibility	Set Peer Visibility	Network	latent	in:exec node:string peer:string visible:boolean=true	then:exec success:boolean error:string value:json	Sets whether a synchronized node is visible to a peer.	Define si un nodo sincronizado es visible para un participante.
+network.rpcTo	Call Remote Procedure	Network	latent	in:exec peer:string node:string name:string args:array	then:exec success:boolean error:string value:json	Calls a method published with exposeRpc on another peer.	Llama en otro participante a un método publicado con exposeRpc.
+network.spawn	Spawn Network Prefab	Network	latent	in:exec node:string prefab:string initialData:object	then:exec success:boolean error:string value:json	Creates a replicated prefab instance through a Network Spawner.	Crea una instancia replicada de un prefab mediante un Network Spawner.
+network.despawn	Despawn Network Instance	Network	latent	in:exec node:string instance:string	then:exec success:boolean error:string value:json	Removes a replicated instance from its Network Spawner.	Retira una instancia replicada de su Network Spawner.
+steam.available	Steam Available	Steam	pure		value:boolean	Checks whether Steam is available in this session.	Comprueba si Steam está disponible en esta sesión.
+steam.unlockAchievement	Unlock Steam Achievement	Steam	latent	in:exec apiName:string	then:exec success:boolean unlocked:boolean error:string	Unlocks a Steam achievement by its API name. Check success and error.	Desbloquea un logro de Steam por su nombre de API. Comprueba success y error.
+steam.isAchievementUnlocked	Is Steam Achievement Unlocked	Steam	latent	in:exec apiName:string	then:exec success:boolean unlocked:boolean error:string	Queries whether a Steam achievement is unlocked.	Consulta si un logro de Steam está desbloqueado.
+achievement.unlock	Unlock Achievement	Achievements	latent	in:exec achievementId:string	then:exec success:boolean unlocked:boolean error:string steam:string	Unlocks a project achievement. The steam output reports its Steam result.	Desbloquea un logro del proyecto. La salida steam informa de su resultado en Steam.
+achievement.isUnlocked	Is Achievement Unlocked	Achievements	pure	achievementId:string	value:boolean	Checks whether a project achievement is unlocked.	Comprueba si un logro del proyecto está desbloqueado.
+widget.complete	Complete Widget Request	Widget	effect	in:exec value:json	then:exec	Closes the Widget and returns the value to whoever is waiting for it.	Cierra el Widget y entrega el valor a quien lo espera.
+widget.intent	Emit Widget Intent	Widget	effect	in:exec name:string value:json	then:exec	Sends a named intent with data from the Widget to its owner.	Envía desde el Widget una intención con nombre y datos a su propietario.
+widget.selection	Move List Selection	Widget	pure	items:array index:number step:number	index:number	Moves an index through a list and wraps around. An empty list returns -1.	Mueve un índice por una lista y da la vuelta al llegar al final. Una lista vacía devuelve -1.
+widget.itemId	Get List Item ID	Widget	pure	items:array index:number	id:json	Reads the id field of a list item, or null.	Lee el campo id de un elemento de la lista, o null.
+widget.numberedItem	Numbered List Item	Widget	pure	items:array value:json	index:number	Returns the value when it is a valid list index; otherwise -1.	Devuelve el valor si es un índice válido de la lista; si no, -1.
+string.values	Text with Arguments	String	pure	format:string first:json second:json third:json	value:string	Replaces the numbered markers 0, 1 and 2 of the format, written between braces, with the three arguments.	Sustituye los marcadores 0, 1 y 2 del formato, escritos entre llaves, por los tres argumentos.
+object.textField	Get Text Field	Structures	pure	object:object key:string	value:string	Reads a field as text; empty when it does not exist.	Lee un campo como texto; vacío si no existe.
+object.numberField	Get Number Field	Structures	pure	object:object key:string fallback:number	value:number	Reads a numeric field, or the fallback when it is missing or not a number.	Lee un campo numérico, o el valor alternativo si falta o no es un número.
+object.flag	Get Boolean Field	Structures	pure	object:object key:string	value:boolean	Checks whether a field is exactly true.	Comprueba si un campo es exactamente true.
+object.items	Get Array Field	Structures	pure	object:object key:string	value:array	Reads an array field; empty when it does not exist.	Lee un campo de tipo lista; vacía si no existe.
+messages.send	Send Chat Message	Messages	effect	in:exec chat:string text:string key:string name:string avatar:asset:texture fromPlayer:boolean notify:boolean=true image:asset:texture video:asset:video	then:exec	Sends a message to a chat, creating the chat when needed, and notifies the player if it is not being read.	Envía un mensaje a un chat, que se crea si no existe, y avisa al jugador si no lo está leyendo.
+messages.notify	Show Phone Notification	Messages	effect	in:exec title:string text:string titleKey:string key:string avatar:asset:texture seconds:number=4	then:exec	Shows a phone notification. Several notifications wait for their turn.	Muestra una notificación del móvil. Varias seguidas esperan su turno.
+messages.open	Open Chat	Messages	effect	in:exec chat:string	then:exec	Opens the phone on a chat, or on the inbox without a chat ID.	Abre el móvil en un chat, o en la bandeja si no se indica cuál.
+messages.close	Close Chat	Messages	effect	in:exec	then:exec	Closes the phone.	Cierra el móvil.
+messages.typing	Set Chat Typing	Messages	effect	in:exec chat:string typing:boolean=true	then:exec	Shows or hides the typing indicator of a chat.	Muestra u oculta «Escribiendo…» en un chat.
+messages.unread	Get Unread Messages	Messages	pure	chat:string	count:number	Counts the unread messages of a chat, or of all chats.	Cuenta los mensajes sin leer de un chat, o de todos.
+phone.app	Install Phone App	Phone	effect	in:exec app:string name:string nameKey:string widget:string icon:asset:texture color:string dock:boolean	then:exec	Installs or updates a phone app.	Instala o actualiza una app del móvil.
+phone.open	Open Phone	Phone	effect	in:exec app:string	then:exec	Opens the phone on an app, or on the home screen.	Abre el móvil en una app, o en la pantalla de inicio.
+phone.home	Go to Phone Home	Phone	effect	in:exec	then:exec	Returns to the phone home screen.	Vuelve a la pantalla de inicio del móvil.
+phone.close	Close Phone	Phone	effect	in:exec	then:exec	Closes the phone.	Cierra el móvil.
+phone.badge	Set App Badge	Phone	effect	in:exec app:string count:number	then:exec	Sets the number on an app icon; 0 removes it.	Pone el número sobre el icono de una app; 0 lo quita.
+phone.isOpen	Is Phone Open	Phone	pure		open:boolean app:string	Reads whether the phone is open and its current app.	Lee si el móvil está abierto y su app actual.
+pc.app	Install PC Program	PC	effect	in:exec app:string name:string nameKey:string widget:string icon:asset:texture color:string width:number=640 height:number=480	then:exec	Installs or updates a PC program with its window size.	Instala o actualiza un programa del PC con el tamaño de su ventana.
+pc.use	Use PC	PC	effect	in:exec screen:string	then:exec	Seats the player at a screen; without a name, at the nearest one.	Sienta al jugador ante una pantalla; sin nombre, ante la más cercana.
+pc.close	Leave PC	PC	effect	in:exec	then:exec	Makes the player leave the PC.	Levanta al jugador del PC.
+pc.open	Open PC Program	PC	effect	in:exec app:string	then:exec	Opens a program or brings its window to the front.	Abre un programa o trae su ventana al frente.
+pc.closeApp	Close PC Program	PC	effect	in:exec app:string	then:exec	Closes the window of a program.	Cierra la ventana de un programa.
+pc.badge	Set PC Program Badge	PC	effect	in:exec app:string count:number	then:exec	Sets the number on a program icon; 0 removes it.	Pone el número sobre el icono de un programa; 0 lo quita.
+pc.isOpen	Is PC in Use	PC	pure		open:boolean app:string	Reads whether the PC is in use and its focused program.	Lee si el PC está en uso y el programa con el foco.
+pc.addFile	Add PC File	PC	effect	in:exec path:string text:string key:string image:asset:texture video:asset:video	then:exec	Creates or replaces a text, image or video file. Without content it creates a folder.	Crea o sustituye un archivo de texto, imagen o vídeo. Sin contenido crea una carpeta.
+pc.removeFile	Move PC File to Bin	PC	effect	in:exec path:string	then:exec	Moves a file or folder to the recycle bin.	Envía un archivo o carpeta a la papelera.
+pc.openFile	Open PC File	PC	effect	in:exec path:string	then:exec	Opens a file or folder in the Explorer.	Abre un archivo o carpeta en el Explorador.
+pc.fileExists	PC File Exists	PC	pure	path:string	exists:boolean	Checks whether a path exists on the PC.	Comprueba si una ruta existe en el PC.
+truitch.live	Start Truitch Stream	Truitch	effect	in:exec channel:string title:string titleKey:string category:string video:asset:video image:asset:texture avatar:asset:texture viewers:number followers:number loop:boolean	then:exec	Starts a stream and plays its video.	Empieza un directo y reproduce su vídeo.
+truitch.chat	Send Truitch Chat	Truitch	effect	in:exec user:string text:string key:string color:string badge:string	then:exec	Adds a chat message to the stream.	Añade un mensaje al chat del directo.
+truitch.event	Show Truitch Event	Truitch	effect	in:exec text:string key:string	then:exec	Shows a highlighted notice in the stream chat.	Muestra un aviso destacado en el chat del directo.
+truitch.viewers	Set Truitch Viewers	Truitch	effect	in:exec viewers:number	then:exec	Changes the number of viewers.	Cambia el número de espectadores.
+truitch.open	Open Truitch	Truitch	effect	in:exec max:boolean	then:exec	Opens the Truitch window on the PC.	Abre la ventana de Truitch en el PC.
+truitch.play	Play Truitch Video	Truitch	effect	in:exec	then:exec	Plays the stream video.	Reproduce el vídeo del directo.
+truitch.pause	Pause Truitch Video	Truitch	effect	in:exec	then:exec	Pauses the stream video.	Pausa el vídeo del directo.
+truitch.end	End Truitch Stream	Truitch	effect	in:exec	then:exec	Ends the stream.	Termina el directo.
+truitch.clear	Clear Truitch Chat	Truitch	effect	in:exec	then:exec	Clears the stream chat.	Vacía el chat del directo.
+truitch.close	Close Truitch	Truitch	effect	in:exec	then:exec	Closes the Truitch window.	Cierra la ventana de Truitch.
+truitch.state	Get Truitch State	Truitch	pure		live:boolean playing:boolean following:boolean viewers:number	Reads whether the stream is live, playing and followed, and its viewers.	Lee si hay directo, si se reproduce, si se sigue el canal y sus espectadores.

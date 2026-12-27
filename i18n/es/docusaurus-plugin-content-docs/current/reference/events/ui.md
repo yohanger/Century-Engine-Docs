@@ -15,7 +15,7 @@ Categoría: Interacción y escena.
 | --- | --- | --- |
 | `action` | `select` | `open`, `close`, `toggle`, `setVariable`, `playAnimation`, `stopAnimation`, `create`, `attach`, `detach`, `visible`, `setProperty`, `call`, `input`, `destroy` |
 | `target` | `select` | `resource`, `configured`, `instance`, `variable`, `node` |
-| `role` | `select` | `phone`, `inventory`, `pauseMenu` |
+| `role` | `select` | `phone`, `inventory`, `pauseMenu`, `gameOver` |
 | `ui` | `ui` | — |
 | `targetInstance` | `text` | — |
 | `targetVar` | `variable` | — |

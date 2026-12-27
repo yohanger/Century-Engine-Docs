@@ -33,7 +33,7 @@ These shortcuts are taken from the scene editor command registry. A command runs
 | Translate | `W` |
 | Rotate | `E` |
 | Scale | `R` |
-| Universal gizmo | `Y` |
+| Universal gizmo | `T` |
 | Road tool | `U` |
 | Terrain brush | `B` |
 | Play / stop | `F5` |

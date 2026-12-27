@@ -50,7 +50,7 @@ A change only in the hierarchy of a retained object does not necessarily clear i
 
 ## Frame execution order
 
-The viewport callback invokes `PlayMode.frame(dt)` when stopping is not in progress and no frame failure is recorded. `dt` is the interval supplied to that call. If Play is inactive, it returns without simulating. During scene transition, physics restoration or initialization before scene signals are available, ordinary processing is skipped.
+The viewport callback invokes `GameRuntime.frame(dt)` when stopping is not in progress and no frame failure is recorded. `dt` is the interval supplied to that call. If Play is inactive, it returns without simulating. During scene transition, physics restoration or initialization before scene signals are available, ordinary processing is skipped.
 
 ![Frame update order](/img/frame-en.svg)
 

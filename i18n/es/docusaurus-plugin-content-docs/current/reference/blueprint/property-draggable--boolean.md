@@ -1,6 +1,6 @@
 ---
 title: "Get / Set draggable"
-sidebar_position: 130
+sidebar_position: 202
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

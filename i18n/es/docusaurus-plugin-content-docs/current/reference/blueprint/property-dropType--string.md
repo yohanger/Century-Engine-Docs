@@ -1,6 +1,6 @@
 ---
 title: "Get / Set dropType"
-sidebar_position: 139
+sidebar_position: 211
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

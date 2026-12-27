@@ -30,13 +30,15 @@ Los scripts de nodo reconocen `_enter_tree`, `_ready`, `_process`, `_physics_pro
 
 Los diálogos y opciones utilizan recursos de presentación; las solicitudes simultáneas pueden rechazarse. Una lista de opciones no puede estar vacía. La fachada `game` delega operaciones del mundo al host actual.
 
+Otras partes de la fachada: [`game.weather`](../reference/api/weather.md), [`game.messages`](../reference/api/messages.md), [`game.phone`](../reference/api/phone.md), [`game.pc`](../reference/api/pc.md), [`game.truitch`](../reference/api/truitch.md), [`game.battle`](../reference/api/database-battle.md), [`game.ai`](../reference/api/ai.md) y [`game.network`](../reference/api/network.md).
+
 ## Capacidades de referencias
 
 Los métodos comunes incluyen `get_class()`, `is_class(type)`, `get_node(path)`, `call(name, ...args)`, `connect(name, receiver, method)` y `disconnect(name, receiver, method)`. Las propiedades adicionales dependen de los tipos registrados. CharacterBody3D expone velocidad controlada e información de contacto; RigidBody3D expone velocidad, masa, `push(impulse, at)` y `applyForce(force, at)`; Area3D expone `overlaps()`.
 
 ## Integración del runtime
 
-Para integradores del motor, `engine/runtime/index.js` expone SceneGraph, PlayMode, estado de juego, operaciones de guardado y paquetes, UiRoot y openGame. Esta entrada es distinta de la fachada de scripting de gameplay. No trates los métodos internos de implementación como contratos públicos de scripting.
+Para integradores del motor, `engine/runtime/index.js` expone SceneGraph, GameRuntime, estado de juego, operaciones de guardado y paquetes, UiRoot y openGame. Esta entrada es distinta de la fachada de scripting de gameplay. No trates los métodos internos de implementación como contratos públicos de scripting.
 
 Este capítulo cubre firmas seleccionadas inspeccionadas en el código. Las API anidadas, propiedades de script por nodo, contratos de retorno y ejemplos ejecutables aún requieren revisión integral.
 

@@ -3,7 +3,7 @@ title: "Erase this event"
 sidebar_position: 84
 ---
 
-Requests erasure of the currently executing event.
+Requests erasure of the currently executing event, or of another one selected in `node`.
 
 Command code: `erase`.
 
@@ -11,7 +11,11 @@ Category: World.
 
 ## Authoring parameters
 
-No parameters are declared for this command.
+| Parameter | Selector | Declared options |
+| --- | --- | --- |
+| `node` | `node` | — |
+
+The table combines the original command matrix with inspected current registry additions. Parameters are not all visible simultaneously. Defaults not inspected are not inferred.
 
 ## Compilation
 

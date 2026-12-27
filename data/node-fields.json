@@ -1419,5 +1419,110 @@
       "{}",
       "Parameters / Parámetros"
     ]
+  ],
+  "cloud": [
+    [
+      "props.mode",
+      "\"world\"",
+      "Follow the scene weather, or force one phenomenon / Seguir el clima de la escena o fijar un fenómeno"
+    ],
+    [
+      "props.coverage",
+      "0",
+      "Coverage offset, -1 to 1 / Ajuste de cobertura, de -1 a 1"
+    ],
+    [
+      "props.density",
+      "1",
+      "Density, 0.1 to 3 / Densidad, de 0,1 a 3"
+    ],
+    [
+      "props.scale",
+      "1",
+      "Cloud size, 0.25 to 4 / Tamaño de las nubes, de 0,25 a 4"
+    ],
+    [
+      "props.altitude",
+      "900",
+      "Height in metres, 200 to 4000 / Altura en metros, de 200 a 4000"
+    ],
+    [
+      "props.speed",
+      "1",
+      "Movement speed, 0 to 10 / Velocidad, de 0 a 10"
+    ],
+    [
+      "props.highClouds",
+      "0.5",
+      "High thin clouds, 0 to 1 / Nubes altas, de 0 a 1"
+    ],
+    [
+      "props.color",
+      "\"#ffffff\"",
+      "Lit colour / Color iluminado"
+    ],
+    [
+      "props.shadowColor",
+      "\"#6d7889\"",
+      "Shadow colour / Color en sombra"
+    ],
+    [
+      "props.lightning",
+      "true",
+      "Lightning during storms / Rayos en tormenta"
+    ],
+    [
+      "props.quality",
+      "\"medium\"",
+      "low, medium or high / low, medium o high"
+    ]
+  ],
+  "marker": [
+    [
+      "props.key",
+      "\"\"",
+      "Logical key / Clave lógica"
+    ]
+  ],
+  "npc": [
+    [
+      "props.bodyNodeId",
+      "\"\"",
+      "Scene body it drives / Cuerpo de la escena que gobierna"
+    ],
+    [
+      "props.record",
+      "{\"collection\":\"actors\",\"id\":0}",
+      "Database record / Ficha de Database"
+    ],
+    [
+      "props.combat",
+      "\"none\"",
+      "Combat participation / Participación en combate"
+    ],
+    [
+      "props.points",
+      "{}",
+      "Named points / Puntos con nombre"
+    ]
+  ],
+  "networkSpawner": [
+    [
+      "props.prefabCatalog",
+      "[]",
+      "Replicable prefabs / Prefabs replicables"
+    ],
+    [
+      "props.maxInstances",
+      "16",
+      "Instance limit / Límite de instancias"
+    ]
+  ],
+  "networkSynchronizer": [
+    [
+      "props.configId",
+      "\"\"",
+      "ReplicationConfig resource / Recurso ReplicationConfig"
+    ]
   ]
 }

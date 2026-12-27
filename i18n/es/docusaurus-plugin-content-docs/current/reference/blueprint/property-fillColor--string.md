@@ -1,6 +1,6 @@
 ---
 title: "Get / Set fillColor"
-sidebar_position: 168
+sidebar_position: 240
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

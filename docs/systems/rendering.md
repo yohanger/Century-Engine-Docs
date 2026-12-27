@@ -23,7 +23,7 @@ See [Mesh3D](../reference/nodes/mesh.md), [Light](../reference/nodes/light.md) a
 
 ## Choose a render configuration
 
-At project creation, select Forward+, Mobile or Compatibility. These names select configurations of the WebGL renderer; they are not three independent graphics backends. Forward+ uses the high quality profile and advanced effects. Mobile uses the medium profile with ambient occlusion disabled. Compatibility starts from the classic configuration with most effects disabled. A lower quality mode does not remove the need for collision or event processing.
+At project creation, select Forward+, Mobile, Compatibility or Retro. These names select configurations of the WebGL renderer; they are not independent graphics backends. Forward+ uses the high quality profile and advanced effects. Mobile uses the medium profile with ambient occlusion disabled. Compatibility starts from the classic configuration with most effects disabled. Retro uses Century PBR shading, Century Radiance lighting, LOD and static batches; a Retro project does not offer the other methods in its settings. A lower quality mode does not remove the need for collision or event processing.
 
 Start with Compatibility when building a small narrative scene on limited hardware. Place a directional light to establish orientation, then add an omni or spot light only where the story requires a local pool of light. Select the light and inspect its energy, color and range (where applicable). Use a static object for fixed geometry and a movable object for gameplay motion. Do not use a reflection capture or a lightmass importance volume as a light source: these describe different lighting responsibilities.
 

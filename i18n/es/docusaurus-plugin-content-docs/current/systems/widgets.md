@@ -28,3 +28,9 @@ Los modos de cámara seleccionan presentación activa, específica o global. Un 
 Para un menú que deba permanecer centrado, coloca un contenedor dentro de CanvasPanel raíz y configura anchors y alineación según su posición. Utiliza VerticalBox para organizar botones en lugar de posicionar cada botón independientemente. Comprueba el layout final en varias resoluciones. Es un ejemplo de diseño, no un proyecto validado.
 
 Utiliza [Blueprint](blueprint.md) para conectar un evento de control con su comportamiento sin confundir la definición del recurso con una instancia.
+
+## Esquinas y puntero
+
+`corners` indica qué lados usan `borderRadius`: `all`, `top`, `bottom`, `left` o `right`. Con `clip` activado, el contenido también se recorta con esa forma. `hoverBackground` define el fondo al pasar el puntero.
+
+Los roles de presentación incluyen `gameOver` (fin de partida) y `phoneNotification` (notificación del móvil). Consulta [Móvil y PC del juego](devices.md).

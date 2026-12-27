@@ -1,6 +1,6 @@
 ---
 title: "Get / Set assetId"
-sidebar_position: 159
+sidebar_position: 231
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

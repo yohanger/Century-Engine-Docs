@@ -1,6 +1,6 @@
 ---
 title: "Get / Set fontSize"
-sidebar_position: 145
+sidebar_position: 217
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

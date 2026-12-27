@@ -26,3 +26,7 @@ Cada sistema tiene su propia responsabilidad. Una interacción narrativa típica
 - [Diagnóstico de rendimiento](optimization.md)
 
 - [Streaming de escenas](streaming.md)
+
+- [Clima y cielo](weather.md)
+
+- [Móvil y PC del juego](devices.md)

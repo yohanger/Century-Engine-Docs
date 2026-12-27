@@ -15,6 +15,8 @@ Area3D monitors physical overlaps. Trigger is a configured gameplay action regio
 
 Mesh3D represents editable visible geometry through Mesh Filter. Subtract and Mesh Subtract define cuts, not solid objects. Decals project images onto compatible surfaces. Terrain tools own relief data, Road uses control points, and Nature represents individual procedural vegetation or rocks.
 
-Water surfaces and FluidContainer3D vessels are different entities. The former supports ocean, rectangular, circular and river variants; the latter represents bounded liquid in a vessel. Do not use a vessel as a substitute for a terrain-scale water surface.
+Water surfaces and FluidContainer3D vessels are different entities. The former supports dripping plane, ocean, lake, pond, river and puddle variants; the latter represents bounded liquid in a vessel. Do not use a vessel as a substitute for a terrain-scale water surface.
+
+Water has no body or collision. RigidBody3D objects float or sink depending on their mass and the volume of their shapes, and the character wades or swims; `swim` disables swimming for each water. A river with a source keeps its flow and can fall as a waterfall. There is no swimming in the dripping plane or the puddle.
 
 For individual restrictions consult the [node reference](../reference/nodes/index.md).

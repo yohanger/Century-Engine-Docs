@@ -66,7 +66,7 @@ DEFAULTS={'number':0,'boolean':False,'string':'','json':None,'vec2':[0,0],'array
 FOCUS={'Button','CheckBox','Slider','EditableText','EditableTextBox','MultilineText','ComboBox','ListView','InventoryGrid','UserWidget'}
 TEXT_TYPES={'Button','TextBlock','RichTextBlock','CheckBox','EditableText','EditableTextBox','MultilineText','ComboBox','ListView','InventoryGrid'}
 TEXT_KEYS={'text','fontSize','fontFamily','fontAsset','fontSystemFace','fontWeight','fontStyle','textAlign','textVerticalAlign','lineHeight','textShadow','locKey'}
-EXCLUDED={'bindings','eventSignals','resourceId','itemTemplate','inventorySource','stateVariable','mediaSource','fontSystemFace'}
+EXCLUDED={'bindings','itemVariants','eventSignals','resourceId','itemTemplate','inventorySource','stateVariable','mediaSource','fontSystemFace'}
 CHANGED={'CheckBox':'boolean','Slider':'number','ComboBox':'string','EditableText':'string','EditableTextBox':'string','MultilineText':'string','InventoryGrid':'array'}
 
 def relevant(typ,cap,key):
@@ -126,7 +126,7 @@ def ports(raw,lang):
     return result
 
 def generate():
-    assert len(NODES)==43 and len(EVENTS)==85 and len(WIDGETS)==31 and len(BLUEPRINT)==110
+    assert len(NODES)==49 and len(EVENTS)==86 and len(WIDGETS)==31 and len(BLUEPRINT)==180
     for records in [NODES,EVENTS,WIDGETS,BLUEPRINT]:
         assert len({r[0] for r in records})==len(records)
         assert len({safe_id(r[0]) for r in records})==len(records)
@@ -143,7 +143,7 @@ def generate():
         page(lang,'reference/index.md',tr('Technical reference','Referencia técnica'),tr('''This part is organized by the kind of entity being consulted. Nodes are scene entities; Events commands are instructions in a narrative event; Widget controls belong to a widget resource; Blueprint operations are typed graph descriptors. The identifiers are different namespaces.\n\n- [Scene nodes](nodes/index.md)\n- [Event commands](events/index.md)\n- [Widget controls](widgets/index.md)\n- [Blueprint operations](blueprint/index.md)\n- [Scripting API](api/index.md)\n\nThe current review snapshot describes the observed revision. It is not a declaration that every engine export is a supported scripting API.''','''Esta parte se organiza según la entidad consultada. Los nodos pertenecen a la escena; los comandos de Events son instrucciones de un evento narrativo; los controles Widget pertenecen a un recurso; las operaciones Blueprint son descriptores de grafos tipados. Sus identificadores pertenecen a espacios distintos.\n\n- [Nodos de escena](nodes/index.md)\n- [Comandos de Events](events/index.md)\n- [Controles Widget](widgets/index.md)\n- [Operaciones Blueprint](blueprint/index.md)\n- [API de scripting](api/index.md)\n\nLa revisión actual describe la referencia inspeccionada. No declara que toda exportación interna sea una API soportada de scripting.'''))
         groups=defaultdict(list)
         for row in NODES:groups[row[3]].append(row)
-        group_names={'Structure':'Estructura','Physics':'Física','Geometry':'Geometría','Rendering':'Renderizado','Gameplay':'Gameplay','Animation':'Animación','Environment':'Entorno','Audio':'Audio','UI':'Interfaz'}
+        group_names={'Structure':'Estructura','Physics':'Física','Geometry':'Geometría','Rendering':'Renderizado','Gameplay':'Gameplay','Animation':'Animación','Environment':'Entorno','Audio':'Audio','UI':'Interfaz','Network':'Red'}
         body=tr('Choose a node by responsibility, not by the shape of its editor icon. Compatibility records and specialized creation paths are distinguished from normal registered types.','Elige un nodo por su responsabilidad, no por la forma de su icono. Se distinguen registros de compatibilidad y flujos especializados de creación.')+'\n\n'
         for g,items in groups.items():
             body+='## '+tr(g,group_names[g])+'\n\n'+table([tr('Node','Nodo'),tr('Base identifier','Identificador base'),tr('Purpose','Propósito')],[[f'[{r[4]}]({safe_id(r[0])}.md)',quoted(r[1]),plain(r[6] if lang=='en' else r[7])] for r in items])+'\n'

@@ -1,6 +1,6 @@
 ---
 title: "Get / Set preload"
-sidebar_position: 176
+sidebar_position: 248
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

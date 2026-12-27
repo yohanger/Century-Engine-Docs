@@ -16,9 +16,11 @@ These are common model defaults. Applicability, specialized overrides, normaliza
 | `width` | `80` |
 | `height` | `24` |
 | `background` | `"transparent"` |
+| `hoverBackground` | `""` |
 | `color` | `"#ffffff"` |
 | `border` | `""` |
 | `borderRadius` | `0` |
+| `corners` | `"all"` |
 | `fontSize` | `16` |
 | `fontFamily` | `""` |
 | `fontAsset` | `""` |

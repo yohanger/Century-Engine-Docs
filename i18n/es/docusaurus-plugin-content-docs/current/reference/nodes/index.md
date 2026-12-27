@@ -13,6 +13,7 @@ Elige un nodo por su responsabilidad, no por la forma de su icono. Se distinguen
 | [Node3D](node3d.md) | `node` | Agrupa objetos bajo una transformación local compartida. El contenedor no crea por sí mismo una malla ni un cuerpo físico. |
 | [Scene instance](sceneInstance.md) | `node3d` | Vincula otra escena como subárbol. Edita el contenido vinculado en su escena fuente; los ciclos no son válidos. |
 | [Spatial group](group.md) | `node3d` | Agrupación espacial anterior conservada para escenas existentes. Usa Node3D para jerarquías espaciales nuevas o grupos editoriales para organizar. |
+| [Marker](marker.md) | `node3d` | Ancla de escena con clave lógica para puntos de NPC, rutas y cámaras. No tiene geometría ni colisión en el juego. |
 
 ## Física
 
@@ -63,6 +64,8 @@ Elige un nodo por su responsabilidad, no por la forma de su icono. Se distinguen
 | [Event](event.md) | `node3d` | Define una entidad de gameplay con páginas, gráficos, condiciones y comandos. Configura condiciones y disparadores; el gráfico por sí solo no ejecuta el evento. |
 | [Gameplay Object](gameplayObject.md) | `node3d` | Representa un objeto interactuable asociado a registros de datos configurados. Selecciona el registro y configura la interacción; no es un nodo genérico de física o renderizado. |
 | [Critter cluster](critters.md) | `node3d` | Distribuye pequeños animales visuales con movimiento y distribución configurables. No sustituye un controlador general CharacterBody3D. |
+| [NPC](npc.md) | `node3d` | Vincula una ficha de Database con un cuerpo de la escena, sus puntos y su batiente. Es un controlador de agente, no el personaje visible: asigna el cuerpo que gobierna. |
+| [Smart Object](smartObject.md) | `node3d` | Objeto del mundo que anuncia a los agentes sus slots de interacción. Las reservas las concede el runtime. |
 
 ## Animación
 
@@ -74,10 +77,11 @@ Elige un nodo por su responsabilidad, no por la forma de su icono. Se distinguen
 
 | Nodo | Identificador base | Propósito |
 | --- | --- | --- |
-| [Water](water.md) | `node3d` | Representa superficies de agua en formas de océano, lago, estanque o río. Configura forma y parámetros; una superficie no es un recipiente FluidContainer3D. |
+| [Water](water.md) | `node3d` | Representa superficies de agua: gotero, océano, lago, estanque, río o charco. Configura forma y parámetros; una superficie no es un recipiente FluidContainer3D. |
 | [Fluid container](fluidcontainer3d.md) | `node3d` | Representa un recipiente y su contenido líquido. Configura dimensiones y volumen de llenado; se destina a líquido contenido, no a océanos ni agua de terreno. |
 | [Terrain](terrain.md) | `node` | Crea y edita relieve mediante las herramientas de terreno. El nodo aporta identidad al árbol; el renderer pertenece a la autoridad de terreno. Respeta resolución y límites de piezas. |
 | [Nature](nature.md) | `node3d` | Coloca vegetación procedural individual o rocas. Elige una variante y configura viento o sombras según soporte. Es distinto del follaje pintado en terreno. |
+| [Cloud](cloud.md) | `node3d` | Dibuja un único cielo de nubes con volumen, movido por el viento común de la escena, con rayos solo en tormenta. Se dibuja sobre SkyMap y no lo sustituye; la posición del nodo no influye. |
 
 ## Audio
 
@@ -92,3 +96,10 @@ Elige un nodo por su responsabilidad, no por la forma de su icono. Se distinguen
 | [Canvas (Sprite2D)](canvas.md) | `node3d` | Presenta una interfaz con resolución de referencia y orden de presentación. Configura contenido y presentación UI; no es malla física ni disparador. |
 | [Widget](widget.md) | `node3d` | Presenta uno o varios recursos Widget reutilizables en pantalla o mundo. Añade una entrada con recurso .widget y configura cámara, espacio de presentación y entrada. |
 | [Sprite2D](sprite2d.md) | `node3d` | Muestra una imagen en pantalla o un lienzo de píxeles editable. Proporciona textura o contenido; usa Sprite3D para una imagen en el mundo. |
+
+## Red
+
+| Nodo | Identificador base | Propósito |
+| --- | --- | --- |
+| [Network Spawner](networkSpawner.md) | `node3d` | Declara los prefabs replicables y el límite de instancias del contenedor destino. |
+| [Network Synchronizer](networkSynchronizer.md) | `node3d` | Declara los campos replicables de su objeto raíz mediante un recurso ReplicationConfig. |

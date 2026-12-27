@@ -1,6 +1,6 @@
 ---
 title: "Get / Set alt"
-sidebar_position: 161
+sidebar_position: 233
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

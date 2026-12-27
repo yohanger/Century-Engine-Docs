@@ -1,6 +1,6 @@
 ---
 title: "Get / Set opacity"
-sidebar_position: 114
+sidebar_position: 184
 ---
 
 These operations are generated as a pair by the Widget consumer. The target is a live control reference, not a control name or a serialized identifier.

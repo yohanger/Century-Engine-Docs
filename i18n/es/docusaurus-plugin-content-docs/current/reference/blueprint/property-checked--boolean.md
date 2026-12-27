@@ -1,6 +1,6 @@
 ---
 title: "Get / Set checked"
-sidebar_position: 162
+sidebar_position: 234
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

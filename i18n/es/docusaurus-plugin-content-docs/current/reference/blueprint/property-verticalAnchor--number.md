@@ -1,6 +1,6 @@
 ---
 title: "Get / Set verticalAnchor"
-sidebar_position: 128
+sidebar_position: 200
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

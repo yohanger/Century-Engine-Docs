@@ -1,6 +1,6 @@
 ---
 title: "Get / Set thumbColor"
-sidebar_position: 169
+sidebar_position: 241
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

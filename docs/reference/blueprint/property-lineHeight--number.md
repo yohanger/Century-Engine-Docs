@@ -1,6 +1,6 @@
 ---
 title: "Get / Set lineHeight"
-sidebar_position: 156
+sidebar_position: 228
 ---
 
 These operations are generated as a pair by the Widget consumer. The target is a live control reference, not a control name or a serialized identifier.

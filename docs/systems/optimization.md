@@ -10,9 +10,11 @@ A frame-rate cap is not a performance guarantee. A frame must finish within abou
 | `frameRateLimit` | Presentation limit, integer 0–1000; 0 is unlimited, default 60. |
 | `physicsRate` | Fixed physics frequency, rounded and clamped to 20–240 Hz; default 60. |
 | `resScale` | Fixed internal render scale from 0.25 to 1. |
+| `renderLines` | Retro only, while playing: limits the scene to 720, 600, 480 or 360 lines; 0 uses the native resolution. |
+| `lightWater` | Water with diffuse lighting and fewer layers, for modest GPUs. Default: off. |
 | `targetFps` | Performance-controller goal, not a measured frame rate. |
 
-Forward+, Mobile and Compatibility are presets of the WebGL rendering configuration, not separate APIs or verified platform promises. Mobile omits ambient occlusion; Compatibility defaults to the classic look without AO, bloom or depth of field. TAA and dynamic resolution are removed; the normalized fields remain false.
+Forward+, Mobile, Compatibility and Retro are presets of the WebGL rendering configuration, not separate APIs or verified platform promises. Mobile omits ambient occlusion; Compatibility defaults to the classic look without AO, bloom or depth of field. TAA and dynamic resolution are removed; the normalized fields remain false.
 
 ### Investigate one bottleneck at a time
 

@@ -46,9 +46,12 @@ interface CharacterBody3DHandle extends NodeHandle {
   floorSnap: number
   velocity: Vec3
   configureMotion(patch: { gravity?: number | null; maxSlopeAngle?: number | null; stepHeight?: number | null; fallGravity?: number | null; terminalSpeed?: number | null }): void
+  resizeShape(resource: { type: 'BoxShape3D'; size: Vec3 } | { type: 'SphereShape3D'; radius: number } | { type: 'CapsuleShape3D'; radius: number; height: number }): boolean
   resizeCapsule(radius: number, height: number): boolean
   readonly ground: 'stable' | 'steep' | 'air'
   readonly onFloor: boolean
+  readonly swimming: boolean
+  readonly waterDepth: number
   readonly onWall: boolean
   readonly onCeiling: boolean
 }

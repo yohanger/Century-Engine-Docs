@@ -13,6 +13,8 @@ interface GraphicsSettings {
   psxHeight: 0 | 240 | 480
   psxSnap: 0 | 1 | 2 | 3 | 4
   psxAffine: boolean
+  renderLines: 0 | 360 | 480 | 600 | 720
+  lightWater: boolean
   [key: string]: any
 }
 ```

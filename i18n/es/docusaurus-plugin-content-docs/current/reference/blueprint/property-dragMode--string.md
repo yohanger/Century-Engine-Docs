@@ -1,6 +1,6 @@
 ---
 title: "Get / Set dragMode"
-sidebar_position: 131
+sidebar_position: 203
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.

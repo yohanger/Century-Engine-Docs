@@ -1,6 +1,6 @@
 ---
 title: "Get / Set longPressMs"
-sidebar_position: 141
+sidebar_position: 213
 ---
 
 El consumidor Widget genera estas operaciones como pareja. Target es una referencia viva de control, no un nombre de control ni un identificador serializado.
