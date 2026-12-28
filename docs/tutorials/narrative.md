@@ -1,6 +1,6 @@
 ---
 title: "Your first narrative game"
-sidebar_position: 2
+sidebar_position: 3
 ---
 
 The downloadable project contains an original small first-person game and all authored resources needed by the exercise. It is separate from the built-in First Person template: its compact Player.js is included for studying the public API. Century supplies native dialogue, physics, input and execution.
@@ -39,4 +39,4 @@ The original Chime.wav is a short synthesized PCM sound played by the key event.
 
 Save before taking the key, take it, unlock the door and load the earlier slot. The key must return, the door close and block the passage again, and the HUD report the restored objective. Repeat with a checkpoint after opening. Follow [game export](../distribution/game.md) and [test your game](validation.md).
 
-The provided files passed static archive, resource reference, graph connection and JavaScript syntax checks, including negative cases. They have not been opened or played in Century in the documentation preparation environment. Native import, physical behavior, UI and exported execution require runtime QA before publication.
+The provided files pass static archive, resource reference, graph connection and JavaScript syntax checks. The Spanish project was also played in the editor's Play mode: locked door, key, opening, and loading the earlier save. The exported game has not been tested.

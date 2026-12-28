@@ -1,6 +1,6 @@
 ---
 title: "Test your game"
-sidebar_position: 4
+sidebar_position: 5
 ---
 
 Use the same test sequence in Play and in an exported game. Record observed behavior instead of marking a test successful merely because the project opened.

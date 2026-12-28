@@ -7,7 +7,7 @@
     "build": "npm run verify && docusaurus build",
     "serve": "docusaurus serve",
     "verify": "python3 scripts/designer.py --apply-only && node scripts/verify.mjs && python3 scripts/verify-api.py && python3 scripts/verify-example.py && python3 scripts/verify-graphs.py && python3 scripts/verify-designer.py",
-    "generate": "python3 scripts/generate-reference.py && python3 scripts/generate-api.py && python3 scripts/build-example.py && python3 scripts/designer.py --apply-only && python3 scripts/designer.py",
+    "generate": "python3 scripts/generate-reference.py && python3 scripts/generate-api.py && python3 scripts/build-example.py && python3 scripts/build-horror.py && python3 scripts/designer.py --apply-only && python3 scripts/designer.py",
     "pdf": "python3 scripts/manual.py",
     "version:docs": "docusaurus docs:version",
     "designer": "python3 scripts/designer.py --apply-only && python3 scripts/designer.py && node scripts/prepare-designer.mjs",

@@ -50,10 +50,12 @@ def verify(entries):
     terrain=s['terrain'];n=(terrain['segments']+1)*(terrain['segmentsZ']+1)
     require(len(base64.b64decode(terrain['heights'],validate=True))==n*4 and len(base64.b64decode(terrain['splat'],validate=True))==n*terrain['splatStride'],'Terrain size')
     commands={l.split('\t')[0] for l in (ROOT/'data/events.tsv').read_text().splitlines()}
-    switches=index(m['database']['switches'],'switch');items=index(m['database']['items'],'item');timelines=index(m['timelines'],'timeline');ids=set()
+    switches={i for i,n in enumerate(m['database']['switches'],1) if isinstance(n,str) and n};items=index(m['database'].get('items',[]),'item');timelines=index(m['timelines'],'timeline');ids=set()
     for o in by.values():
         if o['type']!='event':continue
         pages=index(o['props']['pages'],'page')
+        if any(p['trigger'] in ('auto','signal') and p['list'] for p in pages.values()):
+            require(by.get(o['props'].get('participantId'),{}).get('type')=='characterbody3d','Event participant missing')
         for p in pages.values():
             require(not p['cond'].get('sw1') or p['cond']['sw1'] in switches,'Condition switch missing')
             require(not p['cond'].get('item') or p['cond']['item'] in items,'Condition item missing')
@@ -62,12 +64,24 @@ def verify(entries):
                 if c['code']=='switch':require(v['id'] in switches,'Switch missing')
                 if c['code']=='items':require(v['item'] in items,'Item missing')
                 if c['code']=='sound':require(resources.get(v['clip'],('',))[0]=='assets','Audio missing')
+                if c['code']=='text':require(v['widget'],'Dialogue widget missing')
                 if c['code']=='timeline':require(v['timeline'] in timelines,'Timeline missing')
     for tl in timelines.values():
         for tr in tl['tracks']:
+            if tr['kind']=='camera':
+                keys=index(tr['keys'],'camera key');end=0
+                require(all(k['sceneId']==scene['id'] and by.get(k['node'],{}).get('type')=='camera' for k in keys.values()),'Shot camera missing')
+                for c in tr['clips']:
+                    require(keys[c['from']]['t']<keys[c['to']]['t'] and abs(c['start']-end)<1e-6,'Shot source or gap');end=c['start']+c['duration']
+                require(abs(end-tl['duration'])<1e-6,'Shots do not cover the timeline')
+                continue
+            require(all(0<=k['t']<=tl['duration'] for k in tr['keys']),'Timeline key')
+            if tr['kind']=='commands':
+                require(all(c['code'] in commands for k in tr['keys'] for c in k['list']),'Unknown timeline command');continue
             require(tr['node'] in by and tr['sceneId']==scene['id'],'Timeline node or scene missing')
-            require(all(0<=k['t']<=tl['duration'] and len(k['v'])==3 for k in tr['keys']),'Timeline key')
-    w=json.loads(entries[resources['tutorial-hud'][1]]);controls=index(w['widgets'],'control');require(w['root'] in controls,'Widget root missing');parents={}
+            if tr['kind']=='audio':require(by[tr['node']]['type']=='audio' and resources.get(by[tr['node']]['props']['clip'],('',))[0]=='assets','AudioSource missing')
+            else:require(all(isinstance(k['v'],(int,float)) or len(k['v'])==3 for k in tr['keys']),'Timeline value')
+    w=json.loads(entries[next(v[1] for v in resources.values() if v[0]=='uis')]);controls=index(w['widgets'],'control');require(w['root'] in controls,'Widget root missing');parents={}
     for ctl in controls.values():
         for e in ctl['children']:
             require(e['id'] in controls and e['id'] not in parents,'Invalid Widget child');parents[e['id']]=ctl['id']
@@ -83,26 +97,47 @@ def verify(entries):
         require(a['pin'] in output and b['pin'] in inputs and output[a['pin']]==inputs[b['pin']],'Blueprint wire type mismatch')
         key=(b['node'],b['pin']);require(key not in received,'Duplicate input link');received.add(key)
     require(received=={(i,p) for i,n in ops.items() for p in signatures[n['op']][0]},'Unconnected input')
-    with wave.open(io.BytesIO(entries[resources['tutorial-chime'][1]])) as wav:require(wav.getnframes()>0 and wav.getsampwidth()==2,'Audio format')
+    for path in [v[1] for v in resources.values() if v[0]=='assets']:
+        with wave.open(io.BytesIO(entries[path])) as wav:require(wav.getnframes()>0 and wav.getsampwidth()==2,'Audio format')
     with tempfile.TemporaryDirectory() as tmp:
-        p=Path(tmp)/'player.js';p.write_bytes(entries[resources['tutorial-player'][1]])
-        subprocess.run(['node','--check',str(p)],check=True,capture_output=True)
+        for path in [v[1] for v in resources.values() if v[0]=='scripts']:
+            p=Path(tmp)/Path(path).name;p.write_bytes(entries[path])
+            subprocess.run(['node','--check',str(p)],check=True,capture_output=True)
     return {'nodes':len(by),'commands':len(ids),'resources':len(resources),'blueprint_nodes':len(ops),'blueprint_links':len(links)}
 
+def code_lines(text): return [l.strip() for l in text.splitlines() if l.strip() and not l.strip().startswith('//')]
+def verify_page(lang,entries):
+    # El código que se copia de la página debe ser el del proyecto terminado.
+    page=(ROOT/{'EN':'docs','ES':'i18n/es/docusaurus-plugin-content-docs/current'}[lang]/'tutorials/midnight.md').read_text('utf-8')
+    for name in ['House','Intruder']:
+        block=page.split(f'```js title="{name}.js"\n')[1].split('```')[0]
+        require(code_lines(block)==code_lines(entries[f'Assets/Scripts/{name}.js'].decode()),'Page code differs: '+name)
+    # También los textos y mensajes que el lector escribe en los comandos.
+    def commands(o):
+        for v in (o.values() if isinstance(o,dict) else o if isinstance(o,list) else ()):yield from commands(v)
+        if isinstance(o,dict) and 'code' in o and isinstance(o.get('p'),dict):yield o
+    texts=[c['p'].get('text') or c['p'].get('code') for n in ('project.json','Assets/Scenes/House.scene.json') for c in commands(json.loads(entries[n])) if c['code'] in ('text','caption','script')]
+    require(len(texts)>=10,'Page texts not found')
+    for text in texts:require(text.replace('"',"'") in page,'Page text differs: '+text)
+
 def main():
-    for lang in ['EN','ES']:
-        p=ROOT/'static/downloads'/f'First-Narrative-1.0.0-{lang}.lfproj'
+    for project in ['First-Narrative','Alone-Until-Midnight-Start','Alone-Until-Midnight']:
+      for lang in ['EN','ES']:
+        p=ROOT/'static/downloads'/f'{project}-1.0.0-{lang}.lfproj'
         with zipfile.ZipFile(p) as z:
             require(z.testzip() is None and len(set(z.namelist()))==len(z.namelist()),'Zip CRC or duplicate entry');entries={n:z.read(n) for n in z.namelist()}
         result=verify(entries)
-        # Las pruebas negativas comprueban que un recurso perdido y un cable incorrecto son rechazados.
-        for mutation in ['resource','wire']:
+        # Las pruebas negativas comprueban que un recurso perdido, un cable incorrecto y una cámara ausente son rechazados.
+        for mutation in ['resource','wire']+(['camera'] if project=='Alone-Until-Midnight' else []):
             bad=dict(entries)
-            if mutation=='resource':del bad['Assets/Audio/Chime.wav']
+            if mutation=='resource':del bad[next(n for n in bad if n.startswith('Assets/Audio/'))]
+            elif mutation=='camera':
+                data=json.loads(bad['project.json']);data['timelines'][0]['tracks'][0]['keys'][0]['node']='missing';bad['project.json']=json.dumps(data).encode()
             else:
-                widget=json.loads(bad['Assets/UI/Status.widget']);widget['blueprint']['graphs'][0]['links'][0]['to']['pin']='value';bad['Assets/UI/Status.widget']=json.dumps(widget).encode()
+                path=next(n for n in bad if n.endswith('.widget'));widget=json.loads(bad[path]);widget['blueprint']['graphs'][0]['links'][0]['to']['pin']='value';bad[path]=json.dumps(widget).encode()
             try:verify(bad)
             except (ValueError,KeyError):pass
             else:raise AssertionError('Negative case accepted: '+mutation)
+        if project=='Alone-Until-Midnight':verify_page(lang,entries)
         print(json.dumps({'file':p.name,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'status':'PASS','scope':'Static archive, cross-references, syntax and negative tests; no engine execution',**result},ensure_ascii=False))
 if __name__=='__main__':main()

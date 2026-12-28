@@ -1,6 +1,6 @@
 ---
 title: "Probar tu juego"
-sidebar_position: 4
+sidebar_position: 5
 ---
 
 Utiliza la misma secuencia de prueba en Play y en el juego exportado. Registra el comportamiento observado en vez de marcar éxito solo porque abrió el proyecto.

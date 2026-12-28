@@ -1,6 +1,6 @@
 ---
 title: "Tu primer videojuego narrativo"
-sidebar_position: 2
+sidebar_position: 3
 ---
 
 El proyecto descargable contiene un juego pequeño en primera persona de autoría original y todos los recursos del ejercicio. Es independiente de la plantilla First Person integrada: incluye un Player.js compacto para estudiar la API pública. Century proporciona diálogo nativo, física, entrada y ejecución.
@@ -39,4 +39,4 @@ Chime.wav es un sonido PCM corto sintetizado y original, reproducido por el even
 
 Guarda antes de recoger la llave, recógela, abre la puerta y carga la ranura anterior. La llave debe regresar, la puerta cerrar y bloquear de nuevo, y el HUD mostrar el objetivo restaurado. Repite con un punto posterior a la apertura. Sigue [exportación del juego](../distribution/game.md) y [pruebas del juego](validation.md).
 
-Los archivos pasaron comprobaciones estáticas de ZIP, recursos, conexiones de grafo y sintaxis JavaScript, incluidas pruebas negativas. No se han abierto ni jugado en Century en el entorno de preparación documental. La importación nativa, física, interfaz y ejecución exportada requieren QA de runtime antes de publicar.
+Los archivos pasan comprobaciones estáticas de ZIP, recursos, conexiones de grafo y sintaxis JavaScript. El proyecto en español también se ha jugado en el modo Play del editor: puerta cerrada, llave, apertura y carga de la partida anterior. El juego exportado no se ha probado.
