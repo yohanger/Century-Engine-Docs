@@ -7,6 +7,8 @@ sidebar_position: 7
 
 Century Radiance es la biblioteca de iluminación basada en TypeScript y GLSL ES 3.00. Su consumidor proporciona el contexto WebGL2. Three.js conserva la rasterización y el renderizado físicamente basado fundamental. SkyMap describe fases del cielo, mientras que Sky Light proporciona iluminación ambiental. Las regiones de captura de reflexión y los volúmenes de importancia Lightmass tienen propósitos distintos; no son colisionadores físicos.
 
+![Panel Iluminación de una escena exterior.](/img/lighting-es.png)
+
 ## TriangHor y LOD
 
 TriangHor es la autoridad de simplificación geométrica. Su modo conservador admite reducción incremental de terreno y mallas trianguladas rígidas compatibles; el modo aproximado utiliza un backend de simplificación suministrado explícitamente. Conserva grupos de materiales y rechaza reducciones inaceptables en vez de forzar un porcentaje objetivo. Skinning y morph targets quedan fuera de la ruta aproximada.

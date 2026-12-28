@@ -9,6 +9,8 @@ Century incluye un móvil y un PC ficticios que el jugador puede usar dentro del
 
 El móvil entra por la derecha de la pantalla. En un proyecto nuevo se abre con **Tab** (acción `ui_phone` del Input Map): abre el chat que se está notificando o, si no hay ninguno, la pantalla de inicio. Un proyecto anterior conserva su configuración: asigna el widget al rol `phone` del GameManager y la tecla en Input Map.
 
+![El móvil sobre el ejemplo en marcha, con dos mensajes sin leer.](/img/game-phone-es.png)
+
 ```js
 game.messages.send('ana', '¿Llegaste bien?', { name: 'Ana' })
 game.messages.send('ana', 'Mira esto', { image: 'playa.jpg' })
@@ -27,6 +29,8 @@ El widget de una app se diseña a **375 × 667** y sus primeros 20 px son de la 
 **Juego → Añadir PC a la escena** crea un monitor completo. Si hay un modelo seleccionado, añade solo la pantalla a ese modelo. También puedes partir del prefab nativo del PC y sustituir el contenido de su nodo «Modelo».
 
 El escritorio mide 1024 × 768 y admite cuatro ventanas; la quinta cierra la del fondo. Todas las pantallas de la escena muestran el mismo PC. Al usarlo, la cámara se acerca y el ratón queda libre; se sale con `Esc` o con «Apagar equipo».
+
+![El PC en uso durante la partida, con el Buscaminas abierto.](/img/game-pc-es.png)
 
 ```js
 game.pc.app('notas', { name: 'Notas', widget: 'Notas', width: 480, height: 360 })

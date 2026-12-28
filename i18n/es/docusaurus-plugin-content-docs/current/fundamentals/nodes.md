@@ -7,6 +7,8 @@ sidebar_position: 2
 
 Node organiza la identidad, los hijos, los scripts y las señales. Node3D añade transformación espacial. La relación padre-hijo organiza objetos de escena; no equivale a la herencia de un tipo registrado. Por ejemplo, AnimationTree especializa Mesh3D, pero puede colocarse en otra jerarquía de escena.
 
+![Ventana Añadir nodo: tipos de nodo, búsqueda e información.](/img/add-node-es.png)
+
 Utiliza un cuerpo físico con CollisionShape3D compatible para colisiones y Mesh3D para geometría visible. Una malla visible no equivale automáticamente a una forma física. Area3D monitoriza solapamientos físicos, mientras que Trigger activa acciones de gameplay configuradas.
 
 ## Escenas vinculadas y prefabs

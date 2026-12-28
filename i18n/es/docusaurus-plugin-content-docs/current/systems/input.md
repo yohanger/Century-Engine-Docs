@@ -5,6 +5,8 @@ sidebar_position: 9
 
 Input Map separa la entrada física de la acción de gameplay. Por ejemplo, move_forward puede activarse mediante W, arriba o un eje del mando. Normalmente un script consulta la acción, por lo que reasignar una tecla no exige cambiar la lógica de movimiento.
 
+![Mapa de entrada: acciones a la izquierda y asignaciones de la acción elegida a la derecha.](/img/input-map-es.png)
+
 | Acción | Tokens integrados predeterminados |
 | --- | --- |
 | move_forward | `KeyW`, `ArrowUp`, `PadLY-` |

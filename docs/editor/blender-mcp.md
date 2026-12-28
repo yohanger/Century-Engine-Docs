@@ -5,6 +5,8 @@ sidebar_position: 7
 
 The **Blender MCP** window creates content from a description and places it in your project. Open it from **Game → Create models, textures and shaders (Blender MCP)…**. It is only available in the desktop editor.
 
+![Blender MCP window before starting a conversation.](/img/blender-window-en.png)
+
 | You can request | Saved in |
 | --- | --- |
 | Models, with moving parts and animations | `Assets/Models/Blender` and the scene |

@@ -7,6 +7,8 @@ sidebar_position: 5
 
 Game scripting uses the public `game` facade and node handles. A node handle identifies a mounted object in a session; it is not a permanent serialized object. Check `is_valid()` before using retained references after scene changes. Node handles expose local `position`, rotation in degrees, and read-only world position and forward direction. The local forward direction is negative Z.
 
+![Code window with the example script.](/img/script-editor-en.png)
+
 Node scripts recognize `_enter_tree`, `_ready`, `_process`, `_physics_process` and `_exit_tree`. See [execution order](../fundamentals/execution-order.md) for their timing. Scripts may expose named methods with `node.expose(name, fn)`, declare signals with `node.define_signal(name)`, and emit them with `node.emit_signal(name, ...args)`. Duplicate or reserved names are rejected rather than silently overwritten.
 
 ## Game facade: selected signatures

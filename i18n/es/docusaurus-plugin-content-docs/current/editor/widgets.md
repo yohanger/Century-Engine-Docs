@@ -5,7 +5,7 @@ sidebar_position: 2
 
 Un recurso Widget es un árbol reutilizable de controles. Designer edita ese recurso, mientras que un nodo Widget monta presentaciones en una escena. Mantén ambas responsabilidades separadas.
 
-![Distribución de paneles de Widget Designer.](/img/widget-designer-es.svg)
+![Widget Designer: Jerarquía a la izquierda, lienzo en el centro y Detalles a la derecha.](/img/widget-designer-es.png)
 
 ## Construir un panel sencillo
 

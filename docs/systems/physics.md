@@ -7,6 +7,8 @@ sidebar_position: 8
 
 Use StaticBody3D for immovable collision geometry, RigidBody3D for dynamically simulated objects, and CharacterBody3D for controlled movement. A CollisionShape3D belongs to a compatible body or Area3D; it is not another body. Triangular mesh collision requires a static body and source mesh.
 
+![A CollisionShape3D selected in the viewport.](/img/physics-body-en.png)
+
 The physics system advances at fixed intervals. Game scripts using `_physics_process` execute before the Jolt step. Work that should occur at the simulation frequency belongs in that callback instead of relying on the display frame rate. See [execution order](../fundamentals/execution-order.md).
 
 Area3D monitors physical overlaps. Trigger is a configured gameplay action region. These systems may be placed near the same door but have different responsibilities.

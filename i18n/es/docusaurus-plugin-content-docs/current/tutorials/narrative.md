@@ -7,7 +7,7 @@ El proyecto descargable contiene un juego pequeño en primera persona de autorí
 
 [Descargar el proyecto en español](/downloads/First-Narrative-1.0.0-ES.lfproj).
 
-![ Plano derivado de las coordenadas de la escena descargable; metros.](/img/example-plan-es.svg)
+![La sala del ejemplo desde arriba: nota en la mesa izquierda, llave en la derecha, puerta y marcador de salida.](/img/room-plan-es.png)
 
 ## 1. Abre el proyecto
 
@@ -33,7 +33,7 @@ Abre Assets/UI/Status.widget. El HUD contiene CanvasPanel, TextBlock de estado y
 
 Chime.wav es un sonido PCM corto sintetizado y original, reproducido por el evento de llave. No se distribuyen recursos externos ni código privado del motor.
 
-![ Topología exacta de conexiones del Blueprint del ejemplo.](/img/example-blueprint-es.svg)
+![Blueprint del widget Status del ejemplo.](/img/widget-blueprint-es.png)
 
 ## 5. Valida y exporta
 

@@ -5,7 +5,7 @@ sidebar_position: 4
 
 Navigation derives traversable regions from physical geometry. A visual floor without a suitable collider cannot become navigable merely by assigning a material.
 
-![A route can pass around an obstacle when connected cells permit it.](/img/navigation-path-en.svg)
+![Baked navigation in the example room. The green area is walkable and leaves out the tables and walls.](/img/navigation-en.png)
 
 1. Put Mesh3D and a CollisionShape3D under a StaticBody3D, or use Terrain. For an imported triangulated surface use an explicit compatible TriMesh source on a static body. Decide whether each shape should affect navigation.
 2. Add Navigation and cover the area where routes are needed. Its world AABB includes the inherited transform; it is not a collision body.

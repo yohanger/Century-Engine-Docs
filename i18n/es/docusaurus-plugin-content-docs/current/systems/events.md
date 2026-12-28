@@ -7,6 +7,8 @@ sidebar_position: 2
 
 Un Event combina páginas, condiciones, disparadores y comandos. Su representación gráfica no ejecuta una página por sí sola. Las condiciones determinan elegibilidad; los disparadores determinan si puede comenzar la ejecución. Utiliza interruptores para estados discretos, variables para valores y auto-interruptores para estados asociados a un evento.
 
+![El evento de la llave del ejemplo en el Editor de eventos.](/img/event-editor-es.png)
+
 | Disparador | Elegibilidad según las políticas inspeccionadas |
 | --- | --- |
 | Automático | Página disponible y sin ejecución de primer plano ocupando el turno. |

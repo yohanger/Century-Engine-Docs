@@ -5,6 +5,8 @@ sidebar_position: 2
 
 Las plantillas de Century crean el contenido inicial y los ajustes del juego. No te limitan a un género: después de crear el proyecto, sus ajustes y recursos son la autoridad.
 
+![Diálogo Nuevo proyecto del Hub.](/img/new-project-es.png)
+
 | Plantilla | Contenido inicial | Cuándo utilizarla |
 | --- | --- | --- |
 | Empty | Sin objetos, cámara, registros de ejemplo ni asignaciones de entrada | Aprender la composición desde cero o incorporar gameplay propio. |

@@ -15,7 +15,7 @@ A clip describes values over time. Tracks identify a target and property; keys s
 
 Available interpolation IDs include `inOut`, `linear`, `in`, `out`, `bezier`, `back`, `bounce`, `elastic` and `cut`. A cut holds then changes at the key. Property availability is resolved from the target's registered channels. The editor must not expose a property merely because a different node type supports it.
 
-![Illustrated rotation track with two keyframes.](/img/timeline-keys-en.svg)
+![Timeline of the example: the door position has two keys.](/img/timeline-en.png)
 
 ## Create a short narrative sequence
 

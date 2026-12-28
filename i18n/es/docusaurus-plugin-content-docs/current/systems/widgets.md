@@ -3,7 +3,7 @@ title: "Century Widgets"
 sidebar_position: 3
 ---
 
-![Anclas fijas y estiradas en dos anchuras del padre.](/img/anchors-es.svg)
+![Preajustes de anclaje del control seleccionado en Detalles.](/img/widget-anchors-es.png)
 
 ## Recurso e instancia
 

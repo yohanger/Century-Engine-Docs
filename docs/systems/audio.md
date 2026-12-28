@@ -5,6 +5,8 @@ sidebar_position: 13
 
 Audio nodes support spatial 3D sources and UI/non-spatial sources. Use a spatial source for a sound belonging to the world; use a non-spatial source for interface feedback or music that should not attenuate with listener distance. Import a clip and assign it to the intended source; a node name alone is not a clip reference.
 
+![Audio Mixer with the groups of a new project.](/img/audio-mixer-en.png)
+
 The audio resource filter recognizes `mp3`, `wav`, `ogg`, `oga`, `flac`, `m4a`, `aac`, `opus` and `weba`. Recognition does not certify decoder availability for every platform or file encoding.
 
 The default mixer groups are master, music, sfx, voice, ambient and ui. Groups use decibel volume; 0 dB is unity gain and the conversion returns silence at or below -80 dB. Mute, solo and effects belong to the audio group model. The effect registry includes three-band EQ, low-pass, high-pass, compressor, limiter, reverb, echo and distortion.

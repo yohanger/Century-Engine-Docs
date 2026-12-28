@@ -5,6 +5,8 @@ sidebar_position: 4
 
 Blueprint is typed graph infrastructure. In this revision the Widget consumer supplies its own operations, references and events. The core does not need to know how the Widget designer renders a control.
 
+![Event graph of the example Widget.](/img/widget-blueprint-en.png)
+
 ## Execution and data
 
 Flow pins describe control flow. Data pins carry typed values. Pure operations produce values; effects change external state; latent operations may suspend execution. A connection must match its types: a serializable data type can connect to JSON, color can connect to string, and a control reference must satisfy the destination's allowed control set. Other conversions require explicit operations.

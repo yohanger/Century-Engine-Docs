@@ -3,7 +3,7 @@ title: "Streaming de escenas"
 sidebar_position: 15
 ---
 
-![Rangos de carga de escenas cercanas y lejanas.](/img/streaming-ranges-es.svg)
+![Streaming de escenas en el Inspector. La otra escena del proyecto se previsualiza a lo lejos.](/img/streaming-es.png)
 
 Streaming carga regiones espaciales alrededor del observador sin mantener todas las regiones residentes. Un chunk refiere una escena cercana y opcionalmente una distante. Su región de límites es distinta del LOD geométrico GPU y de los chunks de navegación física.
 

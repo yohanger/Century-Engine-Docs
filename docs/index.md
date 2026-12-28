@@ -6,6 +6,8 @@ slug: /
 
 Century Engine is an independent 3D engine focused on narrative and interactive games. It brings scene authoring, rendering, physics, event logic, scripting and interfaces into the same production environment. Its development began in November 2022.
 
+![Century Editor with an outdoor scene: SkyMap, Sky Light and Cloud.](/img/courtyard-en.png)
+
 This documentation explains how the engine represents a game and how its systems work together. Begin with the concepts rather than memorizing the list of node types. The technical reference is intended for consultation as you build a project.
 
 ## Start reading

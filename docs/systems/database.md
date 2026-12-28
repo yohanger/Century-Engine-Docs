@@ -5,6 +5,8 @@ sidebar_position: 10
 
 Database describes reusable game records, not the current state of every instance. An item record can define a key, while the inventory records whether the current party owns that key. A switch can express that a door is unlocked without changing the item definition.
 
+![Database: the key item of the example.](/img/database-en.png)
+
 | Section ID | Purpose |
 | --- | --- |
 | `actors`, `classes` | Characters and progression definitions. |

@@ -5,7 +5,7 @@ sidebar_position: 4
 
 Navigation deriva regiones transitables de la geometría física. Un suelo visible sin colisionador compatible no se vuelve transitable por asignarle un material.
 
-![Una ruta puede rodear un obstáculo cuando las celdas conectadas lo permiten.](/img/navigation-path-es.svg)
+![Navegación horneada en la sala del ejemplo. La zona verde es transitable y deja fuera las mesas y las paredes.](/img/navigation-es.png)
 
 1. Coloca Mesh3D y CollisionShape3D debajo de StaticBody3D, o utiliza Terrain. Para una superficie triangulada importada utiliza una fuente TriMesh compatible explícita en un cuerpo estático. Decide qué formas afectan la navegación.
 2. Añade Navigation y cubre la zona donde necesitas rutas. Su AABB mundial incluye la transformación heredada; no es un cuerpo de colisión.

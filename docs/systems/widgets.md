@@ -3,7 +3,7 @@ title: "Century Widgets"
 sidebar_position: 3
 ---
 
-![Fixed and stretched anchors on two parent widths.](/img/anchors-en.svg)
+![Anchor presets of the selected control in Details.](/img/widget-anchors-en.png)
 
 ## Resource and instance
 

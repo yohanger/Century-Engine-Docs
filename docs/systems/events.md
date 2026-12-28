@@ -7,6 +7,8 @@ sidebar_position: 2
 
 An Event combines pages, conditions, triggers and commands. The graphical representation alone does not execute a page. Conditions determine eligibility; triggers determine whether execution may begin. Use switches for discrete state, variables for values and self-switches for state associated with an event.
 
+![The key event of the example in the Event Editor.](/img/event-editor-en.png)
+
 | Trigger | Eligibility in the inspected policies |
 | --- | --- |
 | Automatic | Available page and no foreground execution occupying the slot. |

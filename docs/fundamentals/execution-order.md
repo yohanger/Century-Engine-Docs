@@ -21,7 +21,7 @@ A node stored in a project is not necessarily an active node. Lifecycle processi
 
 When the lifecycle starts or synchronizes, it identifies mounted, active nodes. Parents precede their descendants in traversal order. Before the first entry signals are emitted, scripts for all new nodes are prepared. This allows persistent `tree_entered` connections to be established before the first emission.
 
-![Node activation order](/img/lifecycle-en.svg)
+![The example script in the Code window. The side list shows its lifecycle callbacks, such as _ready and _process.](/img/script-editor-en.png)
 
 1. Prepare scripts for new nodes.
 2. Synchronize `tree_entered` connections.
@@ -52,7 +52,7 @@ A change only in the hierarchy of a retained object does not necessarily clear i
 
 The viewport callback invokes `GameRuntime.frame(dt)` when stopping is not in progress and no frame failure is recorded. `dt` is the interval supplied to that call. If Play is inactive, it returns without simulating. During scene transition, physics restoration or initialization before scene signals are available, ordinary processing is skipped.
 
-![Frame update order](/img/frame-en.svg)
+![The example running in Play Mode. The sequence below runs for each of these frames.](/img/play-mode-en.png)
 
 The frame first restores the visual camera-shake offset so gameplay systems read the unperturbed pose. It updates the camera aspect ratio, synchronizes the input document and focus when applicable, processes input and synchronizes widget owners and the UI when a game session exists.
 

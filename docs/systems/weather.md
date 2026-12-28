@@ -5,6 +5,8 @@ sidebar_position: 16
 
 A scene can have a single weather. The same wind moves clouds, vegetation, rain and water, and clouds dim the sun and moon lights by themselves. A scene without configured weather keeps its usual wind and light.
 
+![Weather in World Settings, with a cloudy sky in the viewport.](/img/weather-settings-en.png)
+
 ## Prepare the sky
 
 1. Add [SkyMap](../reference/nodes/skyMap.md) and [Sky Light](../reference/nodes/skyLight.md). SkyMap draws the background; Sky Light needs built lighting (Build).
@@ -20,6 +22,8 @@ A scene can have a single weather. The same wind moves clouds, vegetation, rain 
 | Storm | Heavy rain and lightning. |
 
 The other settings are Wind (0 to 40 m/s, default 3), Wind direction, Gusts and, with rain, Rain amount and Drop color. Rain is shown in Play: roofs stop it and it makes ripples in water. Light baked into lightmaps does not change with the weather.
+
+![A storm in Play Mode.](/img/storm-en.png)
 
 ## Change the weather during the game
 

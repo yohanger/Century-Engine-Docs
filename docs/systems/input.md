@@ -5,6 +5,8 @@ sidebar_position: 9
 
 Input Map separates the physical input from the gameplay action. For example, move_forward can be triggered by W, Up or a controller axis. A script should normally query the action, so reassigning the key does not require editing movement logic.
 
+![Input Map: actions on the left, bindings of the selected action on the right.](/img/input-map-en.png)
+
 | Action | Built-in default tokens |
 | --- | --- |
 | move_forward | `KeyW`, `ArrowUp`, `PadLY-` |

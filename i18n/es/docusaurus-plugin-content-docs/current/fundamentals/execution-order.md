@@ -21,7 +21,7 @@ Un nodo almacenado en un proyecto no equivale necesariamente a un nodo activo. E
 
 Al iniciar o sincronizar el ciclo se determina qué nodos montados están activos. Los padres preceden a sus descendientes en el orden de recorrido. Antes de emitir las primeras señales de entrada, se preparan los scripts de todos los nuevos nodos. Esto permite establecer las conexiones persistentes de `tree_entered` antes de su primera emisión.
 
-![Orden de activación del árbol](/img/lifecycle-es.svg)
+![El script del ejemplo en la ventana Código. La lista lateral muestra sus callbacks del ciclo de vida, como _ready y _process.](/img/script-editor-es.png)
 
 1. Preparar scripts de los nuevos nodos.
 2. Sincronizar conexiones de `tree_entered`.
@@ -52,7 +52,7 @@ Al cambiar únicamente la pertenencia jerárquica de un objeto conservado, no se
 
 El callback del viewport invoca `GameRuntime.frame(dt)` mientras no haya una finalización en curso o un fallo de fotograma registrado. `dt` representa el intervalo que recibe esa llamada. Si Play no está activo, retorna sin simular. Durante la transición de escena, restauración física o inicialización previa a la disponibilidad de señales, el procesamiento ordinario se omite.
 
-![Orden de actualización del fotograma](/img/frame-es.svg)
+![El ejemplo en marcha en el Modo de juego. La secuencia siguiente se ejecuta en cada uno de estos fotogramas.](/img/play-mode-es.png)
 
 El fotograma restaura primero el desplazamiento visual de Camera Shake, de modo que los sistemas de juego trabajen sobre la pose sin esa perturbación. Actualiza el aspecto de cámara, sincroniza el documento de entrada y foco cuando corresponde, procesa la entrada y sincroniza los propietarios de widgets y la interfaz cuando existe una sesión de juego.
 

@@ -52,7 +52,7 @@ def main():
         original=target.read_text(encoding='utf-8')
         note=temp/NOTES_ROOT/'en/reference/nodes/node3d.md'
         note.parent.mkdir(parents=True)
-        note.write_text('![Editor figure](/img/editor-orientation-en.svg)\n\nExample.',encoding='utf-8')
+        note.write_text('![Editor figure](/img/editor-workspace-en.png)\n\nExample.',encoding='utf-8')
         require(apply_notes(temp)==1,'Note not applied')
         materialized=target.read_text(encoding='utf-8')
         require(canonical_text(materialized,'en')==original and note.read_text().strip() in materialized,'Canonical data changed')
