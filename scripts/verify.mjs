@@ -18,6 +18,9 @@ for (const [i, root] of roots.entries()) {
     for (const match of source.matchAll(/!?\[[^\]\n]+\]\(([^\s)]+)(?:[ \t]+(?:"[^"\n]*"|'[^'\n]*'))?\)/g)) {
       const raw = match[1]; if (/^(https?:|mailto:|#)/.test(raw)) continue;
       let target; try { target = decodeURIComponent(raw.split('#')[0]); } catch { errors.push(`${i}:${rel}: malformed URI ${raw}`); continue; }
+      // Las descargas necesitan pathname:// o la web les añade una barra final y dan 404.
+      if (target.startsWith('/downloads/')) errors.push(`${i}:${rel}: download without pathname:// ${raw}`);
+      target = target.replace('pathname://','');
       const path = (/^\/(?:img|downloads)\//.test(target)) ? resolve(base,'static',target.slice(1)) : resolve(dirname(file),target);
       const scope = (/^\/(?:img|downloads)\//.test(target)) ? resolve(base,'static') : root;
       if (!path.startsWith(scope+sep) || !existsSync(path) || !statSync(path).isFile()) errors.push(`${i}:${rel}: ${raw}`);

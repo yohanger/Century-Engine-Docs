@@ -5,7 +5,7 @@ sidebar_position: 3
 
 El proyecto descargable contiene un juego pequeño en primera persona de autoría original y todos los recursos del ejercicio. Es independiente de la plantilla First Person integrada: incluye un Player.js compacto para estudiar la API pública. Century proporciona diálogo nativo, física, entrada y ejecución.
 
-[Descargar el proyecto en español](/downloads/First-Narrative-1.0.0-ES.lfproj).
+[Descargar el proyecto en español](pathname:///downloads/First-Narrative-1.0.0-ES.lfproj).
 
 ![La sala del ejemplo desde arriba: nota en la mesa izquierda, llave en la derecha, puerta y marcador de salida.](/img/room-plan-es.png)
 

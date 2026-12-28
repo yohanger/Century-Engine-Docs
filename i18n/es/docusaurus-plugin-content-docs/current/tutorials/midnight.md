@@ -11,8 +11,8 @@ El estilo es el de los cortos de terror doméstico con mensajes de móvil. La hi
 
 **Descargas**
 
-- [Proyecto inicial](/downloads/Alone-Until-Midnight-Start-1.0.0-ES.lfproj): la casa, las luces, los sonidos, el jugador y la figura del intruso. No tiene cámaras de cine, eventos ni reglas. Síguelo con este.
-- [Proyecto terminado](/downloads/Alone-Until-Midnight-1.0.0-ES.lfproj): el resultado, para comparar cuando algo no te cuadre.
+- [Proyecto inicial](pathname:///downloads/Alone-Until-Midnight-Start-1.0.0-ES.lfproj): la casa, las luces, los sonidos, el jugador y la figura del intruso. No tiene cámaras de cine, eventos ni reglas. Síguelo con este.
+- [Proyecto terminado](pathname:///downloads/Alone-Until-Midnight-1.0.0-ES.lfproj): el resultado, para comparar cuando algo no te cuadre.
 
 **Lo que aprenderás**
 

@@ -11,8 +11,8 @@ The style is that of home-alone horror shorts told through phone messages. The s
 
 **Downloads**
 
-- [Starter project](/downloads/Alone-Until-Midnight-Start-1.0.0-EN.lfproj): the house, lights, sounds, player and intruder figure. It has no film cameras, events or rules. Follow the steps with this one.
-- [Finished project](/downloads/Alone-Until-Midnight-1.0.0-EN.lfproj): the result, to compare when something does not match.
+- [Starter project](pathname:///downloads/Alone-Until-Midnight-Start-1.0.0-EN.lfproj): the house, lights, sounds, player and intruder figure. It has no film cameras, events or rules. Follow the steps with this one.
+- [Finished project](pathname:///downloads/Alone-Until-Midnight-1.0.0-EN.lfproj): the result, to compare when something does not match.
 
 **What you will learn**
 
