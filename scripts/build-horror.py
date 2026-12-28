@@ -152,11 +152,17 @@ def events(x):
     def idle(i,cond=None):
         p=page(i,[],cond,False); p['trigger']='signal'; return p
     done=lambda i: idle(i,{'self':'A'})
+    def thought(i,value,seconds):
+        c=ex.dialog(i,value); c['p'].update(playerInput='free',seconds=seconds,wait=True); return c
+    def free(p):
+        # Los avisos del móvil no detienen al jugador.
+        p.setdefault('options',{})['during']='free'; return p
     opening=page('opening-1',[cmd('o1','fade',dir='out',seconds=0,color='#000000'),cmd('o2','fade',dir='in',seconds=1.5,color='#000000'),play('o3','opening'),wait('o4',1),message('o5','mum',x['mum'],x['msg1']),wait('o6',3),message('o7','mum',x['mum'],x['msg2']),mark('o8')],None,False); opening['trigger']='auto'
-    lock=page('door-1',[sound('d1','snd-switch'),ex.dialog('d2',x['locked']),wait('d3',1.5),message('d4','stranger',x['stranger'],x['msg3']),wait('d5',4),message('d6','stranger',x['stranger'],x['msg4']),wait('d7',2.5),sound('d8','snd-switch',1),ex.switch('d9',1),wait('d10',1),ex.dialog('d11',x['dark']),mark('d0'),cmd('d12','saveGame',slotSrc='const',slot=1,name=x['title'],ok=0)])
+    lock=page('door-1',[sound('d1','snd-switch'),thought('d2',x['locked'],2),wait('d3',1.5),message('d4','stranger',x['stranger'],x['msg3']),wait('d5',4),message('d6','stranger',x['stranger'],x['msg4']),wait('d7',2.5),sound('d8','snd-switch',1),ex.switch('d9',1),wait('d10',1),thought('d11',x['dark'],3),mark('d0'),cmd('d12','saveGame',slotSrc='const',slot=1,name=x['title'],ok=0)])
     fuse=page('fuse-1',[play('f1','break-in'),ex.switch('f2',2),mark('f0')],{'sw1':1})
     closet=page('hide-1',[ex.switch('h0',3),play('h1','hidden'),ex.dialog('h2',x['end']),cmd('h3','fade',dir='out',seconds=1.5,color='#000000'),script('h4','game.ui.quit()')],{'sw1':2})
     caught=page('caught-1',[play('c1','caught'),cmd('c2','actorStat',actor=1,stat='hp',op='sub',n=9999)],None,False); caught['trigger']='signal'; caught['signal']={'name':'caught','var':0}
+    free(opening); free(lock)
     objects.extend([event('opening-event',(0,0,8),[opening,done('opening-2')]),event('back-door-event',(-4.5,0,-5.2),[lock,done('door-2')]),event('fuse-event',(-5.3,0,0),[idle('fuse-0'),fuse,done('fuse-2')]),event('wardrobe-event',(4.5,0,-4.4),[idle('hide-0'),closet]),event('caught-event',(0,0,9),[caught])])
     for o,name in zip([o for o in objects if o['type']=='event'],x['names']): o['name']=name
     for name in ['opening-event','caught-event']: next(o for o in objects if o['id']==name)['props']['participantId']='player'

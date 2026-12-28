@@ -30,9 +30,11 @@ Keep the names written as `code`: the scripts find nodes and switches by that na
 
 ## Step 1. Open the house and walk
 
-1. Choose **File > Open Project (.lfproj)** or press Ctrl+O and select the starter project.
-2. Press **F5**. Move with WASD and look with the mouse. Click the game view if the mouse does not respond.
-3. Walk around the house and press **F5** again to leave.
+1. In the Hub choose **Add > Import Project…** and select the downloaded `.lfproj`. Do not use **Import Folder…**: it only accepts a folder that already contains a `project.lfproj`.
+2. The project appears with the text **No Associated Folder**, which is normal. Select it and press **Open Editor**.
+3. The system asks for a folder. Choose any, for example your games folder: the editor creates a subfolder inside it, saves the project there and opens it.
+4. Press **F5**. Move with WASD and look with the mouse. Click the game view if the mouse does not respond.
+5. Walk around the house and press **F5** again to leave.
 
 ![The house from above: kitchen, bedroom, hall and living room.](/img/midnight-house-en.png)
 
@@ -140,7 +142,7 @@ Some labels in this panel still appear in Spanish when the editor is in English.
 
 1. Open **Create**, search for `event`, create an **Event** and call it `Opening`. Place it at 0, 0, 8.
 2. In the Inspector set **Participant** to `Player`. An event that starts by itself needs to know who it affects; without this it does not run.
-3. Press **Edit Pages and Commands…** and set the **Trigger** to **Autorun**.
+3. Press **Edit Pages and Commands…** and set the **Trigger** to **Autorun**. In **Options**, set **Input during event** to **Free**: the player can walk while the messages arrive. The Timeline still locks the controls on its own.
 4. Insert these commands with **Insert Command…**:
 
 | # | Command | Values |
@@ -209,13 +211,13 @@ function _process() {
 ## Step 7. The door, the stranger and the power cut
 
 1. Create an **Event** called `Lock the door` at -4.5, 0, -5.2. The name is shown on screen next to the E key.
-2. Open it, set **Action Range** to 1.6 and keep the trigger on **Action Button**.
+2. Open it, set **Action Range** to 1.6, keep the trigger on **Action Button** and set **Input during event** to **Free**.
 3. Insert the commands:
 
 | # | Command | Values |
 |---|---|---|
 | 1 | Play Sound | `Switch.wav` |
-| 2 | Show Text | Locked. |
+| 2 | Show Text | Locked. (Thought, 2 s) |
 | 3 | Wait | 1.5 s |
 | 4 | Script (JavaScript) | Stranger, message 1 |
 | 5 | Wait | 4 s |
@@ -224,7 +226,7 @@ function _process() {
 | 8 | Play Sound | `Switch.wav` |
 | 9 | Switch | `Power cut` = ON |
 | 10 | Wait | 1 s |
-| 11 | Show Text | The power is out. |
+| 11 | Show Text | The power is out. (Thought, 3 s) |
 | 12 | Self Switch | A = ON |
 | 13 | Save Game | Fixed slot 1 |
 
@@ -239,6 +241,8 @@ game.messages.send('stranger', 'You should have looked outside first.', { name: 
 4. Add an empty page 2 with the **Self Switch A** condition, as in step 5.
 
 In every **Show Text**, choose **Dialogue** in the **Widget** field. If you leave it on “None”, the event stops with an error when it reaches the text.
+
+For these two texts, set **While Shown** to **Thought: the player keeps moving** and type the seconds in **Duration (s)**. A thought goes away by itself and does not stop the player. Leave **Dialogue** when you want the player to stop and press a key, as in the ending.
 
 The save at the end is the point of return: if you lose, you come back here and not to the beginning.
 

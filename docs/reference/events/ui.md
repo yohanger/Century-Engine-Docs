@@ -39,7 +39,7 @@ Category: Scene and interaction.
 
 The table combines the original command matrix with inspected current registry additions. Parameters are not all visible simultaneously. Defaults not inspected are not inferred.
 
-The current authoring registry defaults to `action: open`, `target: resource`, `role: phone`, `scope: execution`, `inputMode: both`, `pause: false` and `wait: false`. Configured targets select a GameManager role. Instance targets require an instance identity; node targets require a Widget node and entry ID. `args` is JSON array text for `call`; `value` is JSON text for `setProperty`/`setVariable`. `scope` distinguishes execution ownership from game-session ownership. The former matrix listed older canvas actions and a modal field; those are not current catalog entries. This table describes authoring metadata, not every legacy behavior.
+The current authoring registry defaults to `action: open`, `target: resource`, `role: phone`, `scope: execution`, `inputMode: both`, `pause: false` and `wait: false`. Configured targets select a GameManager role. Instance targets require an instance identity; node targets require a Widget node and entry ID. `args` is JSON array text for `call`; `value` is JSON text for `setProperty`/`setVariable`. `scope` distinguishes execution ownership from game-session ownership. The former matrix listed older canvas actions and a modal field; those are not current catalog entries. This table describes authoring metadata, not every legacy behavior. `inputMode` appears as **Mouse Cursor**: `game` shows no cursor and the player keeps playing; `ui` shows it and the player cannot move; `both` shows it and the player can move.
 
 ## Compilation
 

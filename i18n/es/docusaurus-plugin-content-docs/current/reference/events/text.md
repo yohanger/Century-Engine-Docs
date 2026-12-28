@@ -17,6 +17,9 @@ Categoría: Mensajes.
 | `speaker` | `text` | — |
 | `text` | `textarea` | — |
 | `pos` | `select` | `bottom`, `center`, `top`, `float` |
+| `playerInput` | `select` | `dialogue`, `free` |
+| `seconds` | `number` | — |
+| `wait` | `bool` | — |
 | `loc` | `lockey` | — |
 | `voice` | `audio` | — |
 | `voiceAdvance` | `bool` | — |
@@ -42,7 +45,7 @@ Categoría: Mensajes.
 
 La tabla combina la matriz original con incorporaciones del registro actual inspeccionadas. No todos los parámetros son visibles simultáneamente. No se infieren valores iniciales no inspeccionados.
 
-El selector opcional `widget` elige el recurso de presentación de diálogo. Hablante, texto y localización no cambian la identidad de la instancia Widget.
+El selector opcional `widget` elige el recurso de presentación de diálogo. Hablante, texto y localización no cambian la identidad de la instancia Widget. `playerInput` empieza en `dialogue`: el jugador se detiene hasta cerrar el texto. Con `free` el texto es un pensamiento: no captura el teclado ni el ratón, el jugador sigue moviéndose y se quita solo. `seconds` fija cuánto permanece; `0` usa la longitud del texto, o la voz si la hay. Con `wait` desmarcado, el evento continúa mientras el pensamiento sigue en pantalla. Un texto nuevo o una elección sustituye al pensamiento actual.
 
 ## Compilación
 

@@ -30,9 +30,11 @@ Respeta los nombres escritos en `código`: los scripts buscan los nodos y los in
 
 ## Paso 1. Abre la casa y camina
 
-1. Elige **Archivo > Abrir proyecto (.lfproj)** o pulsa Ctrl+O y selecciona el proyecto inicial.
-2. Pulsa **F5**. Te mueves con WASD y miras con el ratón. Haz clic en la vista del juego si el ratón no responde.
-3. Recorre la casa y pulsa **F5** otra vez para salir.
+1. En el Hub elige **Añadir > Importar proyecto…** y selecciona el `.lfproj` descargado. No uses **Importar carpeta…**: solo admite una carpeta que ya contenga un `project.lfproj`.
+2. El proyecto aparece con el texto **Sin carpeta asociada**, que es normal. Selecciónalo y pulsa **Abrir editor**.
+3. El sistema te pide una carpeta. Elige cualquiera, por ejemplo la de tus juegos: el editor crea dentro una subcarpeta, guarda ahí el proyecto y lo abre.
+4. Pulsa **F5**. Te mueves con WASD y miras con el ratón. Haz clic en la vista del juego si el ratón no responde.
+5. Recorre la casa y pulsa **F5** otra vez para salir.
 
 ![La casa vista desde arriba: cocina, dormitorio, pasillo y salón.](/img/midnight-house-es.png)
 
@@ -138,7 +140,7 @@ Cada cámara es un nodo, así que se anima como cualquier otro.
 
 1. Abre **Crear**, busca `event`, crea un **Event** y llámalo `Apertura`. Colócalo en 0, 0, 8.
 2. En el Inspector, asigna **Participante** a `Player`. Un evento que arranca solo necesita saber a quién afecta; sin esto no se ejecuta.
-3. Pulsa **Editar páginas y comandos…** y pon el **Disparador** en **Ejecución automática**.
+3. Pulsa **Editar páginas y comandos…** y pon el **Disparador** en **Ejecución automática**. En las opciones, pon **Entrada durante el evento** en **Libre**: el jugador puede caminar mientras llegan los mensajes. La línea de tiempo bloquea los controles por su cuenta.
 4. Inserta estos comandos con **Insertar comando…**:
 
 | Nº | Comando | Valores |
@@ -207,13 +209,13 @@ function _process() {
 ## Paso 7. La puerta, el extraño y el apagón
 
 1. Crea un **Event** llamado `Cerrar la puerta` en -4.5, 0, -5.2. El nombre se lee en pantalla junto a la tecla E.
-2. Ábrelo, pon **Alcance de acción** en 1.6 y deja el disparador en **Botón de acción**.
+2. Ábrelo, pon **Alcance de acción** en 1.6, deja el disparador en **Botón de acción** y pon **Entrada durante el evento** en **Libre**.
 3. Inserta los comandos:
 
 | Nº | Comando | Valores |
 |---|---|---|
 | 1 | Reproducir sonido | `Switch.wav` |
-| 2 | Mostrar texto | Cerrada. |
+| 2 | Mostrar texto | Cerrada. (Pensamiento, 2 s) |
 | 3 | Esperar | 1.5 s |
 | 4 | Script (JavaScript) | Mensaje 1 del extraño |
 | 5 | Esperar | 4 s |
@@ -222,7 +224,7 @@ function _process() {
 | 8 | Reproducir sonido | `Switch.wav` |
 | 9 | Interruptor | `Power cut` = ON |
 | 10 | Esperar | 1 s |
-| 11 | Mostrar texto | Se ha ido la luz. |
+| 11 | Mostrar texto | Se ha ido la luz. (Pensamiento, 3 s) |
 | 12 | Auto-interruptor | A = ON |
 | 13 | Guardar partida | Ranura fija 1 |
 
@@ -237,6 +239,8 @@ game.messages.send('stranger', 'Tendrías que haber mirado fuera antes.', { name
 4. Añade la página 2 vacía con la condición **Auto-interruptor A**, igual que en el paso 5.
 
 En cada **Mostrar texto**, elige **Dialogue** en el campo **Widget**. Si lo dejas en «Ninguno», el evento se detiene con un error al llegar al texto.
+
+En estos dos textos, pon **Mientras se muestra** en **Pensamiento: el jugador sigue moviéndose** y escribe los segundos en **Duración (s)**. Un pensamiento se quita solo y no detiene al jugador. Deja **Diálogo** cuando quieras que se pare y pulse una tecla, como en el final.
 
 El guardado del final es el punto de regreso: si pierdes, vuelves aquí y no al principio.
 
