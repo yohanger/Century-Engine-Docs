@@ -3,7 +3,7 @@ title: "Exportar un juego"
 sidebar_position: 2
 ---
 
-![Flujo de configuración y salida de Build.](/img/export-flow-es.svg)
+![Ventana Build: plataforma de destino, plantilla de exportación, escenas y ajustes.](/img/build-es.png)
 
 La exportación construye un player independiente desde escenas y recursos seleccionados. Exportar una escena a otro motor es diferente: el exportador Godot 4 está obsoleto y no recibe nuevas funciones de gameplay.
 

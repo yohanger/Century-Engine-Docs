@@ -5,6 +5,8 @@ sidebar_position: 5
 
 Start by reproducing one problem in a saved copy of the project. Keep the initial scene, input action and resource identities known. Do not change a render profile, physical shape and gameplay script simultaneously: the resulting test cannot distinguish which change caused the improvement.
 
+![Console panel with its source, warning and error filters.](/img/console-en.png)
+
 | Symptom | First checks |
 | --- | --- |
 | Player cannot move | Player prefab root, camera, active body, input action, focus and control mode. |

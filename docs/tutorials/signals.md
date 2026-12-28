@@ -5,6 +5,8 @@ sidebar_position: 3
 
 Signals allow one component to announce an occurrence without owning the receiving component. A custom game signal is different from the native `ready` signal of a node. Use an agreed payload and a stable name, and dispose subscriptions when their ownership ends.
 
+![Signals panel of the selected event.](/img/signals-en.png)
+
 A project script can subscribe to a custom game signal:
 
 ```js

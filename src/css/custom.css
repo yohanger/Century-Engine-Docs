@@ -35,8 +35,8 @@ Descripcion del archivo: Estilos de lectura, contraste y navegación documental.
 .markdown p { max-width: 78ch; }
 .markdown figure { margin: 1.6rem 0; }
 .markdown figcaption { color: var(--ifm-color-emphasis-700); font-size: .875rem; }
-.markdown img[src$=".svg"] { background: #fff; border: 1px solid #d5dedb; padding: .5rem; }
-.markdown img { display: block; margin: 1rem auto; max-width: 100%; }
+.markdown img { display: block; margin: 1rem auto; max-width: 100%; height: auto; }
+.markdown img[src$=".png"] { border: 1px solid #38434a; border-radius: 4px; }
 .markdown table { width: 100%; font-size: .92rem; }
 .markdown th { text-align: left; }
 .navbar__logo { width: 33px; height: 33px; }

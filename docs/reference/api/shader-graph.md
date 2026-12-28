@@ -7,7 +7,7 @@ Shader Graph compiles a directed data graph into GLSL. A disconnected input uses
 
 To create a simple checker material, connect Checkerboard out to Surface Output albedo. The compiler performs the compatible numeric conversion; choose explicit Color and Lerp when two authored colors are needed. Do not connect fragment-only texture nodes to a vertex output.
 
-![ Shader Graph data flow; schematic, not a screenshot.](/img/shader-flow-en.svg)
+![Shader Graph with a sample material graph and its preview.](/img/shader-graph-en.png)
 
 ## Descriptor catalog
 

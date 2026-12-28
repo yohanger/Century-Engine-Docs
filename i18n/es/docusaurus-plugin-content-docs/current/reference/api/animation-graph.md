@@ -5,7 +5,7 @@ sidebar_position: 46
 
 AnimationTree controla la evaluación de los recursos BlendTree asociados. El recurso principal se elige por identidad. Un nodo de mezcla combina fuentes de animación; la salida es el resultado final. Los puertos dinámicos siguen las muestras, estados o transiciones configurados. Estos son los tipos registrados, no operaciones de Widget Blueprint.
 
-![ BlendTree con dos fuentes de animación y salida final; esquema.](/img/blend-flow-es.svg)
+![Editor de BlendTree: dos fuentes de animación, un Blend2 y la salida.](/img/blend-tree-es.png)
 
 | ID | Entradas | Parámetro, valor inicial y rango | Propósito |
 | --- | --- | --- | --- |

@@ -7,7 +7,7 @@ Shader Graph compila un grafo dirigido de datos a GLSL. Una entrada desconectada
 
 Para crear un material de damero sencillo, conecta Checkerboard out a Surface Output albedo. El compilador realiza la conversión numérica compatible; usa Color y Lerp explícitamente cuando necesites dos colores definidos. No conectes nodos de textura exclusivos del fragmento a una salida de vértices.
 
-![ Flujo de datos de Shader Graph; esquema, no captura.](/img/shader-flow-es.svg)
+![Grafo de shaders con un material de muestra y su vista previa.](/img/shader-graph-es.png)
 
 ## Catálogo de descriptores
 

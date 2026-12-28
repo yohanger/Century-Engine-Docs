@@ -5,6 +5,8 @@ sidebar_position: 10
 
 Database describe registros reutilizables del juego, no el estado actual de cada instancia. Un registro de objeto puede definir una llave, mientras el inventario registra si el grupo actual posee esa llave. Un interruptor puede expresar que una puerta está desbloqueada sin modificar el registro del objeto.
 
+![Base de datos: el objeto llave del ejemplo.](/img/database-es.png)
+
 | ID de sección | Propósito |
 | --- | --- |
 | `actors`, `classes` | Personajes y definiciones de progresión. |

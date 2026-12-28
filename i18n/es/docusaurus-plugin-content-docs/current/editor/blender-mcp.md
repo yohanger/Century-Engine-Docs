@@ -5,6 +5,8 @@ sidebar_position: 7
 
 La ventana **Blender MCP** crea contenido a partir de una descripción y lo deja en tu proyecto. Ábrela en **Juego → Crear modelos, texturas y shaders (Blender MCP)…**. Solo está disponible en el editor de escritorio.
 
+![Ventana Blender MCP antes de empezar una conversación.](/img/blender-window-es.png)
+
 | Puedes pedir | Se guarda en |
 | --- | --- |
 | Modelos, con piezas móviles y animaciones | `Assets/Models/Blender` y la escena |

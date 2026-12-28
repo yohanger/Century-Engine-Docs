@@ -15,7 +15,7 @@ Un clip describe valores a lo largo del tiempo. Los tracks identifican destino y
 
 Los identificadores de interpolación incluyen `inOut`, `linear`, `in`, `out`, `bezier`, `back`, `bounce`, `elastic` y `cut`. Cut conserva el valor y salta en la clave. La disponibilidad se resuelve desde los canales registrados del objetivo. El editor no debe exponer una propiedad solo porque otro tipo de nodo la admita.
 
-![Pista de rotación ilustrada con dos claves.](/img/timeline-keys-es.svg)
+![Timeline del ejemplo: la posición de la puerta tiene dos claves.](/img/timeline-es.png)
 
 ## Crear una secuencia narrativa corta
 

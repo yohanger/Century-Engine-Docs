@@ -3,7 +3,7 @@ title: "Export a game"
 sidebar_position: 2
 ---
 
-![Build configuration and output workflow.](/img/export-flow-en.svg)
+![Build window: target platform, export template, scenes and settings.](/img/build-en.png)
 
 The game export builds a standalone player from selected scenes and resources. Exporting a scene to another engine is a different feature: the Godot 4 exporter is deprecated and does not receive newer gameplay features.
 

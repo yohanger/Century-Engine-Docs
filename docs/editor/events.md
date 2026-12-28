@@ -5,7 +5,7 @@ sidebar_position: 5
 
 An Event node holds narrative pages. Select or open an Event in the editor to work on its pages. The three columns describe the current page, not three separate events.
 
-![Event Editor: page tabs, conditions, behavior and commands. Schematic, not a screenshot.](/img/event-editor-en.svg)
+![Event Editor with the key event of the example: pages, conditions and commands.](/img/event-editor-en.png)
 
 1. The page tabs select the page to edit. Creating another page does not by itself make it eligible during play.
 2. The left column contains conditions and the graphic preview. Conditions such as switches, items and self-switches determine whether the page can be selected.

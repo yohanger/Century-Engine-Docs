@@ -5,6 +5,8 @@ sidebar_position: 2
 
 Century's project templates create the initial content and game settings. They do not lock you into a genre: after creation, the project's own settings and resources are authoritative.
 
+![New Project dialog in the Hub.](/img/new-project-en.png)
+
 | Template | Initial content | When to use it |
 | --- | --- | --- |
 | Empty | No objects, camera, sample records or input bindings | Learn composition from scratch or bring your own gameplay. |

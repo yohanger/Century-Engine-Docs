@@ -7,7 +7,7 @@ The downloadable project contains an original small first-person game and all au
 
 [Download the English project](/downloads/First-Narrative-1.0.0-EN.lfproj).
 
-![ Plan derived from the coordinates of the downloadable scene; metres.](/img/example-plan-en.svg)
+![The example room from above: note on the left table, key on the right table, door and exit marker.](/img/room-plan-en.png)
 
 ## 1. Open the project
 
@@ -33,7 +33,7 @@ Open Assets/UI/Status.widget. The HUD contains a CanvasPanel, a status TextBlock
 
 The original Chime.wav is a short synthesized PCM sound played by the key event. No external assets or private engine code are distributed in this project.
 
-![ Exact example Blueprint connection topology.](/img/example-blueprint-en.svg)
+![Blueprint of the Status widget in the example.](/img/widget-blueprint-en.png)
 
 ## 5. Validate and export
 

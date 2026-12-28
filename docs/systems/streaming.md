@@ -3,7 +3,7 @@ title: "Scene streaming"
 sidebar_position: 15
 ---
 
-![Near and distant scene loading ranges.](/img/streaming-ranges-en.svg)
+![Scene Streaming in the Inspector. The other scene of the project is previewed in the distance.](/img/streaming-en.png)
 
 Streaming loads spatial regions around the observer without making every region part of the active resident set. A chunk refers to an authored near scene and optionally a distant scene. Its bounding region is distinct from GPU geometry LOD and physical navigation chunks.
 

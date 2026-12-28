@@ -5,7 +5,7 @@ sidebar_position: 46
 
 AnimationTree owns the evaluation of associated BlendTree resources. The main resource is chosen by identity. A blend node combines animation sources; an output is the final graph result. Dynamic ports follow the configured samples, states or transitions. These are the registered node kinds, not Widget Blueprint operations.
 
-![ BlendTree with two animation sources and a final output; schematic.](/img/blend-flow-en.svg)
+![BlendTree editor: two animation sources, a Blend2 and the output.](/img/blend-tree-en.png)
 
 | ID | Inputs | Parameter, default and range | Purpose |
 | --- | --- | --- | --- |

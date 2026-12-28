@@ -7,6 +7,8 @@ sidebar_position: 5
 
 El scripting de gameplay utiliza la fachada pública `game` y referencias de nodos. Una referencia identifica un objeto montado en una sesión; no es un objeto serializado permanente. Comprueba `is_valid()` antes de utilizar referencias conservadas después de cambiar de escena. Las referencias exponen `position` local, rotación en grados y posición y dirección mundial de solo lectura. El frente local es Z negativo.
 
+![Ventana Código con el script del ejemplo.](/img/script-editor-es.png)
+
 Los scripts de nodo reconocen `_enter_tree`, `_ready`, `_process`, `_physics_process` y `_exit_tree`. Consulta el [orden de ejecución](../fundamentals/execution-order.md) para conocer sus momentos. Los scripts pueden publicar métodos con `node.expose(name, fn)`, declarar señales mediante `node.define_signal(name)` y emitirlas con `node.emit_signal(name, ...args)`. Los nombres duplicados o reservados se rechazan en lugar de sobrescribirse silenciosamente.
 
 ## Fachada game: firmas seleccionadas

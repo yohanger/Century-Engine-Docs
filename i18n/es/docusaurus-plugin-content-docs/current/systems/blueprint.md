@@ -5,6 +5,8 @@ sidebar_position: 4
 
 Blueprint es infraestructura de grafos tipados. En esta revisión el consumidor Widget proporciona sus operaciones, referencias y eventos. El núcleo no necesita conocer cómo Widget Designer dibuja un control.
 
+![Grafo de eventos del Widget del ejemplo.](/img/widget-blueprint-es.png)
+
 ## Ejecución y datos
 
 Los pins de flujo describen control de ejecución. Los pins de datos transportan valores tipados. Las operaciones puras producen valores; los efectos modifican estado externo; las operaciones latentes pueden suspender la ejecución. Una conexión debe respetar tipos: un tipo de datos serializable puede conectarse a JSON, color puede conectarse a string y una referencia de control debe satisfacer el conjunto permitido por el destino. Otras conversiones requieren operaciones explícitas.

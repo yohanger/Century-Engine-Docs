@@ -3,9 +3,9 @@ title: "Find your way around the editor"
 sidebar_position: 3
 ---
 
-When you open a project, the main window presents the scene you are editing. You will spend most of your time between the central Viewport, the scene tree and the Inspector. The diagram below locates these areas in the initial desktop arrangement. The panels are dockable: a saved workspace may look different.
+When you open a project, the main window presents the scene you are editing. You will spend most of your time between the central Viewport, the scene tree and the Inspector. The screenshot below shows these areas in the initial desktop arrangement. The panels are dockable: a saved workspace may look different.
 
-![Figure 1. The initial desktop workspace; schematic based on the dock configuration, not a screenshot.](/img/editor-orientation-en.svg)
+![Figure 1. The editor with the example project open: tools on the left, viewport in the center, Scene and Inspector on the right, Project at the bottom.](/img/editor-workspace-en.png)
 
 ## Read the workspace
 
@@ -25,6 +25,6 @@ When you open a project, the main window presents the scene you are editing. You
 
 Open a First Person project. Locate the player's root in Scene and select it. Observe the Inspector before changing anything. Expand the player and select its Camera3D child; the Inspector now displays camera properties, rather than those of the body. Select the directional light from the scene tree. Observe its transform and illumination properties. Return to the player root. This is how the tree, selection and Inspector cooperate.
 
-When you move a panel by its header, you are editing the workspace, not the game. If a panel is missing, use Window to locate it or restore the default layout. The arrangement in Figure 1 is a map of the panels, not an image of every possible configuration.
+When you move a panel by its header, you are editing the workspace, not the game. If a panel is missing, use Window to locate it or restore the default layout. Figure 1 shows the default layout with one project open, not every possible configuration.
 
 Continue with [your first scene](first-scene.md). For the specialized tools, see [Widget Designer](../editor/widgets.md), [Blueprint](../editor/blueprint.md) and [Event Editor](../editor/events.md).

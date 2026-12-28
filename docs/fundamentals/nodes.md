@@ -7,6 +7,8 @@ sidebar_position: 2
 
 A Node organizes identity, children, scripts and signals. Node3D adds a spatial transform. The parent-child relationship organizes scene objects; it is not the same thing as a registered type's inheritance. For example, AnimationTree specializes Mesh3D, but may be placed inside a different scene hierarchy.
 
+![Add Node window: node types, search and information.](/img/add-node-en.png)
+
 Use a physical body with a compatible CollisionShape3D for collisions, and a Mesh3D for visible geometry. A visible mesh is not automatically equivalent to a physical shape. An Area3D monitors physical overlaps, whereas a Trigger is intended to activate configured gameplay actions.
 
 ## Linked scenes and prefabs

@@ -14,7 +14,7 @@ Abre un recurso Widget y cambia de Designer a Blueprint. Shift+A abre el catálo
 3. Añade Set Text (`widget.set:text:string`). Conecta la salida `then` del evento a `in`. Conecta la salida `value` de la referencia TextBlock a `target` y escribe el texto deseado en la entrada de valor.
 4. Compila, lee Console y guarda. Al montar este Widget de manera interactiva, pulsar el botón debería cambiar la etiqueta de esa instancia.
 
-![Grafo ilustrativo basado en pines registrados](/img/lesson-blueprint-es.svg)
+![Blueprint del Widget del ejemplo: una señal cambia el texto de estado.](/img/widget-blueprint-es.png)
 
 Set Width y Set Height son distintos de Set Value. Set Value requiere objetivo y tipo compatibles; modificar la anchura de un Button es una operación de layout. Un texto o ID serializado no sustituye la referencia viva tipada.
 

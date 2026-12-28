@@ -9,6 +9,8 @@ Century includes a fictional phone and PC that the player can use inside the gam
 
 The phone enters from the right side of the screen. In a new project it opens with **Tab** (the `ui_phone` action of the Input Map): it opens the chat being notified or, if there is none, the home screen. An older project keeps its configuration: assign the widget to the `phone` role of the GameManager and the key in Input Map.
 
+![The phone over the running example, with two unread messages.](/img/game-phone-en.png)
+
 ```js
 game.messages.send('ana', 'Did you arrive safely?', { name: 'Ana' })
 game.messages.send('ana', 'Look at this', { image: 'beach.jpg' })
@@ -27,6 +29,8 @@ An app widget is designed at **375 × 667** and its first 20 px belong to the st
 **Game → Add PC to Scene** creates a complete monitor. If a model is selected, it adds only the screen to that model. You can also start from the native PC prefab and replace the content of its “Modelo” node.
 
 The desktop measures 1024 × 768 and holds four windows; a fifth closes the one at the back. Every screen in the scene shows the same PC. When the player uses it, the camera moves closer and the mouse is released; `Esc` or the shut down button leaves it.
+
+![The PC in use during Play, with Minesweeper open.](/img/game-pc-en.png)
 
 ```js
 game.pc.app('notes', { name: 'Notes', widget: 'Notes', width: 480, height: 360 })

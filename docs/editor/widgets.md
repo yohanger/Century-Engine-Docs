@@ -5,7 +5,7 @@ sidebar_position: 2
 
 A Widget resource is a reusable control tree. The Designer edits that resource, while a Widget node mounts presentations in a scene. Keep the two responsibilities separate.
 
-![Layout of the Widget Designer panels.](/img/widget-designer-en.svg)
+![Widget Designer: Hierarchy on the left, canvas in the center and Details on the right.](/img/widget-designer-en.png)
 
 ## Build a simple panel
 

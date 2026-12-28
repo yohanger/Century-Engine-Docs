@@ -5,6 +5,8 @@ sidebar_position: 5
 
 Comienza reproduciendo un solo problema en una copia guardada del proyecto. Mantén identificados escena inicial, acción de entrada y recursos. No cambies simultáneamente perfil de render, forma física y script de gameplay: la prueba resultante no distingue qué cambio causó la mejora.
 
+![Panel Consola con sus filtros de origen, avisos y errores.](/img/console-es.png)
+
 | Síntoma | Comprobaciones iniciales |
 | --- | --- |
 | Jugador inmóvil | Raíz del prefab, cámara, cuerpo activo, acción, foco y modo de control. |
