@@ -79,7 +79,7 @@
   "widget-role-types": [
     "Widget presentation roles",
     "Roles de presentación Widget",
-    "type WidgetPresentationRole = 'hud' | 'crosshair' | 'dialogue' | 'choices' | 'interactionPrompt' | 'heldActions' | 'inventory' | 'phone' | 'pauseMenu' | 'gameOver' | 'screenFade' | 'subtitles' | 'cinematicBars' | 'levelName' | 'skipIndicator' | 'phoneNotification'\n\ntype ManualWidgetRole = 'inventory' | 'phone' | 'pauseMenu' | 'gameOver'",
+    "type WidgetPresentationRole = 'hud' | 'crosshair' | 'dialogue' | 'choices' | 'book' | 'interactionPrompt' | 'heldActions' | 'inventory' | 'phone' | 'pauseMenu' | 'gameOver' | 'screenFade' | 'subtitles' | 'cinematicBars' | 'levelName' | 'skipIndicator' | 'phoneNotification'\n\ntype ManualWidgetRole = 'inventory' | 'phone' | 'pauseMenu' | 'gameOver'",
     "The role identifies configured presentation, not a control or live instance. Manual open/close/toggle accepts the narrower set.",
     "El rol identifica presentación configurada, no un control o una instancia viva. Open/close/toggle manual acepta el conjunto más estrecho."
   ],

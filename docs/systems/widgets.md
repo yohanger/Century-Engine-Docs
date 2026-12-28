@@ -33,4 +33,4 @@ Use [Blueprint](blueprint.md) to connect a control event to behavior without con
 
 `corners` selects which sides use `borderRadius`: `all`, `top`, `bottom`, `left` or `right`. With `clip` enabled, the content is also clipped to that shape. `hoverBackground` sets the background while the pointer is over the control.
 
-Presentation roles include `gameOver` and `phoneNotification`. See [In-game phone and PC](devices.md).
+Presentation roles include `gameOver`, `phoneNotification` and `book`. See [In-game phone and PC](devices.md).

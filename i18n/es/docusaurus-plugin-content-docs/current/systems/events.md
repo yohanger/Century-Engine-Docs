@@ -27,6 +27,28 @@ El presupuesto de instrucciones se renueva en cada tick de la VM. No es un sandb
 
 El presupuesto predeterminado de la VM Events es 2048 instrucciones. La inspección y los puntos de interrupción son programáticos; no implican un depurador visual. Compilar correctamente no prueba el efecto de un comando sobre una escena física concreta.
 
+## Mostrar un libro
+
+Usa **Mostrar libro** para libros, notas y expedientes que el jugador lee a su ritmo. El jugador se queda quieto mientras está abierto y recupera el control al cerrarlo.
+
+![Una página del libro: la ilustración ocupa la pantalla y el texto aparece encima.](/img/event-book-es.png)
+
+1. En el Editor de eventos, elige **Insertar comando… > Mensajes > Mostrar libro**.
+2. Escribe el título y, en cada página, su texto y su imagen. Importa antes las ilustraciones como texturas.
+3. Deja la imagen vacía para conservar la ilustración anterior. Así puedes pasar varios textos sobre el mismo dibujo.
+4. Si quieres, elige un sonido al pasar página.
+
+| Entrada | Acción del Input Map | Resultado |
+| --- | --- | --- |
+| A, Izquierda | `ui_left` | Página anterior |
+| D, Derecha | `ui_right` | Página siguiente |
+| E, Intro, Espacio | `interact` | Página siguiente |
+| Escape, Retroceso | `ui_cancel` | Cerrar el libro |
+
+Las flechas en pantalla y el botón de cerrar hacen lo mismo con el ratón. Avanzar desde la última página también cierra el libro. Estas acciones son las mismas de los menús: si las reasignas, cambian en ambos sitios. Consulta [Input Map](input.md).
+
+La franja de texto admite unas cuatro líneas con el tamaño inicial; reparte los textos largos en varias páginas. Para cambiar el aspecto, duplica `Book.widget` de `Assets/Engine Data Source/Widgets`, edita la copia y selecciónala en el comando, o asígnala al rol `book` para usarla en todo el proyecto.
+
 ## Diseño de ejemplo: una puerta cerrada
 
 Utiliza un interruptor para representar si se obtuvo la llave. Un evento de acción puede elegir entre mostrar un mensaje e iniciar la animación de la puerta. Si la animación debe terminar antes de la acción siguiente, utiliza la opción de espera del comando cuando sea compatible. Mantén coherentes la puerta visual y su colisionador mediante el sistema físico; no supongas que ocultar la malla desactiva la colisión.

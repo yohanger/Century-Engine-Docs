@@ -15,6 +15,7 @@ Consulta [Century Events](../../systems/events.md) para el modelo de ejecución.
 | [Mostrar opciones](choices.md) | `choices` |
 | [Subtítulo](caption.md) | `caption` |
 | [Mostrar nombre del mapa](levelName.md) | `levelName` |
+| [Mostrar libro](book.md) | `book` |
 
 ## Flujo
 
