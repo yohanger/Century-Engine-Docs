@@ -1,6 +1,6 @@
 ---
 title: "Conectar estado narrativo y scripts"
-sidebar_position: 3
+sidebar_position: 4
 ---
 
 Las señales permiten que un componente anuncie una ocurrencia sin poseer al receptor. Una señal personalizada de juego es distinta de la señal nativa `ready` de un nodo. Utiliza datos acordados y nombre estable; libera suscripciones al terminar su responsabilidad.
