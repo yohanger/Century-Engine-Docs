@@ -126,7 +126,7 @@ def ports(raw,lang):
     return result
 
 def generate():
-    assert len(NODES)==49 and len(EVENTS)==86 and len(WIDGETS)==31 and len(BLUEPRINT)==180
+    assert len(NODES)==49 and len(EVENTS)==87 and len(WIDGETS)==31 and len(BLUEPRINT)==180
     for records in [NODES,EVENTS,WIDGETS,BLUEPRINT]:
         assert len({r[0] for r in records})==len(records)
         assert len({safe_id(r[0]) for r in records})==len(records)

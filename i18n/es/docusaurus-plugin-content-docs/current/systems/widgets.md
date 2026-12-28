@@ -33,4 +33,4 @@ Utiliza [Blueprint](blueprint.md) para conectar un evento de control con su comp
 
 `corners` indica qué lados usan `borderRadius`: `all`, `top`, `bottom`, `left` o `right`. Con `clip` activado, el contenido también se recorta con esa forma. `hoverBackground` define el fondo al pasar el puntero.
 
-Los roles de presentación incluyen `gameOver` (fin de partida) y `phoneNotification` (notificación del móvil). Consulta [Móvil y PC del juego](devices.md).
+Los roles de presentación incluyen `gameOver` (fin de partida), `phoneNotification` (notificación del móvil) y `book` (libro). Consulta [Móvil y PC del juego](devices.md).
