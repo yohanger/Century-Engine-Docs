@@ -39,7 +39,7 @@ Categoría: Interacción y escena.
 
 La tabla combina la matriz original con incorporaciones del registro actual inspeccionadas. No todos los parámetros son visibles simultáneamente. No se infieren valores iniciales no inspeccionados.
 
-El registro actual comienza con `action: open`, `target: resource`, `role: phone`, `scope: execution`, `inputMode: both`, `pause: false` y `wait: false`. Destino configured selecciona rol de GameManager; instance requiere identidad; node requiere nodo Widget e ID de entrada. `args` es texto JSON array para call; `value` es texto JSON para setProperty/setVariable. `scope` distingue propiedad de ejecución y sesión. La matriz antigua enumeraba acciones Canvas y campo modal; no son entradas del catálogo actual. Esta tabla describe metadatos editoriales, no todos los comportamientos históricos.
+El registro actual comienza con `action: open`, `target: resource`, `role: phone`, `scope: execution`, `inputMode: both`, `pause: false` y `wait: false`. Destino configured selecciona rol de GameManager; instance requiere identidad; node requiere nodo Widget e ID de entrada. `args` es texto JSON array para call; `value` es texto JSON para setProperty/setVariable. `scope` distingue propiedad de ejecución y sesión. La matriz antigua enumeraba acciones Canvas y campo modal; no son entradas del catálogo actual. Esta tabla describe metadatos editoriales, no todos los comportamientos históricos. `inputMode` aparece como **Cursor del ratón**: `game` no muestra el cursor y el jugador sigue jugando; `ui` lo muestra y el jugador no se mueve; `both` lo muestra y el jugador puede moverse.
 
 ## Compilación
 
