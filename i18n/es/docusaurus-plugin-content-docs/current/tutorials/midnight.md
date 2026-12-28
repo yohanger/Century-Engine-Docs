@@ -30,9 +30,11 @@ Respeta los nombres escritos en `código`: los scripts buscan los nodos y los in
 
 ## Paso 1. Abre la casa y camina
 
-1. Elige **Archivo > Abrir proyecto (.lfproj)** o pulsa Ctrl+O y selecciona el proyecto inicial.
-2. Pulsa **F5**. Te mueves con WASD y miras con el ratón. Haz clic en la vista del juego si el ratón no responde.
-3. Recorre la casa y pulsa **F5** otra vez para salir.
+1. En el Hub elige **Añadir > Importar proyecto…** y selecciona el `.lfproj` descargado. No uses **Importar carpeta…**: solo admite una carpeta que ya contenga un `project.lfproj`.
+2. El proyecto aparece con el texto **Sin carpeta asociada**, que es normal. Selecciónalo y pulsa **Abrir editor**.
+3. El sistema te pide una carpeta. Elige cualquiera, por ejemplo la de tus juegos: el editor crea dentro una subcarpeta, guarda ahí el proyecto y lo abre.
+4. Pulsa **F5**. Te mueves con WASD y miras con el ratón. Haz clic en la vista del juego si el ratón no responde.
+5. Recorre la casa y pulsa **F5** otra vez para salir.
 
 ![La casa vista desde arriba: cocina, dormitorio, pasillo y salón.](/img/midnight-house-es.png)
 

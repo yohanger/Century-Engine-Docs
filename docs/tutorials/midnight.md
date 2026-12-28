@@ -30,9 +30,11 @@ Keep the names written as `code`: the scripts find nodes and switches by that na
 
 ## Step 1. Open the house and walk
 
-1. Choose **File > Open Project (.lfproj)** or press Ctrl+O and select the starter project.
-2. Press **F5**. Move with WASD and look with the mouse. Click the game view if the mouse does not respond.
-3. Walk around the house and press **F5** again to leave.
+1. In the Hub choose **Add > Import Project…** and select the downloaded `.lfproj`. Do not use **Import Folder…**: it only accepts a folder that already contains a `project.lfproj`.
+2. The project appears with the text **No Associated Folder**, which is normal. Select it and press **Open Editor**.
+3. The system asks for a folder. Choose any, for example your games folder: the editor creates a subfolder inside it, saves the project there and opens it.
+4. Press **F5**. Move with WASD and look with the mouse. Click the game view if the mouse does not respond.
+5. Walk around the house and press **F5** again to leave.
 
 ![The house from above: kitchen, bedroom, hall and living room.](/img/midnight-house-en.png)
 
